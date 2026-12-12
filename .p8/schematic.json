@@ -1017,6 +1017,14 @@
       "surface": [
         "report"
       ]
+    },
+    {
+      "id": "store-081",
+      "module": "store",
+      "title": "Hold rule 81",
+      "surface": [
+        "store"
+      ]
     }
   ]
 }
