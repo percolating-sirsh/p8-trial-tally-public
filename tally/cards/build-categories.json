@@ -1,8 +1,8 @@
 {
  "id": "build-categories",
  "module": "categories",
- "owner": null,
- "status": "open",
+ "owner": "Cal",
+ "status": "doing",
  "surface": [
   "categories"
  ],

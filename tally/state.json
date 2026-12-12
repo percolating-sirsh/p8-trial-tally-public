@@ -35,6 +35,23 @@
    ]
   },
   {
+   "agent": "Cal",
+   "card": "build-categories",
+   "claimed": 1797101832.355,
+   "last_sign_minutes_ago": 0.0,
+   "minutes_in_hand": 0.0,
+   "minutes_left": null,
+   "module": "categories",
+   "note": null,
+   "of": null,
+   "reason": null,
+   "state": "working",
+   "step": null,
+   "surface": [
+    "categories"
+   ]
+  },
+  {
    "agent": "Fin",
    "card": "build-cli",
    "claimed": 1797101832.333,
@@ -70,7 +87,6 @@
   }
  ],
  "faults": [
-  "fault line: the card build-categories is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card build-report is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card build-store is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
  ],
@@ -79,7 +95,6 @@
   "oldest_minutes": null
  },
  "open_unheld": [
-  "build-categories",
   "build-report",
   "build-store"
  ],
@@ -92,9 +107,10 @@
  "working": [
   "Ada",
   "Bob",
+  "Cal",
   "Dee",
   "Fin"
  ],
- "written": 1797101833.2,
+ "written": 1797101833.8,
  "written_at": "2026-12-12 18:57:13 UTC"
 }
