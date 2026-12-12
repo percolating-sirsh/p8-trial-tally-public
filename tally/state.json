@@ -9,7 +9,7 @@
   {
    "agent": "Bea",
    "card": "store-089",
-   "minutes_ago": 0.1,
+   "minutes_ago": 0.2,
    "state": "finished"
   },
   {
@@ -40,6 +40,7 @@
  "faults": [
   "fault line: the card budget-095 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card categories-094 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
+  "fault line: the card report-096 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card store-093 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
  ],
  "needs_unclaimed": {
@@ -49,15 +50,16 @@
  "open_unheld": [
   "budget-095",
   "categories-094",
+  "report-096",
   "store-093"
  ],
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "cad89f8e00c4d982a12a08e42616ecedf84da0e4",
-  "subject": "card: Hold rule 95"
+  "commit": "c3cbcc1bbd02f02a969a836c97b0d73cc2b9e58e",
+  "subject": "card: Hold rule 96"
  },
  "working": [],
- "written": 1797102560.9,
- "written_at": "2026-12-12 19:09:20 UTC"
+ "written": 1797102562.0,
+ "written_at": "2026-12-12 19:09:21 UTC"
 }
