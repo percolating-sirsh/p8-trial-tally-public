@@ -4,7 +4,7 @@
    "agent": "Dee",
    "card": "budget-135",
    "claimed": 1797102821.212,
-   "last_sign_minutes_ago": 0.1,
+   "last_sign_minutes_ago": 0.2,
    "minutes_in_hand": 0.2,
    "minutes_left": null,
    "module": "budget",
@@ -15,23 +15,6 @@
    "step": null,
    "surface": [
     "budget"
-   ]
-  },
-  {
-   "agent": "Eve",
-   "card": "report-136",
-   "claimed": 1797102821.215,
-   "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.2,
-   "minutes_left": null,
-   "module": "report",
-   "note": null,
-   "of": null,
-   "reason": null,
-   "state": "working",
-   "step": null,
-   "surface": [
-    "report"
    ]
   },
   {
@@ -49,13 +32,19 @@
   {
    "agent": "Bob",
    "card": "join-store-5",
-   "minutes_ago": 1.6,
+   "minutes_ago": 1.7,
    "state": "finished"
   },
   {
    "agent": "Cal",
    "card": "categories-134",
    "minutes_ago": 0.1,
+   "state": "finished"
+  },
+  {
+   "agent": "Eve",
+   "card": "report-136",
+   "minutes_ago": 0.0,
    "state": "finished"
   }
  ],
@@ -72,9 +61,8 @@
   "subject": "budget: rule 135 is held"
  },
  "working": [
-  "Dee",
-  "Eve"
+  "Dee"
  ],
- "written": 1797102833.4,
+ "written": 1797102833.9,
  "written_at": "2026-12-12 19:13:53 UTC"
 }
