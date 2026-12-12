@@ -1993,6 +1993,14 @@
       "surface": [
         "store"
       ]
+    },
+    {
+      "id": "categories-198",
+      "module": "categories",
+      "title": "Hold rule 198",
+      "surface": [
+        "categories"
+      ]
     }
   ]
 }
