@@ -4,7 +4,7 @@
    "agent": "Cal",
    "card": "categories-206",
    "claimed": 1797103278.119,
-   "last_sign_minutes_ago": 0.1,
+   "last_sign_minutes_ago": 0.0,
    "minutes_in_hand": 0.2,
    "minutes_left": null,
    "module": "categories",
@@ -21,7 +21,7 @@
    "agent": "Bea",
    "card": "store-205",
    "claimed": 1797103278.128,
-   "last_sign_minutes_ago": 0.1,
+   "last_sign_minutes_ago": 0.2,
    "minutes_in_hand": 0.2,
    "minutes_left": null,
    "module": "store",
@@ -75,6 +75,6 @@
   "Bea",
   "Cal"
  ],
- "written": 1797103290.7,
- "written_at": "2026-12-12 19:21:30 UTC"
+ "written": 1797103291.2,
+ "written_at": "2026-12-12 19:21:31 UTC"
 }
