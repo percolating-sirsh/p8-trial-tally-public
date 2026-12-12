@@ -1657,6 +1657,14 @@
       "surface": [
         "store"
       ]
+    },
+    {
+      "id": "categories-158",
+      "module": "categories",
+      "title": "Hold rule 158",
+      "surface": [
+        "categories"
+      ]
     }
   ]
 }
