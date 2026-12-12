@@ -2841,6 +2841,14 @@
       "surface": [
         "budget"
       ]
+    },
+    {
+      "id": "report-300",
+      "module": "report",
+      "title": "Hold rule 300",
+      "surface": [
+        "report"
+      ]
     }
   ]
 }
