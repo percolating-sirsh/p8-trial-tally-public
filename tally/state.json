@@ -4,7 +4,7 @@
    "agent": "Dee",
    "card": "budget-147",
    "claimed": 1797102907.769,
-   "last_sign_minutes_ago": 0.1,
+   "last_sign_minutes_ago": 0.2,
    "minutes_in_hand": 0.2,
    "minutes_left": null,
    "module": "budget",
@@ -37,7 +37,7 @@
   {
    "agent": "Ada",
    "card": "contract-145",
-   "minutes_ago": 0.4,
+   "minutes_ago": 0.5,
    "state": "finished"
   },
   {
@@ -68,13 +68,13 @@
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "28a6370f5585e1ecee66c771b095d3c63284f91e",
-  "subject": "store: rule 145 is held"
+  "commit": "49d811432769826cd13764d7eae7c64c724febc8",
+  "subject": "budget: rule 147 is held"
  },
  "working": [
   "Bea",
   "Dee"
  ],
- "written": 1797102920.5,
- "written_at": "2026-12-12 19:15:20 UTC"
+ "written": 1797102921.7,
+ "written_at": "2026-12-12 19:15:21 UTC"
 }
