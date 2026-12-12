@@ -18,6 +18,23 @@
    ]
   },
   {
+   "agent": "Eve",
+   "card": "report-032",
+   "claimed": 1797102149.351,
+   "last_sign_minutes_ago": 0.0,
+   "minutes_in_hand": 0.0,
+   "minutes_left": null,
+   "module": "report",
+   "note": null,
+   "of": null,
+   "reason": null,
+   "state": "working",
+   "step": null,
+   "surface": [
+    "report"
+   ]
+  },
+  {
    "agent": "Bea",
    "card": "store-029",
    "claimed": 1797102149.346,
@@ -43,7 +60,7 @@
   {
    "agent": "Bob",
    "card": "join-store",
-   "minutes_ago": 0.5,
+   "minutes_ago": 0.6,
    "state": "finished"
   },
   {
@@ -53,29 +70,21 @@
    "state": "finished"
   },
   {
-   "agent": "Eve",
-   "card": "report-028",
-   "minutes_ago": 0.1,
-   "state": "finished"
-  },
-  {
    "agent": "Fin",
    "card": "build-cli",
-   "minutes_ago": 4.9,
+   "minutes_ago": 5.0,
    "state": "finished"
   }
  ],
  "faults": [
-  "fault line: the card categories-030 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
-  "fault line: the card report-032 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
+  "fault line: the card categories-030 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
  ],
  "needs_unclaimed": {
   "count": 0,
   "oldest_minutes": null
  },
  "open_unheld": [
-  "categories-030",
-  "report-032"
+  "categories-030"
  ],
  "project": "tally",
  "trunk": {
@@ -85,8 +94,9 @@
  },
  "working": [
   "Bea",
-  "Dee"
+  "Dee",
+  "Eve"
  ],
- "written": 1797102150.3,
- "written_at": "2026-12-12 19:02:30 UTC"
+ "written": 1797102151.0,
+ "written_at": "2026-12-12 19:02:31 UTC"
 }
