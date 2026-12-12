@@ -55,7 +55,7 @@
   {
    "agent": "Eve",
    "card": "report-024",
-   "minutes_ago": 0.0,
+   "minutes_ago": 0.1,
    "state": "finished"
   },
   {
@@ -74,13 +74,13 @@
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "dd00f4a4158ed9b10bea223e842ec6d5d7fc08a7",
-  "subject": "store: rule 21 is held"
+  "commit": "4ee9f648ae1aaf0492a37b8f27d0abf0d60ea2cb",
+  "subject": "categories: rule 22 is held"
  },
  "working": [
   "Bea",
   "Cal"
  ],
- "written": 1797102093.6,
- "written_at": "2026-12-12 19:01:33 UTC"
+ "written": 1797102095.3,
+ "written_at": "2026-12-12 19:01:35 UTC"
 }
