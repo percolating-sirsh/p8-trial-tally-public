@@ -2001,6 +2001,14 @@
       "surface": [
         "categories"
       ]
+    },
+    {
+      "id": "budget-199",
+      "module": "budget",
+      "title": "Hold rule 199",
+      "surface": [
+        "budget"
+      ]
     }
   ]
 }
