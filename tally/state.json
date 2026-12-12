@@ -18,23 +18,6 @@
    ]
   },
   {
-   "agent": "Eve",
-   "card": "report-064",
-   "claimed": 1797102361.619,
-   "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.3,
-   "minutes_left": null,
-   "module": "report",
-   "note": null,
-   "of": null,
-   "reason": null,
-   "state": "working",
-   "step": null,
-   "surface": [
-    "report"
-   ]
-  },
-  {
    "agent": "Ada",
    "card": "contract-049",
    "minutes_ago": 1.7,
@@ -59,9 +42,15 @@
    "state": "finished"
   },
   {
+   "agent": "Eve",
+   "card": "report-064",
+   "minutes_ago": 0.0,
+   "state": "finished"
+  },
+  {
    "agent": "Fin",
    "card": "build-cli",
-   "minutes_ago": 8.7,
+   "minutes_ago": 8.8,
    "state": "finished"
   }
  ],
@@ -78,9 +67,8 @@
   "subject": "categories: rule 62 is held"
  },
  "working": [
-  "Cal",
-  "Eve"
+  "Cal"
  ],
- "written": 1797102378.1,
+ "written": 1797102379.0,
  "written_at": "2026-12-12 19:06:18 UTC"
 }
