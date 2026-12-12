@@ -18,23 +18,6 @@
    ]
   },
   {
-   "agent": "Eve",
-   "card": "report-156",
-   "claimed": 1797102950.468,
-   "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.2,
-   "minutes_left": null,
-   "module": "report",
-   "note": null,
-   "of": null,
-   "reason": null,
-   "state": "working",
-   "step": null,
-   "surface": [
-    "report"
-   ]
-  },
-  {
    "agent": "Ada",
    "card": "contract-145",
    "minutes_ago": 1.2,
@@ -55,6 +38,12 @@
   {
    "agent": "Dee",
    "card": "budget-155",
+   "minutes_ago": 0.1,
+   "state": "finished"
+  },
+  {
+   "agent": "Eve",
+   "card": "report-156",
    "minutes_ago": 0.0,
    "state": "finished"
   }
@@ -72,9 +61,8 @@
   "subject": "categories: rule 154 is held"
  },
  "working": [
-  "Cal",
-  "Eve"
+  "Cal"
  ],
- "written": 1797102964.7,
- "written_at": "2026-12-12 19:16:04 UTC"
+ "written": 1797102965.3,
+ "written_at": "2026-12-12 19:16:05 UTC"
 }
