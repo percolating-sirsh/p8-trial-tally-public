@@ -1,23 +1,6 @@
 {
  "agents": [
   {
-   "agent": "Eve",
-   "card": "report-084",
-   "claimed": 1797102498.674,
-   "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.2,
-   "minutes_left": null,
-   "module": "report",
-   "note": null,
-   "of": null,
-   "reason": null,
-   "state": "working",
-   "step": null,
-   "surface": [
-    "report"
-   ]
-  },
-  {
    "agent": "Ada",
    "card": "contract-073",
    "minutes_ago": 1.3,
@@ -46,6 +29,12 @@
    "card": "budget-083",
    "minutes_ago": 0.0,
    "state": "finished"
+  },
+  {
+   "agent": "Eve",
+   "card": "report-084",
+   "minutes_ago": 0.0,
+   "state": "finished"
   }
  ],
  "faults": [],
@@ -60,9 +49,7 @@
   "commit": "18ae5b875654845e925f61164db07a4b0a46f18c",
   "subject": "report: rule 84 is held"
  },
- "working": [
-  "Eve"
- ],
- "written": 1797102513.0,
+ "working": [],
+ "written": 1797102513.4,
  "written_at": "2026-12-12 19:08:33 UTC"
 }
