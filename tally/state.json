@@ -4,7 +4,7 @@
    "agent": "Dee",
    "card": "budget-211",
    "claimed": 1797103301.05,
-   "last_sign_minutes_ago": 0.0,
+   "last_sign_minutes_ago": 0.1,
    "minutes_in_hand": 0.1,
    "minutes_left": null,
    "module": "budget",
@@ -90,8 +90,8 @@
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "7fa8b9e9b5766d59bac87759ef6e5ce589cb05d7",
-  "subject": "categories: rule 210 is held"
+  "commit": "44421802c8051c42dc52c5ebb60c580bfc04b8c9",
+  "subject": "store: rule 209 is held"
  },
  "working": [
   "Bea",
@@ -99,6 +99,6 @@
   "Dee",
   "Eve"
  ],
- "written": 1797103308.4,
- "written_at": "2026-12-12 19:21:48 UTC"
+ "written": 1797103309.7,
+ "written_at": "2026-12-12 19:21:49 UTC"
 }
