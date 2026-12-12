@@ -21,7 +21,7 @@
   {
    "agent": "Cal",
    "card": "categories-270",
-   "minutes_ago": 0.0,
+   "minutes_ago": 0.1,
    "state": "finished"
   },
   {
@@ -38,6 +38,7 @@
   }
  ],
  "faults": [
+  "fault line: the card budget-275 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card categories-274 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card store-273 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
  ],
@@ -46,16 +47,17 @@
   "oldest_minutes": null
  },
  "open_unheld": [
+  "budget-275",
   "categories-274",
   "store-273"
  ],
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "de8baf889f1dafbfa8a4e4d77de5f6185848b79b",
-  "subject": "card: Hold rule 274"
+  "commit": "73268a216cab2a5ee70f1310c5609d5b23cc2704",
+  "subject": "card: Hold rule 275"
  },
  "working": [],
- "written": 1797103704.1,
- "written_at": "2026-12-12 19:28:24 UTC"
+ "written": 1797103705.1,
+ "written_at": "2026-12-12 19:28:25 UTC"
 }
