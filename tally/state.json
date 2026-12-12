@@ -3,19 +3,8 @@
   {
    "agent": "Ada",
    "card": "7-first-cards",
-   "claimed": 1797101781.782,
-   "last_sign_minutes_ago": 0.1,
-   "minutes_in_hand": 2.0,
-   "minutes_left": null,
-   "module": "project",
-   "note": null,
-   "of": null,
-   "reason": null,
-   "state": "working",
-   "step": null,
-   "surface": [
-    "project"
-   ]
+   "minutes_ago": 0.0,
+   "state": "finished"
   },
   {
    "agent": "Bea",
@@ -66,9 +55,7 @@
   "commit": "588b38999d7b65e96b140f7d7fd77b2759c812c2",
   "subject": "project: the first building cards are cut and the README says how to run tally"
  },
- "working": [
-  "Ada"
- ],
- "written": 1797101901.8,
- "written_at": "2026-12-12 18:58:21 UTC"
+ "working": [],
+ "written": 1797101902.2,
+ "written_at": "2026-12-12 18:58:22 UTC"
 }
