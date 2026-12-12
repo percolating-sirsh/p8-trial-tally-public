@@ -3,7 +3,7 @@
   {
    "agent": "Ada",
    "card": "contract-049",
-   "minutes_ago": 1.3,
+   "minutes_ago": 1.4,
    "state": "finished"
   },
   {
@@ -15,13 +15,13 @@
   {
    "agent": "Bob",
    "card": "join-store-2",
-   "minutes_ago": 1.2,
+   "minutes_ago": 1.3,
    "state": "finished"
   },
   {
    "agent": "Cal",
    "card": "categories-058",
-   "minutes_ago": 0.2,
+   "minutes_ago": 0.3,
    "state": "finished"
   },
   {
@@ -33,29 +33,33 @@
   {
    "agent": "Eve",
    "card": "report-060",
-   "minutes_ago": 0.1,
+   "minutes_ago": 0.2,
    "state": "finished"
   },
   {
    "agent": "Fin",
    "card": "build-cli",
-   "minutes_ago": 8.3,
+   "minutes_ago": 8.4,
    "state": "finished"
   }
  ],
- "faults": [],
+ "faults": [
+  "fault line: the card store-061 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
+ ],
  "needs_unclaimed": {
   "count": 0,
   "oldest_minutes": null
  },
- "open_unheld": [],
+ "open_unheld": [
+  "store-061"
+ ],
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "20a43fe40e49e3ef040dd20662ee48a924a9bf0a",
-  "subject": "store: rule 57 is held"
+  "commit": "8345250b66472f3b7a2f25244ed5280c51264d3a",
+  "subject": "card: Hold rule 61"
  },
  "working": [],
- "written": 1797102354.1,
- "written_at": "2026-12-12 19:05:54 UTC"
+ "written": 1797102355.7,
+ "written_at": "2026-12-12 19:05:55 UTC"
 }
