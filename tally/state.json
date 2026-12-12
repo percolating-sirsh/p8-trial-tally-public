@@ -21,7 +21,7 @@
    "agent": "Bea",
    "card": "store-005",
    "claimed": 1797101969.817,
-   "last_sign_minutes_ago": 0.1,
+   "last_sign_minutes_ago": 0.2,
    "minutes_in_hand": 0.2,
    "minutes_left": null,
    "module": "store",
@@ -37,7 +37,7 @@
   {
    "agent": "Ada",
    "card": "7-first-cards",
-   "minutes_ago": 1.3,
+   "minutes_ago": 1.4,
    "state": "finished"
   },
   {
@@ -61,7 +61,7 @@
   {
    "agent": "Fin",
    "card": "build-cli",
-   "minutes_ago": 2.1,
+   "minutes_ago": 2.2,
    "state": "finished"
   }
  ],
@@ -74,13 +74,13 @@
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "9784491e37971d47a839e44acc4baa8646684853",
-  "subject": "report: rule 8 is held"
+  "commit": "fa0ceaeef4da96cc3da9de52ac10fb75833b2490",
+  "subject": "store: rule 5 is held"
  },
  "working": [
   "Bea",
   "Eve"
  ],
- "written": 1797101982.2,
- "written_at": "2026-12-12 18:59:42 UTC"
+ "written": 1797101983.9,
+ "written_at": "2026-12-12 18:59:43 UTC"
 }
