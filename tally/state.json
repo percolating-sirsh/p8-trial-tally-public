@@ -3,7 +3,7 @@
   {
    "agent": "Ada",
    "card": "contract-073",
-   "minutes_ago": 0.1,
+   "minutes_ago": 0.2,
    "state": "finished"
   },
   {
@@ -15,7 +15,7 @@
   {
    "agent": "Bob",
    "card": "join-store-3",
-   "minutes_ago": 0.0,
+   "minutes_ago": 0.1,
    "state": "finished"
   },
   {
@@ -33,7 +33,7 @@
   {
    "agent": "Eve",
    "card": "report-072",
-   "minutes_ago": 0.3,
+   "minutes_ago": 0.4,
    "state": "finished"
   },
   {
@@ -44,6 +44,7 @@
   }
  ],
  "faults": [
+  "fault line: the card budget-075 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card categories-074 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card store-073 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
  ],
@@ -52,16 +53,17 @@
   "oldest_minutes": null
  },
  "open_unheld": [
+  "budget-075",
   "categories-074",
   "store-073"
  ],
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "ea9e83763af59434db52fd834e919eff2b2829de",
-  "subject": "card: Hold rule 74"
+  "commit": "747de81b7de568e91781fbe5047a639edc787119",
+  "subject": "card: Hold rule 75"
  },
  "working": [],
- "written": 1797102443.7,
- "written_at": "2026-12-12 19:07:23 UTC"
+ "written": 1797102444.7,
+ "written_at": "2026-12-12 19:07:24 UTC"
 }
