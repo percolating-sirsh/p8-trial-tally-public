@@ -2297,6 +2297,14 @@
       "surface": [
         "categories"
       ]
+    },
+    {
+      "id": "budget-235",
+      "module": "budget",
+      "title": "Hold rule 235",
+      "surface": [
+        "budget"
+      ]
     }
   ]
 }
