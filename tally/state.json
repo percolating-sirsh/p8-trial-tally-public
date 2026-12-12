@@ -5,7 +5,7 @@
    "card": "budget-115",
    "claimed": 1797102681.749,
    "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.1,
+   "minutes_in_hand": 0.2,
    "minutes_left": null,
    "module": "budget",
    "note": null,
@@ -22,7 +22,7 @@
    "card": "categories-114",
    "claimed": 1797102681.756,
    "last_sign_minutes_ago": 0.1,
-   "minutes_in_hand": 0.1,
+   "minutes_in_hand": 0.2,
    "minutes_left": null,
    "module": "categories",
    "note": null,
@@ -39,7 +39,7 @@
    "card": "report-116",
    "claimed": 1797102681.756,
    "last_sign_minutes_ago": 0.1,
-   "minutes_in_hand": 0.1,
+   "minutes_in_hand": 0.2,
    "minutes_left": null,
    "module": "report",
    "note": null,
@@ -79,14 +79,14 @@
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "697745d8239b0257a14525d7ef7fed4f1b7b4954",
-  "subject": "budget: rule 115 is held"
+  "commit": "1660a5219a30b298448d0a9100cceb796d21464a",
+  "subject": "report: rule 116 is held"
  },
  "working": [
   "Cal",
   "Dee",
   "Eve"
  ],
- "written": 1797102690.6,
- "written_at": "2026-12-12 19:11:30 UTC"
+ "written": 1797102691.9,
+ "written_at": "2026-12-12 19:11:31 UTC"
 }
