@@ -49,7 +49,7 @@
   {
    "agent": "Bob",
    "card": "join-store-8",
-   "minutes_ago": 0.5,
+   "minutes_ago": 0.6,
    "state": "finished"
   },
   {
@@ -75,6 +75,6 @@
   "Cal",
   "Dee"
  ],
- "written": 1797103233.2,
+ "written": 1797103233.7,
  "written_at": "2026-12-12 19:20:33 UTC"
 }
