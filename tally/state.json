@@ -38,7 +38,7 @@
    "agent": "Eve",
    "card": "report-232",
    "claimed": 1797103428.831,
-   "last_sign_minutes_ago": 0.1,
+   "last_sign_minutes_ago": 0.0,
    "minutes_in_hand": 0.1,
    "minutes_left": null,
    "module": "report",
@@ -90,8 +90,8 @@
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "4b3774ec2d29c2b87dbc981693ec1b6065f0f04c",
-  "subject": "card: Hold rule 232"
+  "commit": "5c1d8eb76b81bffb8741c87bc13563475dc44b75",
+  "subject": "budget: rule 231 is held"
  },
  "working": [
   "Bea",
@@ -99,6 +99,6 @@
   "Dee",
   "Eve"
  ],
- "written": 1797103432.4,
- "written_at": "2026-12-12 19:23:52 UTC"
+ "written": 1797103433.1,
+ "written_at": "2026-12-12 19:23:53 UTC"
 }
