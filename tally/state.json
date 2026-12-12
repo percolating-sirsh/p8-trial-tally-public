@@ -5,7 +5,7 @@
    "card": "categories-186",
    "claimed": 1797103155.186,
    "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.0,
+   "minutes_in_hand": 0.1,
    "minutes_left": null,
    "module": "categories",
    "note": null,
@@ -22,7 +22,7 @@
    "card": "report-188",
    "claimed": 1797103155.197,
    "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.0,
+   "minutes_in_hand": 0.1,
    "minutes_left": null,
    "module": "report",
    "note": null,
@@ -39,7 +39,7 @@
    "card": "store-185",
    "claimed": 1797103155.186,
    "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.0,
+   "minutes_in_hand": 0.1,
    "minutes_left": null,
    "module": "store",
    "note": null,
@@ -54,13 +54,13 @@
   {
    "agent": "Ada",
    "card": "contract-169",
-   "minutes_ago": 1.7,
+   "minutes_ago": 1.8,
    "state": "finished"
   },
   {
    "agent": "Bob",
    "card": "join-store-7",
-   "minutes_ago": 1.6,
+   "minutes_ago": 1.7,
    "state": "finished"
   },
   {
@@ -83,14 +83,14 @@
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "78c74006136f78a4c9f897d3c298c70fd96de3b6",
-  "subject": "card: Hold rule 188"
+  "commit": "aa234a0a442bef9a57fcbf4ebfddec1d34692e61",
+  "subject": "store: rule 185 is held"
  },
  "working": [
   "Bea",
   "Cal",
   "Eve"
  ],
- "written": 1797103157.8,
- "written_at": "2026-12-12 19:19:17 UTC"
+ "written": 1797103158.4,
+ "written_at": "2026-12-12 19:19:18 UTC"
 }
