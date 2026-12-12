@@ -52,26 +52,15 @@
    ]
   },
   {
-   "agent": "Bea",
-   "card": "store-273",
-   "claimed": 1797103707.068,
-   "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.1,
-   "minutes_left": null,
-   "module": "store",
-   "note": null,
-   "of": null,
-   "reason": null,
-   "state": "working",
-   "step": null,
-   "surface": [
-    "store"
-   ]
-  },
-  {
    "agent": "Ada",
    "card": "contract-265",
    "minutes_ago": 1.1,
+   "state": "finished"
+  },
+  {
+   "agent": "Bea",
+   "card": "store-273",
+   "minutes_ago": 0.0,
    "state": "finished"
   },
   {
@@ -94,11 +83,10 @@
   "subject": "categories: rule 274 is held"
  },
  "working": [
-  "Bea",
   "Cal",
   "Dee",
   "Eve"
  ],
- "written": 1797103714.9,
- "written_at": "2026-12-12 19:28:34 UTC"
+ "written": 1797103715.4,
+ "written_at": "2026-12-12 19:28:35 UTC"
 }
