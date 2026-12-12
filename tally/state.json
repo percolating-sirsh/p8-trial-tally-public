@@ -37,13 +37,13 @@
   {
    "agent": "Ada",
    "card": "contract-145",
-   "minutes_ago": 1.1,
+   "minutes_ago": 1.2,
    "state": "finished"
   },
   {
    "agent": "Bea",
    "card": "store-153",
-   "minutes_ago": 0.0,
+   "minutes_ago": 0.1,
    "state": "finished"
   },
   {
@@ -75,6 +75,6 @@
   "Cal",
   "Eve"
  ],
- "written": 1797102962.4,
+ "written": 1797102963.0,
  "written_at": "2026-12-12 19:16:02 UTC"
 }
