@@ -38,7 +38,7 @@
    "agent": "Cal",
    "card": "build-categories",
    "claimed": 1797101832.355,
-   "last_sign_minutes_ago": 0.1,
+   "last_sign_minutes_ago": 0.0,
    "minutes_in_hand": 0.2,
    "minutes_left": null,
    "module": "categories",
@@ -106,8 +106,8 @@
    "agent": "Bob",
    "card": "join-budget-categories-report-store",
    "claimed": 1797101738.245,
-   "last_sign_minutes_ago": 1.7,
-   "minutes_in_hand": 1.7,
+   "last_sign_minutes_ago": 1.8,
+   "minutes_in_hand": 1.8,
    "minutes_left": null,
    "module": "app",
    "note": null,
@@ -141,6 +141,6 @@
   "Eve",
   "Fin"
  ],
- "written": 1797101842.9,
- "written_at": "2026-12-12 18:57:22 UTC"
+ "written": 1797101843.4,
+ "written_at": "2026-12-12 18:57:23 UTC"
 }
