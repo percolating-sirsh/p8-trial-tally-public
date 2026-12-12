@@ -4,7 +4,7 @@
    "agent": "Dee",
    "card": "budget-063",
    "claimed": 1797102361.616,
-   "last_sign_minutes_ago": 0.0,
+   "last_sign_minutes_ago": 0.1,
    "minutes_in_hand": 0.1,
    "minutes_left": null,
    "module": "budget",
@@ -38,7 +38,7 @@
    "agent": "Eve",
    "card": "report-064",
    "claimed": 1797102361.619,
-   "last_sign_minutes_ago": 0.1,
+   "last_sign_minutes_ago": 0.0,
    "minutes_in_hand": 0.1,
    "minutes_left": null,
    "module": "report",
@@ -71,19 +71,19 @@
   {
    "agent": "Ada",
    "card": "contract-049",
-   "minutes_ago": 1.5,
+   "minutes_ago": 1.6,
    "state": "finished"
   },
   {
    "agent": "Bob",
    "card": "join-store-2",
-   "minutes_ago": 1.4,
+   "minutes_ago": 1.5,
    "state": "finished"
   },
   {
    "agent": "Fin",
    "card": "build-cli",
-   "minutes_ago": 8.5,
+   "minutes_ago": 8.6,
    "state": "finished"
   }
  ],
@@ -96,8 +96,8 @@
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "f9ddf1f4a0d2dd3c4837b8d03206abb1b4dd9af3",
-  "subject": "card: Hold rule 64"
+  "commit": "124496c3b1c7d3a518bce421b21db0353d53638c",
+  "subject": "budget: rule 63 is held"
  },
  "working": [
   "Bea",
@@ -105,6 +105,6 @@
   "Dee",
   "Eve"
  ],
- "written": 1797102366.6,
- "written_at": "2026-12-12 19:06:06 UTC"
+ "written": 1797102367.5,
+ "written_at": "2026-12-12 19:06:07 UTC"
 }
