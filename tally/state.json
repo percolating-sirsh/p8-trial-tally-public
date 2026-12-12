@@ -4,7 +4,7 @@
    "agent": "Dee",
    "card": "budget-179",
    "claimed": 1797103111.792,
-   "last_sign_minutes_ago": 0.1,
+   "last_sign_minutes_ago": 0.0,
    "minutes_in_hand": 0.1,
    "minutes_left": null,
    "module": "budget",
@@ -55,7 +55,7 @@
    "agent": "Bea",
    "card": "store-177",
    "claimed": 1797103111.767,
-   "last_sign_minutes_ago": 0.0,
+   "last_sign_minutes_ago": 0.1,
    "minutes_in_hand": 0.1,
    "minutes_left": null,
    "module": "store",
@@ -90,8 +90,8 @@
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "0a539fd5ad856181ad618fdb26d05be299957dc0",
-  "subject": "report: rule 180 is held"
+  "commit": "f7d3ab62e413c7819e28fedd049536281c78a5af",
+  "subject": "categories: rule 178 is held"
  },
  "working": [
   "Bea",
@@ -99,6 +99,6 @@
   "Dee",
   "Eve"
  ],
- "written": 1797103117.7,
- "written_at": "2026-12-12 19:18:37 UTC"
+ "written": 1797103118.3,
+ "written_at": "2026-12-12 19:18:38 UTC"
 }
