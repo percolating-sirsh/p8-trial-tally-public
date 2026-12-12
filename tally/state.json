@@ -1,6 +1,23 @@
 {
  "agents": [
   {
+   "agent": "Cal",
+   "card": "categories-014",
+   "claimed": 1797102021.993,
+   "last_sign_minutes_ago": 0.0,
+   "minutes_in_hand": 0.0,
+   "minutes_left": null,
+   "module": "categories",
+   "note": null,
+   "of": null,
+   "reason": null,
+   "state": "working",
+   "step": null,
+   "surface": [
+    "categories"
+   ]
+  },
+  {
    "agent": "Ada",
    "card": "7-first-cards",
    "minutes_ago": 2.0,
@@ -16,12 +33,6 @@
    "agent": "Bob",
    "card": "join-budget-categories-report-store",
    "minutes_ago": 2.2,
-   "state": "finished"
-  },
-  {
-   "agent": "Cal",
-   "card": "categories-010",
-   "minutes_ago": 0.1,
    "state": "finished"
   },
   {
@@ -45,7 +56,6 @@
  ],
  "faults": [
   "fault line: the card budget-015 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
-  "fault line: the card categories-014 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card report-016 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card store-013 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
  ],
@@ -55,7 +65,6 @@
  },
  "open_unheld": [
   "budget-015",
-  "categories-014",
   "report-016",
   "store-013"
  ],
@@ -65,7 +74,9 @@
   "commit": "8963f1d26b28a3f9099292228a03fdd4efbb2e62",
   "subject": "card: Hold rule 16"
  },
- "working": [],
- "written": 1797102020.9,
- "written_at": "2026-12-12 19:00:20 UTC"
+ "working": [
+  "Cal"
+ ],
+ "written": 1797102022.2,
+ "written_at": "2026-12-12 19:00:22 UTC"
 }
