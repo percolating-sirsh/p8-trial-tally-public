@@ -4,7 +4,7 @@
    "agent": "Dee",
    "card": "budget-183",
    "claimed": 1797103135.2,
-   "last_sign_minutes_ago": 0.0,
+   "last_sign_minutes_ago": 0.1,
    "minutes_in_hand": 0.1,
    "minutes_left": null,
    "module": "budget",
@@ -38,7 +38,7 @@
    "agent": "Eve",
    "card": "report-184",
    "claimed": 1797103135.21,
-   "last_sign_minutes_ago": 0.1,
+   "last_sign_minutes_ago": 0.0,
    "minutes_in_hand": 0.1,
    "minutes_left": null,
    "module": "report",
@@ -71,13 +71,13 @@
   {
    "agent": "Ada",
    "card": "contract-169",
-   "minutes_ago": 1.4,
+   "minutes_ago": 1.5,
    "state": "finished"
   },
   {
    "agent": "Bob",
    "card": "join-store-7",
-   "minutes_ago": 1.3,
+   "minutes_ago": 1.4,
    "state": "finished"
   }
  ],
@@ -99,6 +99,6 @@
   "Dee",
   "Eve"
  ],
- "written": 1797103139.7,
- "written_at": "2026-12-12 19:18:59 UTC"
+ "written": 1797103140.4,
+ "written_at": "2026-12-12 19:19:00 UTC"
 }
