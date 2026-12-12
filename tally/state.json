@@ -1,23 +1,6 @@
 {
  "agents": [
   {
-   "agent": "Eve",
-   "card": "report-100",
-   "claimed": 1797102598.576,
-   "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.2,
-   "minutes_left": null,
-   "module": "report",
-   "note": null,
-   "of": null,
-   "reason": null,
-   "state": "working",
-   "step": null,
-   "surface": [
-    "report"
-   ]
-  },
-  {
    "agent": "Ada",
    "card": "contract-097",
    "minutes_ago": 0.4,
@@ -46,6 +29,12 @@
    "card": "budget-099",
    "minutes_ago": 0.0,
    "state": "finished"
+  },
+  {
+   "agent": "Eve",
+   "card": "report-100",
+   "minutes_ago": 0.0,
+   "state": "finished"
   }
  ],
  "faults": [],
@@ -60,9 +49,7 @@
   "commit": "a8c071cf77a4200089fce718ef9bf28ed4bbe797",
   "subject": "report: rule 100 is held"
  },
- "working": [
-  "Eve"
- ],
- "written": 1797102612.8,
- "written_at": "2026-12-12 19:10:12 UTC"
+ "working": [],
+ "written": 1797102613.2,
+ "written_at": "2026-12-12 19:10:13 UTC"
 }
