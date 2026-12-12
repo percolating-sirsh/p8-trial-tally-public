@@ -2593,6 +2593,14 @@
       "surface": [
         "store"
       ]
+    },
+    {
+      "id": "categories-270",
+      "module": "categories",
+      "title": "Hold rule 270",
+      "surface": [
+        "categories"
+      ]
     }
   ]
 }
