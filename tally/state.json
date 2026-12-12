@@ -85,14 +85,14 @@
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "3a9ac898b20149a12d2fb4357a691b06b93a8c58",
-  "subject": "budget: rule 59 is held"
+  "commit": "8131a8f22d943482dafb9334a8a22c5c806a7622",
+  "subject": "report: rule 60 is held"
  },
  "working": [
   "Bea",
   "Dee",
   "Eve"
  ],
- "written": 1797102340.8,
- "written_at": "2026-12-12 19:05:40 UTC"
+ "written": 1797102342.0,
+ "written_at": "2026-12-12 19:05:41 UTC"
 }
