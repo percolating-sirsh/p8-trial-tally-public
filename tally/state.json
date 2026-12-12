@@ -3,7 +3,7 @@
   {
    "agent": "Ada",
    "card": "contract-025",
-   "minutes_ago": 0.1,
+   "minutes_ago": 0.2,
    "state": "finished"
   },
   {
@@ -33,7 +33,7 @@
   {
    "agent": "Eve",
    "card": "report-024",
-   "minutes_ago": 0.4,
+   "minutes_ago": 0.5,
    "state": "finished"
   },
   {
@@ -43,19 +43,23 @@
    "state": "finished"
   }
  ],
- "faults": [],
+ "faults": [
+  "fault line: the card store-025 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
+ ],
  "needs_unclaimed": {
   "count": 0,
   "oldest_minutes": null
  },
- "open_unheld": [],
+ "open_unheld": [
+  "store-025"
+ ],
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "0ef0d42aa95d350ee66bb40cc6c49e69a0951f7e",
-  "subject": "app: joined after contract revision 6"
+  "commit": "0404db51e1746805e8f4295d0ce3f262d9b954eb",
+  "subject": "card: Hold rule 25"
  },
  "working": [],
- "written": 1797102118.0,
- "written_at": "2026-12-12 19:01:58 UTC"
+ "written": 1797102119.3,
+ "written_at": "2026-12-12 19:01:59 UTC"
 }
