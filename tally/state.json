@@ -1,23 +1,6 @@
 {
  "agents": [
   {
-   "agent": "Eve",
-   "card": "report-176",
-   "claimed": 1797103088.888,
-   "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.3,
-   "minutes_left": null,
-   "module": "report",
-   "note": null,
-   "of": null,
-   "reason": null,
-   "state": "working",
-   "step": null,
-   "surface": [
-    "report"
-   ]
-  },
-  {
    "agent": "Ada",
    "card": "contract-169",
    "minutes_ago": 0.9,
@@ -46,6 +29,12 @@
    "card": "budget-175",
    "minutes_ago": 0.0,
    "state": "finished"
+  },
+  {
+   "agent": "Eve",
+   "card": "report-176",
+   "minutes_ago": 0.0,
+   "state": "finished"
   }
  ],
  "faults": [],
@@ -60,9 +49,7 @@
   "commit": "61f32af0c8188a0eac22375083e05200857ff5c5",
   "subject": "report: rule 176 is held"
  },
- "working": [
-  "Eve"
- ],
- "written": 1797103105.6,
- "written_at": "2026-12-12 19:18:25 UTC"
+ "working": [],
+ "written": 1797103106.1,
+ "written_at": "2026-12-12 19:18:26 UTC"
 }
