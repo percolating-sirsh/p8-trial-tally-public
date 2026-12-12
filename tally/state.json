@@ -1,6 +1,23 @@
 {
  "agents": [
   {
+   "agent": "Cal",
+   "card": "categories-106",
+   "claimed": 1797102641.776,
+   "last_sign_minutes_ago": 0.0,
+   "minutes_in_hand": 0.0,
+   "minutes_left": null,
+   "module": "categories",
+   "note": null,
+   "of": null,
+   "reason": null,
+   "state": "working",
+   "step": null,
+   "surface": [
+    "categories"
+   ]
+  },
+  {
    "agent": "Eve",
    "card": "report-108",
    "claimed": 1797102641.766,
@@ -36,12 +53,6 @@
    "state": "finished"
   },
   {
-   "agent": "Cal",
-   "card": "categories-102",
-   "minutes_ago": 0.2,
-   "state": "finished"
-  },
-  {
    "agent": "Dee",
    "card": "budget-103",
    "minutes_ago": 0.1,
@@ -50,7 +61,6 @@
  ],
  "faults": [
   "fault line: the card budget-107 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
-  "fault line: the card categories-106 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card store-105 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
  ],
  "needs_unclaimed": {
@@ -59,7 +69,6 @@
  },
  "open_unheld": [
   "budget-107",
-  "categories-106",
   "store-105"
  ],
  "project": "tally",
@@ -69,8 +78,9 @@
   "subject": "card: Hold rule 108"
  },
  "working": [
+  "Cal",
   "Eve"
  ],
- "written": 1797102641.9,
- "written_at": "2026-12-12 19:10:41 UTC"
+ "written": 1797102642.7,
+ "written_at": "2026-12-12 19:10:42 UTC"
 }
