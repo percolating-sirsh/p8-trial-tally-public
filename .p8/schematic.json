@@ -2153,6 +2153,14 @@
       "surface": [
         "contracts"
       ]
+    },
+    {
+      "id": "store-217",
+      "module": "store",
+      "title": "Hold rule 217",
+      "surface": [
+        "store"
+      ]
     }
   ]
 }
