@@ -4,8 +4,8 @@
    "agent": "Ada",
    "card": "7-first-cards",
    "claimed": 1797101781.782,
-   "last_sign_minutes_ago": 0.1,
-   "minutes_in_hand": 0.1,
+   "last_sign_minutes_ago": 0.2,
+   "minutes_in_hand": 0.2,
    "minutes_left": null,
    "module": "project",
    "note": null,
@@ -21,8 +21,8 @@
    "agent": "Bob",
    "card": "join-budget-categories-report-store",
    "claimed": 1797101738.245,
-   "last_sign_minutes_ago": 0.8,
-   "minutes_in_hand": 0.8,
+   "last_sign_minutes_ago": 0.9,
+   "minutes_in_hand": 0.9,
    "minutes_left": null,
    "module": "app",
    "note": null,
@@ -36,6 +36,7 @@
   }
  ],
  "faults": [
+  "fault line: the card build-budget is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card build-categories is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card build-store is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
  ],
@@ -44,19 +45,20 @@
   "oldest_minutes": null
  },
  "open_unheld": [
+  "build-budget",
   "build-categories",
   "build-store"
  ],
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "c4b0935d83e5cb2005d4d10fde1334b49e856762",
-  "subject": "card: Build categories"
+  "commit": "7e8f8efe98a7b7d5f774cf0b12331dcabc9dc014",
+  "subject": "card: Build budget"
  },
  "working": [
   "Ada",
   "Bob"
  ],
- "written": 1797101788.9,
- "written_at": "2026-12-12 18:56:28 UTC"
+ "written": 1797101792.4,
+ "written_at": "2026-12-12 18:56:32 UTC"
 }
