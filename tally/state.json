@@ -3,53 +3,57 @@
   {
    "agent": "Ada",
    "card": "contract-121",
-   "minutes_ago": 0.2,
+   "minutes_ago": 0.3,
    "state": "finished"
   },
   {
    "agent": "Bea",
    "card": "store-117",
-   "minutes_ago": 0.4,
+   "minutes_ago": 0.5,
    "state": "finished"
   },
   {
    "agent": "Bob",
    "card": "join-store-5",
-   "minutes_ago": 0.1,
+   "minutes_ago": 0.2,
    "state": "finished"
   },
   {
    "agent": "Cal",
    "card": "categories-118",
-   "minutes_ago": 0.4,
+   "minutes_ago": 0.5,
    "state": "finished"
   },
   {
    "agent": "Dee",
    "card": "budget-119",
-   "minutes_ago": 0.3,
+   "minutes_ago": 0.4,
    "state": "finished"
   },
   {
    "agent": "Eve",
    "card": "report-120",
-   "minutes_ago": 0.5,
+   "minutes_ago": 0.6,
    "state": "finished"
   }
  ],
- "faults": [],
+ "faults": [
+  "fault line: the card store-121 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
+ ],
  "needs_unclaimed": {
   "count": 0,
   "oldest_minutes": null
  },
- "open_unheld": [],
+ "open_unheld": [
+  "store-121"
+ ],
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "177ed5623d83db8e333cfb20fa00f968d770fc36",
-  "subject": "app: joined after contract revision 30"
+  "commit": "2e0a1ab7247fb6bf2d7bd0388f08258169c25240",
+  "subject": "card: Hold rule 121"
  },
  "working": [],
- "written": 1797102740.5,
- "written_at": "2026-12-12 19:12:20 UTC"
+ "written": 1797102745.9,
+ "written_at": "2026-12-12 19:12:25 UTC"
 }
