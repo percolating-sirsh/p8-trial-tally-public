@@ -3,7 +3,7 @@
   {
    "agent": "Ada",
    "card": "contract-121",
-   "minutes_ago": 1.1,
+   "minutes_ago": 1.2,
    "state": "finished"
   },
   {
@@ -15,7 +15,7 @@
   {
    "agent": "Bob",
    "card": "join-store-5",
-   "minutes_ago": 1.0,
+   "minutes_ago": 1.1,
    "state": "finished"
   },
   {
@@ -37,19 +37,23 @@
    "state": "finished"
   }
  ],
- "faults": [],
+ "faults": [
+  "fault line: the card store-129 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
+ ],
  "needs_unclaimed": {
   "count": 0,
   "oldest_minutes": null
  },
- "open_unheld": [],
+ "open_unheld": [
+  "store-129"
+ ],
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "188743150a6bd8d0b9ac8e10a87fe8d8d2355613",
-  "subject": "categories: rule 126 is held"
+  "commit": "78bf11f878ce00976d3eb801c1fcaae8150f9d5b",
+  "subject": "card: Hold rule 129"
  },
  "working": [],
- "written": 1797102796.9,
- "written_at": "2026-12-12 19:13:16 UTC"
+ "written": 1797102798.2,
+ "written_at": "2026-12-12 19:13:18 UTC"
 }
