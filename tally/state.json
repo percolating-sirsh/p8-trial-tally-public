@@ -21,7 +21,7 @@
   {
    "agent": "Cal",
    "card": "categories-158",
-   "minutes_ago": 0.1,
+   "minutes_ago": 0.2,
    "state": "finished"
   },
   {
@@ -50,6 +50,6 @@
   "subject": "report: rule 160 is held"
  },
  "working": [],
- "written": 1797102990.7,
- "written_at": "2026-12-12 19:16:30 UTC"
+ "written": 1797102991.7,
+ "written_at": "2026-12-12 19:16:31 UTC"
 }
