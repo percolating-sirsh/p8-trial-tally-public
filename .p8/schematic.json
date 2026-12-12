@@ -449,6 +449,14 @@
       "surface": [
         "report"
       ]
+    },
+    {
+      "id": "store-013",
+      "module": "store",
+      "title": "Hold rule 13",
+      "surface": [
+        "store"
+      ]
     }
   ]
 }
