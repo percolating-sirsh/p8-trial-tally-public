@@ -4,8 +4,8 @@
    "agent": "Dee",
    "card": "budget-027",
    "claimed": 1797102125.671,
-   "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.0,
+   "last_sign_minutes_ago": 0.1,
+   "minutes_in_hand": 0.1,
    "minutes_left": null,
    "module": "budget",
    "note": null,
@@ -21,8 +21,8 @@
    "agent": "Cal",
    "card": "categories-026",
    "claimed": 1797102125.666,
-   "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.0,
+   "last_sign_minutes_ago": 0.1,
+   "minutes_in_hand": 0.1,
    "minutes_left": null,
    "module": "categories",
    "note": null,
@@ -35,11 +35,28 @@
    ]
   },
   {
+   "agent": "Eve",
+   "card": "report-028",
+   "claimed": 1797102125.671,
+   "last_sign_minutes_ago": 0.1,
+   "minutes_in_hand": 0.1,
+   "minutes_left": null,
+   "module": "report",
+   "note": null,
+   "of": null,
+   "reason": null,
+   "state": "working",
+   "step": null,
+   "surface": [
+    "report"
+   ]
+  },
+  {
    "agent": "Bea",
    "card": "store-025",
    "claimed": 1797102125.664,
-   "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.0,
+   "last_sign_minutes_ago": 0.1,
+   "minutes_in_hand": 0.1,
    "minutes_left": null,
    "module": "store",
    "note": null,
@@ -64,28 +81,18 @@
    "state": "finished"
   },
   {
-   "agent": "Eve",
-   "card": "report-024",
-   "minutes_ago": 0.6,
-   "state": "finished"
-  },
-  {
    "agent": "Fin",
    "card": "build-cli",
    "minutes_ago": 4.6,
    "state": "finished"
   }
  ],
- "faults": [
-  "fault line: the card report-028 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
- ],
+ "faults": [],
  "needs_unclaimed": {
   "count": 0,
   "oldest_minutes": null
  },
- "open_unheld": [
-  "report-028"
- ],
+ "open_unheld": [],
  "project": "tally",
  "trunk": {
   "build": null,
@@ -95,8 +102,9 @@
  "working": [
   "Bea",
   "Cal",
-  "Dee"
+  "Dee",
+  "Eve"
  ],
- "written": 1797102128.0,
- "written_at": "2026-12-12 19:02:07 UTC"
+ "written": 1797102128.9,
+ "written_at": "2026-12-12 19:02:08 UTC"
 }
