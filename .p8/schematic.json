@@ -513,6 +513,14 @@
       "surface": [
         "report"
       ]
+    },
+    {
+      "id": "store-021",
+      "module": "store",
+      "title": "Hold rule 21",
+      "surface": [
+        "store"
+      ]
     }
   ]
 }
