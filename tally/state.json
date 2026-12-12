@@ -1,26 +1,15 @@
 {
  "agents": [
   {
-   "agent": "Bea",
-   "card": "store-045",
-   "claimed": 1797102249.996,
-   "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.3,
-   "minutes_left": null,
-   "module": "store",
-   "note": null,
-   "of": null,
-   "reason": null,
-   "state": "working",
-   "step": null,
-   "surface": [
-    "store"
-   ]
-  },
-  {
    "agent": "Ada",
    "card": "contract-025",
    "minutes_ago": 2.6,
+   "state": "finished"
+  },
+  {
+   "agent": "Bea",
+   "card": "store-045",
+   "minutes_ago": 0.0,
    "state": "finished"
   },
   {
@@ -66,9 +55,7 @@
   "commit": "2277b7da82b61d46ecaf738cafd6ebf510321da7",
   "subject": "store: rule 45 is held"
  },
- "working": [
-  "Bea"
- ],
- "written": 1797102265.9,
- "written_at": "2026-12-12 19:04:25 UTC"
+ "working": [],
+ "written": 1797102266.4,
+ "written_at": "2026-12-12 19:04:26 UTC"
 }
