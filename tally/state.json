@@ -18,6 +18,23 @@
    ]
   },
   {
+   "agent": "Cal",
+   "card": "categories-086",
+   "claimed": 1797102518.389,
+   "last_sign_minutes_ago": 0.0,
+   "minutes_in_hand": 0.0,
+   "minutes_left": null,
+   "module": "categories",
+   "note": null,
+   "of": null,
+   "reason": null,
+   "state": "working",
+   "step": null,
+   "surface": [
+    "categories"
+   ]
+  },
+  {
    "agent": "Eve",
    "card": "report-088",
    "claimed": 1797102518.392,
@@ -62,24 +79,14 @@
    "card": "join-store-3",
    "minutes_ago": 1.3,
    "state": "finished"
-  },
-  {
-   "agent": "Cal",
-   "card": "categories-082",
-   "minutes_ago": 0.2,
-   "state": "finished"
   }
  ],
- "faults": [
-  "fault line: the card categories-086 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
- ],
+ "faults": [],
  "needs_unclaimed": {
   "count": 0,
   "oldest_minutes": null
  },
- "open_unheld": [
-  "categories-086"
- ],
+ "open_unheld": [],
  "project": "tally",
  "trunk": {
   "build": null,
@@ -88,9 +95,10 @@
  },
  "working": [
   "Bea",
+  "Cal",
   "Dee",
   "Eve"
  ],
- "written": 1797102519.9,
- "written_at": "2026-12-12 19:08:39 UTC"
+ "written": 1797102520.5,
+ "written_at": "2026-12-12 19:08:40 UTC"
 }
