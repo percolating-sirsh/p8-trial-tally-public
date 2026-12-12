@@ -2825,6 +2825,14 @@
       "surface": [
         "store"
       ]
+    },
+    {
+      "id": "categories-298",
+      "module": "categories",
+      "title": "Hold rule 298",
+      "surface": [
+        "categories"
+      ]
     }
   ]
 }
