@@ -1,1 +1,1 @@
-"""Acceptance tests, last joined at round 42."""
+"""Acceptance tests, last joined at round 48."""
