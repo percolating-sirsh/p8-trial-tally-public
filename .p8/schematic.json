@@ -2401,6 +2401,14 @@
       "surface": [
         "categories"
       ]
+    },
+    {
+      "id": "budget-247",
+      "module": "budget",
+      "title": "Hold rule 247",
+      "surface": [
+        "budget"
+      ]
     }
   ]
 }
