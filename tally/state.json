@@ -1,6 +1,23 @@
 {
  "agents": [
   {
+   "agent": "Cal",
+   "card": "categories-294",
+   "claimed": 1797103843.621,
+   "last_sign_minutes_ago": 0.0,
+   "minutes_in_hand": 0.0,
+   "minutes_left": null,
+   "module": "categories",
+   "note": null,
+   "of": null,
+   "reason": null,
+   "state": "working",
+   "step": null,
+   "surface": [
+    "categories"
+   ]
+  },
+  {
    "agent": "Ada",
    "card": "contract-289",
    "minutes_ago": 0.5,
@@ -19,15 +36,9 @@
    "state": "finished"
   },
   {
-   "agent": "Cal",
-   "card": "categories-290",
-   "minutes_ago": 0.1,
-   "state": "finished"
-  },
-  {
    "agent": "Dee",
    "card": "budget-291",
-   "minutes_ago": 0.1,
+   "minutes_ago": 0.2,
    "state": "finished"
   },
   {
@@ -39,7 +50,6 @@
  ],
  "faults": [
   "fault line: the card budget-295 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
-  "fault line: the card categories-294 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card report-296 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card store-293 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
  ],
@@ -49,7 +59,6 @@
  },
  "open_unheld": [
   "budget-295",
-  "categories-294",
   "report-296",
   "store-293"
  ],
@@ -59,7 +68,9 @@
   "commit": "a1dc8f8d7b86e75f86bb26425465db8cb49857b2",
   "subject": "card: Hold rule 296"
  },
- "working": [],
- "written": 1797103842.0,
- "written_at": "2026-12-12 19:30:42 UTC"
+ "working": [
+  "Cal"
+ ],
+ "written": 1797103843.9,
+ "written_at": "2026-12-12 19:30:43 UTC"
 }
