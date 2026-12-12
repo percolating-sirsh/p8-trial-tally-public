@@ -27,29 +27,33 @@
   {
    "agent": "Dee",
    "card": "budget-163",
-   "minutes_ago": 0.1,
+   "minutes_ago": 0.2,
    "state": "finished"
   },
   {
    "agent": "Eve",
    "card": "report-164",
-   "minutes_ago": 0.0,
+   "minutes_ago": 0.1,
    "state": "finished"
   }
  ],
- "faults": [],
+ "faults": [
+  "fault line: the card store-165 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
+ ],
  "needs_unclaimed": {
   "count": 0,
   "oldest_minutes": null
  },
- "open_unheld": [],
+ "open_unheld": [
+  "store-165"
+ ],
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "97e287fd1c922ff9a068d04b5f6b923f5b614160",
-  "subject": "store: rule 161 is held"
+  "commit": "456792bbc77df9796a39c11aa6e10fde953db68b",
+  "subject": "card: Hold rule 165"
  },
  "working": [],
- "written": 1797103024.5,
- "written_at": "2026-12-12 19:17:04 UTC"
+ "written": 1797103025.7,
+ "written_at": "2026-12-12 19:17:05 UTC"
 }
