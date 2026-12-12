@@ -1,6 +1,23 @@
 {
  "agents": [
   {
+   "agent": "Cal",
+   "card": "categories-046",
+   "claimed": 1797102249.995,
+   "last_sign_minutes_ago": 0.0,
+   "minutes_in_hand": 0.0,
+   "minutes_left": null,
+   "module": "categories",
+   "note": null,
+   "of": null,
+   "reason": null,
+   "state": "working",
+   "step": null,
+   "surface": [
+    "categories"
+   ]
+  },
+  {
    "agent": "Eve",
    "card": "report-048",
    "claimed": 1797102249.996,
@@ -20,7 +37,7 @@
   {
    "agent": "Ada",
    "card": "contract-025",
-   "minutes_ago": 2.3,
+   "minutes_ago": 2.4,
    "state": "finished"
   },
   {
@@ -33,12 +50,6 @@
    "agent": "Bob",
    "card": "join-store",
    "minutes_ago": 2.2,
-   "state": "finished"
-  },
-  {
-   "agent": "Cal",
-   "card": "categories-042",
-   "minutes_ago": 0.1,
    "state": "finished"
   },
   {
@@ -56,7 +67,6 @@
  ],
  "faults": [
   "fault line: the card budget-047 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
-  "fault line: the card categories-046 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card store-045 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
  ],
  "needs_unclaimed": {
@@ -65,7 +75,6 @@
  },
  "open_unheld": [
   "budget-047",
-  "categories-046",
   "store-045"
  ],
  "project": "tally",
@@ -75,8 +84,9 @@
   "subject": "card: Hold rule 48"
  },
  "working": [
+  "Cal",
   "Eve"
  ],
- "written": 1797102250.2,
- "written_at": "2026-12-12 19:04:10 UTC"
+ "written": 1797102251.1,
+ "written_at": "2026-12-12 19:04:11 UTC"
 }
