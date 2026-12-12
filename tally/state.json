@@ -18,23 +18,6 @@
    ]
   },
   {
-   "agent": "Cal",
-   "card": "categories-106",
-   "claimed": 1797102641.776,
-   "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.2,
-   "minutes_left": null,
-   "module": "categories",
-   "note": null,
-   "of": null,
-   "reason": null,
-   "state": "working",
-   "step": null,
-   "surface": [
-    "categories"
-   ]
-  },
-  {
    "agent": "Bea",
    "card": "store-105",
    "claimed": 1797102641.765,
@@ -64,6 +47,12 @@
    "state": "finished"
   },
   {
+   "agent": "Cal",
+   "card": "categories-106",
+   "minutes_ago": 0.0,
+   "state": "finished"
+  },
+  {
    "agent": "Eve",
    "card": "report-108",
    "minutes_ago": 0.0,
@@ -84,9 +73,8 @@
  },
  "working": [
   "Bea",
-  "Cal",
   "Dee"
  ],
- "written": 1797102653.1,
+ "written": 1797102653.6,
  "written_at": "2026-12-12 19:10:53 UTC"
 }
