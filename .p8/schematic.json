@@ -345,6 +345,14 @@
       "surface": [
         "report"
       ]
+    },
+    {
+      "id": "build-cli",
+      "module": "cli",
+      "title": "Build cli",
+      "surface": [
+        "cli"
+      ]
     }
   ]
 }
