@@ -4,7 +4,7 @@
    "agent": "Cal",
    "card": "categories-114",
    "claimed": 1797102681.756,
-   "last_sign_minutes_ago": 0.1,
+   "last_sign_minutes_ago": 0.2,
    "minutes_in_hand": 0.2,
    "minutes_left": null,
    "module": "categories",
@@ -68,13 +68,13 @@
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "1660a5219a30b298448d0a9100cceb796d21464a",
-  "subject": "report: rule 116 is held"
+  "commit": "8ec68241c31d3465970046a68332a3ad2ff4d8fe",
+  "subject": "categories: rule 114 is held"
  },
  "working": [
   "Cal",
   "Eve"
  ],
- "written": 1797102693.6,
- "written_at": "2026-12-12 19:11:33 UTC"
+ "written": 1797102694.7,
+ "written_at": "2026-12-12 19:11:34 UTC"
 }
