@@ -26,7 +26,7 @@
   {
    "agent": "Bob",
    "card": "join-store-2",
-   "minutes_ago": 2.5,
+   "minutes_ago": 2.6,
    "state": "finished"
   },
   {
@@ -44,13 +44,13 @@
   {
    "agent": "Eve",
    "card": "report-072",
-   "minutes_ago": 0.1,
+   "minutes_ago": 0.2,
    "state": "finished"
   },
   {
    "agent": "Fin",
    "card": "build-cli",
-   "minutes_ago": 9.6,
+   "minutes_ago": 9.7,
    "state": "finished"
   }
  ],
@@ -63,12 +63,12 @@
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "b8aa6df00513e4f60a3109424d782f94e3e8482c",
-  "subject": "card: Say more in the store contract"
+  "commit": "c24d9b0b7d92dc831968a27cf82a16f3be3eec4f",
+  "subject": "contracts: the store contract is at revision 18"
  },
  "working": [
   "Ada"
  ],
- "written": 1797102431.8,
- "written_at": "2026-12-12 19:07:11 UTC"
+ "written": 1797102433.4,
+ "written_at": "2026-12-12 19:07:13 UTC"
 }
