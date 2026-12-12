@@ -4,7 +4,7 @@
    "agent": "Dee",
    "card": "budget-255",
    "claimed": 1797103578.822,
-   "last_sign_minutes_ago": 0.0,
+   "last_sign_minutes_ago": 0.1,
    "minutes_in_hand": 0.1,
    "minutes_left": null,
    "module": "budget",
@@ -15,23 +15,6 @@
    "step": null,
    "surface": [
     "budget"
-   ]
-  },
-  {
-   "agent": "Cal",
-   "card": "categories-254",
-   "claimed": 1797103578.814,
-   "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.1,
-   "minutes_left": null,
-   "module": "categories",
-   "note": null,
-   "of": null,
-   "reason": null,
-   "state": "working",
-   "step": null,
-   "surface": [
-    "categories"
    ]
   },
   {
@@ -79,6 +62,12 @@
    "card": "join-store-10",
    "minutes_ago": 1.5,
    "state": "finished"
+  },
+  {
+   "agent": "Cal",
+   "card": "categories-254",
+   "minutes_ago": 0.0,
+   "state": "finished"
   }
  ],
  "faults": [],
@@ -95,10 +84,9 @@
  },
  "working": [
   "Bea",
-  "Cal",
   "Dee",
   "Eve"
  ],
- "written": 1797103585.7,
- "written_at": "2026-12-12 19:26:25 UTC"
+ "written": 1797103586.4,
+ "written_at": "2026-12-12 19:26:26 UTC"
 }
