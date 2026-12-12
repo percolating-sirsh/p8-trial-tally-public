@@ -3,53 +3,57 @@
   {
    "agent": "Ada",
    "card": "contract-193",
-   "minutes_ago": 0.8,
+   "minutes_ago": 1.0,
    "state": "finished"
   },
   {
    "agent": "Bea",
    "card": "store-197",
-   "minutes_ago": 0.2,
+   "minutes_ago": 0.4,
    "state": "finished"
   },
   {
    "agent": "Bob",
    "card": "join-store-8",
-   "minutes_ago": 0.7,
+   "minutes_ago": 0.9,
    "state": "finished"
   },
   {
    "agent": "Cal",
    "card": "categories-198",
-   "minutes_ago": 0.1,
+   "minutes_ago": 0.3,
    "state": "finished"
   },
   {
    "agent": "Dee",
    "card": "budget-199",
-   "minutes_ago": 0.1,
+   "minutes_ago": 0.3,
    "state": "finished"
   },
   {
    "agent": "Eve",
    "card": "report-200",
-   "minutes_ago": 0.2,
+   "minutes_ago": 0.3,
    "state": "finished"
   }
  ],
- "faults": [],
+ "faults": [
+  "fault line: the card store-201 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
+ ],
  "needs_unclaimed": {
   "count": 0,
   "oldest_minutes": null
  },
- "open_unheld": [],
+ "open_unheld": [
+  "store-201"
+ ],
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "865c7b132a542d696f60b34492fae2999544ee00",
-  "subject": "budget: rule 199 is held"
+  "commit": "58b4e9ff8e15a14bb3aadfcba18d16d56dbb5acf",
+  "subject": "card: Hold rule 201"
  },
  "working": [],
- "written": 1797103243.3,
- "written_at": "2026-12-12 19:20:43 UTC"
+ "written": 1797103253.4,
+ "written_at": "2026-12-12 19:20:53 UTC"
 }
