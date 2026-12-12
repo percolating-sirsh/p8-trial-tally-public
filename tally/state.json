@@ -3,7 +3,7 @@
   {
    "agent": "Ada",
    "card": "contract-121",
-   "minutes_ago": 0.1,
+   "minutes_ago": 0.2,
    "state": "finished"
   },
   {
@@ -50,6 +50,6 @@
   "subject": "app: joined after contract revision 30"
  },
  "working": [],
- "written": 1797102736.0,
- "written_at": "2026-12-12 19:12:16 UTC"
+ "written": 1797102737.3,
+ "written_at": "2026-12-12 19:12:17 UTC"
 }
