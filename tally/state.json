@@ -3,53 +3,57 @@
   {
    "agent": "Ada",
    "card": "contract-265",
-   "minutes_ago": 1.7,
+   "minutes_ago": 1.9,
    "state": "finished"
   },
   {
    "agent": "Bea",
    "card": "store-277",
-   "minutes_ago": 0.1,
+   "minutes_ago": 0.4,
    "state": "finished"
   },
   {
    "agent": "Bob",
    "card": "join-store-11",
-   "minutes_ago": 1.6,
+   "minutes_ago": 1.8,
    "state": "finished"
   },
   {
    "agent": "Cal",
    "card": "categories-278",
-   "minutes_ago": 0.2,
+   "minutes_ago": 0.5,
    "state": "finished"
   },
   {
    "agent": "Dee",
    "card": "budget-279",
-   "minutes_ago": 0.2,
+   "minutes_ago": 0.5,
    "state": "finished"
   },
   {
    "agent": "Eve",
    "card": "report-280",
-   "minutes_ago": 0.1,
+   "minutes_ago": 0.4,
    "state": "finished"
   }
  ],
- "faults": [],
+ "faults": [
+  "fault line: the card store-281 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
+ ],
  "needs_unclaimed": {
   "count": 0,
   "oldest_minutes": null
  },
- "open_unheld": [],
+ "open_unheld": [
+  "store-281"
+ ],
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "c6d969a0dfcdf2993212403c455721531ebfaf52",
-  "subject": "report: rule 280 is held"
+  "commit": "661b61c5ba3eff989c8f849d105cef6e03cb5352",
+  "subject": "card: Hold rule 281"
  },
  "working": [],
- "written": 1797103748.5,
- "written_at": "2026-12-12 19:29:08 UTC"
+ "written": 1797103765.5,
+ "written_at": "2026-12-12 19:29:25 UTC"
 }
