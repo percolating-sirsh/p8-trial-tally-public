@@ -33,7 +33,7 @@
   {
    "agent": "Eve",
    "card": "report-068",
-   "minutes_ago": 0.1,
+   "minutes_ago": 0.2,
    "state": "finished"
   },
   {
@@ -46,6 +46,7 @@
  "faults": [
   "fault line: the card budget-071 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card categories-070 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
+  "fault line: the card report-072 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card store-069 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
  ],
  "needs_unclaimed": {
@@ -55,15 +56,16 @@
  "open_unheld": [
   "budget-071",
   "categories-070",
+  "report-072",
   "store-069"
  ],
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "d6623369e57dc489e71cbe0336d4d138ed1a27ff",
-  "subject": "card: Hold rule 71"
+  "commit": "646a66ac72fe1ff013a4acadbdbd72a3a1bfd0d3",
+  "subject": "card: Hold rule 72"
  },
  "working": [],
- "written": 1797102407.3,
- "written_at": "2026-12-12 19:06:47 UTC"
+ "written": 1797102408.6,
+ "written_at": "2026-12-12 19:06:48 UTC"
 }
