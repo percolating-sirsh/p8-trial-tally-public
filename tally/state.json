@@ -21,7 +21,7 @@
   {
    "agent": "Cal",
    "card": "categories-142",
-   "minutes_ago": 0.0,
+   "minutes_ago": 0.1,
    "state": "finished"
   },
   {
@@ -33,23 +33,27 @@
   {
    "agent": "Eve",
    "card": "report-144",
-   "minutes_ago": 0.1,
+   "minutes_ago": 0.2,
    "state": "finished"
   }
  ],
- "faults": [],
+ "faults": [
+  "fault line: the card contract-145 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
+ ],
  "needs_unclaimed": {
   "count": 0,
   "oldest_minutes": null
  },
- "open_unheld": [],
+ "open_unheld": [
+  "contract-145"
+ ],
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "393a43b75bb25727b4a25ec3371ec9a329af5653",
-  "subject": "budget: rule 143 is held"
+  "commit": "4781ed7b8991200e38a26d9582fb42321b5191ee",
+  "subject": "card: Say more in the store contract"
  },
  "working": [],
- "written": 1797102885.6,
- "written_at": "2026-12-12 19:14:45 UTC"
+ "written": 1797102886.8,
+ "written_at": "2026-12-12 19:14:46 UTC"
 }
