@@ -96,8 +96,8 @@
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "40386d9eb264ed2cf677acb74cac387f17c02589",
-  "subject": "report: rule 68 is held"
+  "commit": "eb1e79366aa02c42bbbc9ee6c09af04d15626b0b",
+  "subject": "categories: rule 66 is held"
  },
  "working": [
   "Bea",
@@ -105,6 +105,6 @@
   "Dee",
   "Eve"
  ],
- "written": 1797102395.4,
- "written_at": "2026-12-12 19:06:35 UTC"
+ "written": 1797102396.2,
+ "written_at": "2026-12-12 19:06:36 UTC"
 }
