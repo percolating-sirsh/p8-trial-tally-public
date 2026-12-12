@@ -4,7 +4,7 @@
    "agent": "Dee",
    "card": "budget-227",
    "claimed": 1797103409.475,
-   "last_sign_minutes_ago": 0.1,
+   "last_sign_minutes_ago": 0.0,
    "minutes_in_hand": 0.1,
    "minutes_left": null,
    "module": "budget",
@@ -90,8 +90,8 @@
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "9f049586cccaf26a58d5dd5443804d7be97d37d3",
-  "subject": "card: Hold rule 228"
+  "commit": "45c0b3e193a40178301c8cde252d36ac7587fd7f",
+  "subject": "report: rule 228 is held"
  },
  "working": [
   "Bea",
@@ -99,6 +99,6 @@
   "Dee",
   "Eve"
  ],
- "written": 1797103412.9,
- "written_at": "2026-12-12 19:23:32 UTC"
+ "written": 1797103413.6,
+ "written_at": "2026-12-12 19:23:33 UTC"
 }
