@@ -4,7 +4,7 @@
    "agent": "Cal",
    "card": "categories-154",
    "claimed": 1797102950.444,
-   "last_sign_minutes_ago": 0.1,
+   "last_sign_minutes_ago": 0.2,
    "minutes_in_hand": 0.2,
    "minutes_left": null,
    "module": "categories",
@@ -49,7 +49,7 @@
   {
    "agent": "Bob",
    "card": "join-store-6",
-   "minutes_ago": 1.0,
+   "minutes_ago": 1.1,
    "state": "finished"
   },
   {
@@ -68,13 +68,13 @@
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "3b787317e4a96fa74c4c781d2ad9dd40fc33e658",
-  "subject": "report: rule 156 is held"
+  "commit": "db409b1db10f4ae75b3ab5eb08b16bc0d5735d35",
+  "subject": "categories: rule 154 is held"
  },
  "working": [
   "Cal",
   "Eve"
  ],
- "written": 1797102963.4,
- "written_at": "2026-12-12 19:16:03 UTC"
+ "written": 1797102964.7,
+ "written_at": "2026-12-12 19:16:04 UTC"
 }
