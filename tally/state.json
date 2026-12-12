@@ -9,7 +9,7 @@
   {
    "agent": "Bea",
    "card": "store-093",
-   "minutes_ago": 0.1,
+   "minutes_ago": 0.2,
    "state": "finished"
   },
   {
@@ -33,23 +33,27 @@
   {
    "agent": "Eve",
    "card": "report-096",
-   "minutes_ago": 0.0,
+   "minutes_ago": 0.1,
    "state": "finished"
   }
  ],
- "faults": [],
+ "faults": [
+  "fault line: the card contract-097 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
+ ],
  "needs_unclaimed": {
   "count": 0,
   "oldest_minutes": null
  },
- "open_unheld": [],
+ "open_unheld": [
+  "contract-097"
+ ],
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "efb71e25c8f47d83603eb30c4373e75c10cfde68",
-  "subject": "categories: rule 94 is held"
+  "commit": "7539058fd2e7ce1a3327f222ba5f422207889c63",
+  "subject": "card: Say more in the store contract"
  },
  "working": [],
- "written": 1797102579.8,
- "written_at": "2026-12-12 19:09:39 UTC"
+ "written": 1797102580.8,
+ "written_at": "2026-12-12 19:09:40 UTC"
 }
