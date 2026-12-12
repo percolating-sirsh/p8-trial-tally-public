@@ -79,14 +79,14 @@
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "8f18a07ce387f68777d9e5f08a074dcecd256df7",
-  "subject": "report: rule 296 is held"
+  "commit": "812c45b9a1d7e2bca9f08500d94e386a7352548c",
+  "subject": "categories: rule 294 is held"
  },
  "working": [
   "Cal",
   "Dee",
   "Eve"
  ],
- "written": 1797103853.6,
- "written_at": "2026-12-12 19:30:53 UTC"
+ "written": 1797103854.6,
+ "written_at": "2026-12-12 19:30:54 UTC"
 }
