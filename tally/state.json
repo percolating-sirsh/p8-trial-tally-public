@@ -4,7 +4,7 @@
    "agent": "Ada",
    "card": "4-schematic",
    "claimed": 1797101645.979,
-   "last_sign_minutes_ago": 0.1,
+   "last_sign_minutes_ago": 0.0,
    "minutes_in_hand": 0.1,
    "minutes_left": null,
    "module": "project",
@@ -46,6 +46,6 @@
  "working": [
   "Ada"
  ],
- "written": 1797101654.0,
+ "written": 1797101654.5,
  "written_at": "2026-12-12 18:54:14 UTC"
 }
