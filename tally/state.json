@@ -38,7 +38,7 @@
   {
    "agent": "Dee",
    "card": "budget-239",
-   "minutes_ago": 0.1,
+   "minutes_ago": 0.2,
    "state": "finished"
   },
   {
@@ -57,12 +57,12 @@
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "1466ea45f1012df814f41e552178c538d9e987d3",
-  "subject": "card: Say more in the store contract"
+  "commit": "ee000dba22d6a3bda29f35f5be1afc8b6ba63ed0",
+  "subject": "contracts: the store contract is at revision 60"
  },
  "working": [
   "Ada"
  ],
- "written": 1797103487.3,
- "written_at": "2026-12-12 19:24:47 UTC"
+ "written": 1797103488.9,
+ "written_at": "2026-12-12 19:24:48 UTC"
 }
