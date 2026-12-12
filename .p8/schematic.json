@@ -1865,6 +1865,14 @@
       "surface": [
         "categories"
       ]
+    },
+    {
+      "id": "budget-183",
+      "module": "budget",
+      "title": "Hold rule 183",
+      "surface": [
+        "budget"
+      ]
     }
   ]
 }
