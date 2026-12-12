@@ -33,11 +33,12 @@
   {
    "agent": "Eve",
    "card": "report-200",
-   "minutes_ago": 0.3,
+   "minutes_ago": 0.4,
    "state": "finished"
   }
  ],
  "faults": [
+  "fault line: the card categories-202 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card store-201 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
  ],
  "needs_unclaimed": {
@@ -45,15 +46,16 @@
   "oldest_minutes": null
  },
  "open_unheld": [
+  "categories-202",
   "store-201"
  ],
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "58b4e9ff8e15a14bb3aadfcba18d16d56dbb5acf",
-  "subject": "card: Hold rule 201"
+  "commit": "3bfce8797c044cc3d59a905e0724927d71ebd792",
+  "subject": "card: Hold rule 202"
  },
  "working": [],
- "written": 1797103253.4,
- "written_at": "2026-12-12 19:20:53 UTC"
+ "written": 1797103254.4,
+ "written_at": "2026-12-12 19:20:54 UTC"
 }
