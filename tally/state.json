@@ -38,7 +38,7 @@
   {
    "agent": "Dee",
    "card": "budget-047",
-   "minutes_ago": 0.1,
+   "minutes_ago": 0.2,
    "state": "finished"
   },
   {
@@ -54,12 +54,16 @@
    "state": "finished"
   }
  ],
- "faults": [],
+ "faults": [
+  "fault line: the card join-store-2 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
+ ],
  "needs_unclaimed": {
   "count": 0,
   "oldest_minutes": null
  },
- "open_unheld": [],
+ "open_unheld": [
+  "join-store-2"
+ ],
  "project": "tally",
  "trunk": {
   "build": null,
@@ -69,6 +73,6 @@
  "working": [
   "Ada"
  ],
- "written": 1797102272.2,
+ "written": 1797102272.7,
  "written_at": "2026-12-12 19:04:32 UTC"
 }
