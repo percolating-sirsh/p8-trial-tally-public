@@ -35,21 +35,32 @@
    ]
   },
   {
+   "agent": "Bea",
+   "card": "store-157",
+   "claimed": 1797102974.789,
+   "last_sign_minutes_ago": 0.0,
+   "minutes_in_hand": 0.0,
+   "minutes_left": null,
+   "module": "store",
+   "note": null,
+   "of": null,
+   "reason": null,
+   "state": "working",
+   "step": null,
+   "surface": [
+    "store"
+   ]
+  },
+  {
    "agent": "Ada",
    "card": "contract-145",
    "minutes_ago": 1.4,
    "state": "finished"
   },
   {
-   "agent": "Bea",
-   "card": "store-153",
-   "minutes_ago": 0.3,
-   "state": "finished"
-  },
-  {
    "agent": "Bob",
    "card": "join-store-6",
-   "minutes_ago": 1.2,
+   "minutes_ago": 1.3,
    "state": "finished"
   },
   {
@@ -60,16 +71,14 @@
   }
  ],
  "faults": [
-  "fault line: the card report-160 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
-  "fault line: the card store-157 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
+  "fault line: the card report-160 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
  ],
  "needs_unclaimed": {
   "count": 0,
   "oldest_minutes": null
  },
  "open_unheld": [
-  "report-160",
-  "store-157"
+  "report-160"
  ],
  "project": "tally",
  "trunk": {
@@ -78,9 +87,10 @@
   "subject": "card: Hold rule 160"
  },
  "working": [
+  "Bea",
   "Cal",
   "Dee"
  ],
- "written": 1797102975.7,
- "written_at": "2026-12-12 19:16:15 UTC"
+ "written": 1797102976.5,
+ "written_at": "2026-12-12 19:16:16 UTC"
 }
