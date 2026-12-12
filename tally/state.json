@@ -4,7 +4,7 @@
    "agent": "Eve",
    "card": "report-160",
    "claimed": 1797102974.765,
-   "last_sign_minutes_ago": 0.1,
+   "last_sign_minutes_ago": 0.0,
    "minutes_in_hand": 0.2,
    "minutes_left": null,
    "module": "report",
@@ -44,7 +44,7 @@
   {
    "agent": "Dee",
    "card": "budget-159",
-   "minutes_ago": 0.0,
+   "minutes_ago": 0.1,
    "state": "finished"
   }
  ],
@@ -63,6 +63,6 @@
  "working": [
   "Eve"
  ],
- "written": 1797102987.9,
- "written_at": "2026-12-12 19:16:27 UTC"
+ "written": 1797102988.2,
+ "written_at": "2026-12-12 19:16:28 UTC"
 }
