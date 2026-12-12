@@ -2505,6 +2505,14 @@
       "surface": [
         "budget"
       ]
+    },
+    {
+      "id": "report-260",
+      "module": "report",
+      "title": "Hold rule 260",
+      "surface": [
+        "report"
+      ]
     }
   ]
 }
