@@ -15,7 +15,7 @@
   {
    "agent": "Bob",
    "card": "join-store-5",
-   "minutes_ago": 0.6,
+   "minutes_ago": 0.7,
    "state": "finished"
   },
   {
@@ -27,7 +27,7 @@
   {
    "agent": "Dee",
    "card": "budget-123",
-   "minutes_ago": 0.0,
+   "minutes_ago": 0.1,
    "state": "finished"
   },
   {
@@ -38,6 +38,7 @@
   }
  ],
  "faults": [
+  "fault line: the card budget-127 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card categories-126 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card store-125 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
  ],
@@ -46,16 +47,17 @@
   "oldest_minutes": null
  },
  "open_unheld": [
+  "budget-127",
   "categories-126",
   "store-125"
  ],
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "502f05483d9dba3c48f89bbc30af40b47199e3d6",
-  "subject": "card: Hold rule 126"
+  "commit": "b8cedf6ce2b6d40e087d44593a38a5bf45105dcc",
+  "subject": "card: Hold rule 127"
  },
  "working": [],
- "written": 1797102773.4,
- "written_at": "2026-12-12 19:12:53 UTC"
+ "written": 1797102774.7,
+ "written_at": "2026-12-12 19:12:54 UTC"
 }
