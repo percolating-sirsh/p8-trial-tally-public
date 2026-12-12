@@ -4,7 +4,7 @@
    "agent": "Dee",
    "card": "budget-015",
    "claimed": 1797102021.989,
-   "last_sign_minutes_ago": 0.2,
+   "last_sign_minutes_ago": 0.0,
    "minutes_in_hand": 0.2,
    "minutes_left": null,
    "module": "budget",
@@ -32,7 +32,7 @@
   {
    "agent": "Bob",
    "card": "join-budget-categories-report-store",
-   "minutes_ago": 2.4,
+   "minutes_ago": 2.5,
    "state": "finished"
   },
   {
@@ -69,6 +69,6 @@
  "working": [
   "Dee"
  ],
- "written": 1797102035.7,
- "written_at": "2026-12-12 19:00:35 UTC"
+ "written": 1797102036.2,
+ "written_at": "2026-12-12 19:00:36 UTC"
 }
