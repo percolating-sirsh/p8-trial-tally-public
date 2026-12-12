@@ -1,8 +1,8 @@
 {
  "id": "budget-099",
  "module": "budget",
- "owner": null,
- "status": "open",
+ "owner": "Dee",
+ "status": "doing",
  "surface": [
   "budget"
  ],
