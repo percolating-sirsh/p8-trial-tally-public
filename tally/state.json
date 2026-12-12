@@ -38,7 +38,7 @@
    "agent": "Eve",
    "card": "report-084",
    "claimed": 1797102498.674,
-   "last_sign_minutes_ago": 0.0,
+   "last_sign_minutes_ago": 0.1,
    "minutes_in_hand": 0.1,
    "minutes_left": null,
    "module": "report",
@@ -90,8 +90,8 @@
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "b9ab136517f243e716a3ccacb897d5b0150d675d",
-  "subject": "store: rule 81 is held"
+  "commit": "f534fe4cfd152a6b9d178a7b2d095ae9c91da4fa",
+  "subject": "categories: rule 82 is held"
  },
  "working": [
   "Bea",
@@ -99,6 +99,6 @@
   "Dee",
   "Eve"
  ],
- "written": 1797102505.2,
- "written_at": "2026-12-12 19:08:25 UTC"
+ "written": 1797102506.1,
+ "written_at": "2026-12-12 19:08:26 UTC"
 }
