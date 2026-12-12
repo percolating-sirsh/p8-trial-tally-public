@@ -54,7 +54,7 @@
   {
    "agent": "Ada",
    "card": "contract-193",
-   "minutes_ago": 2.3,
+   "minutes_ago": 2.4,
    "state": "finished"
   },
   {
@@ -79,14 +79,14 @@
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "409c03b0530720f8f97870a6a0a1561175996aac",
-  "subject": "categories: rule 214 is held"
+  "commit": "a3ad74b06674fd743f7d6b197c95fce4ed1ac8b1",
+  "subject": "report: rule 216 is held"
  },
  "working": [
   "Bea",
   "Cal",
   "Eve"
  ],
- "written": 1797103335.6,
- "written_at": "2026-12-12 19:22:15 UTC"
+ "written": 1797103336.6,
+ "written_at": "2026-12-12 19:22:16 UTC"
 }
