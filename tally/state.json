@@ -33,7 +33,7 @@
   {
    "agent": "Eve",
    "card": "report-160",
-   "minutes_ago": 0.0,
+   "minutes_ago": 0.1,
    "state": "finished"
   }
  ],
@@ -46,10 +46,10 @@
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "be812074ad1cbd6b988eb8115a0b262ea5a17af2",
+  "commit": "305a0c239605f762d3931ce12e421c3f6e0cff7f",
   "subject": "report: rule 160 is held"
  },
  "working": [],
- "written": 1797102991.7,
- "written_at": "2026-12-12 19:16:31 UTC"
+ "written": 1797102992.8,
+ "written_at": "2026-12-12 19:16:32 UTC"
 }
