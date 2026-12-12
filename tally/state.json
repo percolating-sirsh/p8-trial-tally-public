@@ -3,7 +3,7 @@
   {
    "agent": "Ada",
    "card": "7-first-cards",
-   "minutes_ago": 1.0,
+   "minutes_ago": 1.1,
    "state": "finished"
   },
   {
@@ -39,11 +39,12 @@
   {
    "agent": "Fin",
    "card": "build-cli",
-   "minutes_ago": 1.8,
+   "minutes_ago": 1.9,
    "state": "finished"
   }
  ],
  "faults": [
+  "fault line: the card categories-006 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card store-005 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
  ],
  "needs_unclaimed": {
@@ -51,15 +52,16 @@
   "oldest_minutes": null
  },
  "open_unheld": [
+  "categories-006",
   "store-005"
  ],
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "3ee3765995a9f59b82fc2d4e13f2b831530d1886",
-  "subject": "card: Hold rule 5"
+  "commit": "16eaf3d7dac60ee5f3ddbe514c2736b93340488e",
+  "subject": "card: Hold rule 6"
  },
  "working": [],
- "written": 1797101964.6,
- "written_at": "2026-12-12 18:59:24 UTC"
+ "written": 1797101966.1,
+ "written_at": "2026-12-12 18:59:26 UTC"
 }
