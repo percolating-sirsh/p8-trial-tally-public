@@ -4,7 +4,7 @@
    "agent": "Dee",
    "card": "budget-287",
    "claimed": 1797103789.806,
-   "last_sign_minutes_ago": 0.0,
+   "last_sign_minutes_ago": 0.1,
    "minutes_in_hand": 0.1,
    "minutes_left": null,
    "module": "budget",
@@ -55,7 +55,7 @@
    "agent": "Bea",
    "card": "store-285",
    "claimed": 1797103789.802,
-   "last_sign_minutes_ago": 0.0,
+   "last_sign_minutes_ago": 0.1,
    "minutes_in_hand": 0.1,
    "minutes_left": null,
    "module": "store",
@@ -77,7 +77,7 @@
   {
    "agent": "Bob",
    "card": "join-store-11",
-   "minutes_ago": 2.3,
+   "minutes_ago": 2.4,
    "state": "finished"
   }
  ],
@@ -90,8 +90,8 @@
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "09c293c62a97ffbbac3b7bd25c71508885eb7bb7",
-  "subject": "categories: rule 286 is held"
+  "commit": "3a9ec41b871e3cd0835a03affad60e1cde41c69f",
+  "subject": "report: rule 288 is held"
  },
  "working": [
   "Bea",
@@ -99,6 +99,6 @@
   "Dee",
   "Eve"
  ],
- "written": 1797103796.2,
- "written_at": "2026-12-12 19:29:56 UTC"
+ "written": 1797103797.2,
+ "written_at": "2026-12-12 19:29:57 UTC"
 }
