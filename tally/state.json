@@ -21,7 +21,7 @@
    "agent": "Bea",
    "card": "store-069",
    "claimed": 1797102410.136,
-   "last_sign_minutes_ago": 0.1,
+   "last_sign_minutes_ago": 0.2,
    "minutes_in_hand": 0.2,
    "minutes_left": null,
    "module": "store",
@@ -49,7 +49,7 @@
   {
    "agent": "Dee",
    "card": "budget-071",
-   "minutes_ago": 0.0,
+   "minutes_ago": 0.1,
    "state": "finished"
   },
   {
@@ -81,6 +81,6 @@
   "Bea",
   "Cal"
  ],
- "written": 1797102423.0,
+ "written": 1797102423.7,
  "written_at": "2026-12-12 19:07:03 UTC"
 }
