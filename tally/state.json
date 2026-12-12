@@ -1,9 +1,26 @@
 {
  "agents": [
   {
+   "agent": "Cal",
+   "card": "categories-026",
+   "claimed": 1797102125.666,
+   "last_sign_minutes_ago": 0.0,
+   "minutes_in_hand": 0.0,
+   "minutes_left": null,
+   "module": "categories",
+   "note": null,
+   "of": null,
+   "reason": null,
+   "state": "working",
+   "step": null,
+   "surface": [
+    "categories"
+   ]
+  },
+  {
    "agent": "Ada",
    "card": "contract-025",
-   "minutes_ago": 0.2,
+   "minutes_ago": 0.3,
    "state": "finished"
   },
   {
@@ -19,12 +36,6 @@
    "state": "finished"
   },
   {
-   "agent": "Cal",
-   "card": "categories-022",
-   "minutes_ago": 0.4,
-   "state": "finished"
-  },
-  {
    "agent": "Dee",
    "card": "budget-023",
    "minutes_ago": 0.6,
@@ -33,7 +44,7 @@
   {
    "agent": "Eve",
    "card": "report-024",
-   "minutes_ago": 0.5,
+   "minutes_ago": 0.6,
    "state": "finished"
   },
   {
@@ -45,7 +56,6 @@
  ],
  "faults": [
   "fault line: the card budget-027 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
-  "fault line: the card categories-026 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card report-028 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card store-025 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
  ],
@@ -55,7 +65,6 @@
  },
  "open_unheld": [
   "budget-027",
-  "categories-026",
   "report-028",
   "store-025"
  ],
@@ -65,7 +74,9 @@
   "commit": "7b38d92e528d5a2fb40a17bcc094b9062af7a1c7",
   "subject": "card: Hold rule 28"
  },
- "working": [],
- "written": 1797102124.0,
- "written_at": "2026-12-12 19:02:03 UTC"
+ "working": [
+  "Cal"
+ ],
+ "written": 1797102126.0,
+ "written_at": "2026-12-12 19:02:05 UTC"
 }
