@@ -35,15 +35,26 @@
    ]
   },
   {
+   "agent": "Bea",
+   "card": "store-025",
+   "claimed": 1797102125.664,
+   "last_sign_minutes_ago": 0.0,
+   "minutes_in_hand": 0.0,
+   "minutes_left": null,
+   "module": "store",
+   "note": null,
+   "of": null,
+   "reason": null,
+   "state": "working",
+   "step": null,
+   "surface": [
+    "store"
+   ]
+  },
+  {
    "agent": "Ada",
    "card": "contract-025",
    "minutes_ago": 0.3,
-   "state": "finished"
-  },
-  {
-   "agent": "Bea",
-   "card": "store-021",
-   "minutes_ago": 0.5,
    "state": "finished"
   },
   {
@@ -66,16 +77,14 @@
   }
  ],
  "faults": [
-  "fault line: the card report-028 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
-  "fault line: the card store-025 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
+  "fault line: the card report-028 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
  ],
  "needs_unclaimed": {
   "count": 0,
   "oldest_minutes": null
  },
  "open_unheld": [
-  "report-028",
-  "store-025"
+  "report-028"
  ],
  "project": "tally",
  "trunk": {
@@ -84,9 +93,10 @@
   "subject": "card: Hold rule 28"
  },
  "working": [
+  "Bea",
   "Cal",
   "Dee"
  ],
- "written": 1797102127.0,
- "written_at": "2026-12-12 19:02:06 UTC"
+ "written": 1797102128.0,
+ "written_at": "2026-12-12 19:02:07 UTC"
 }
