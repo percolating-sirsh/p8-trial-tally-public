@@ -18,26 +18,15 @@
    ]
   },
   {
-   "agent": "Bea",
-   "card": "store-021",
-   "claimed": 1797102076.842,
-   "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.3,
-   "minutes_left": null,
-   "module": "store",
-   "note": null,
-   "of": null,
-   "reason": null,
-   "state": "working",
-   "step": null,
-   "surface": [
-    "store"
-   ]
-  },
-  {
    "agent": "Ada",
    "card": "7-first-cards",
    "minutes_ago": 3.2,
+   "state": "finished"
+  },
+  {
+   "agent": "Bea",
+   "card": "store-021",
+   "minutes_ago": 0.0,
    "state": "finished"
   },
   {
@@ -78,9 +67,8 @@
   "subject": "categories: rule 22 is held"
  },
  "working": [
-  "Bea",
   "Cal"
  ],
- "written": 1797102095.3,
+ "written": 1797102096.0,
  "written_at": "2026-12-12 19:01:35 UTC"
 }
