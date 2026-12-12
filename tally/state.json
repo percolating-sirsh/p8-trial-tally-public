@@ -1,27 +1,10 @@
 {
  "agents": [
   {
-   "agent": "Dee",
-   "card": "budget-287",
-   "claimed": 1797103789.806,
-   "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.2,
-   "minutes_left": null,
-   "module": "budget",
-   "note": null,
-   "of": null,
-   "reason": null,
-   "state": "working",
-   "step": null,
-   "surface": [
-    "budget"
-   ]
-  },
-  {
    "agent": "Bea",
    "card": "store-285",
    "claimed": 1797103789.802,
-   "last_sign_minutes_ago": 0.1,
+   "last_sign_minutes_ago": 0.2,
    "minutes_in_hand": 0.2,
    "minutes_left": null,
    "module": "store",
@@ -43,13 +26,19 @@
   {
    "agent": "Bob",
    "card": "join-store-11",
-   "minutes_ago": 2.4,
+   "minutes_ago": 2.5,
    "state": "finished"
   },
   {
    "agent": "Cal",
    "card": "categories-286",
    "minutes_ago": 0.1,
+   "state": "finished"
+  },
+  {
+   "agent": "Dee",
+   "card": "budget-287",
+   "minutes_ago": 0.0,
    "state": "finished"
   },
   {
@@ -72,9 +61,8 @@
   "subject": "store: rule 285 is held"
  },
  "working": [
-  "Bea",
-  "Dee"
+  "Bea"
  ],
- "written": 1797103802.2,
+ "written": 1797103802.7,
  "written_at": "2026-12-12 19:30:02 UTC"
 }
