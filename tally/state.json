@@ -1,6 +1,23 @@
 {
  "agents": [
   {
+   "agent": "Eve",
+   "card": "report-004",
+   "claimed": 1797101944.446,
+   "last_sign_minutes_ago": 0.0,
+   "minutes_in_hand": 0.0,
+   "minutes_left": null,
+   "module": "report",
+   "note": null,
+   "of": null,
+   "reason": null,
+   "state": "working",
+   "step": null,
+   "surface": [
+    "report"
+   ]
+  },
+  {
    "agent": "Ada",
    "card": "7-first-cards",
    "minutes_ago": 0.7,
@@ -27,12 +44,6 @@
   {
    "agent": "Dee",
    "card": "build-budget",
-   "minutes_ago": 1.5,
-   "state": "finished"
-  },
-  {
-   "agent": "Eve",
-   "card": "build-report",
    "minutes_ago": 1.6,
    "state": "finished"
   },
@@ -46,7 +57,6 @@
  "faults": [
   "fault line: the card budget-003 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card categories-002 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
-  "fault line: the card report-004 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card store-001 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
  ],
  "needs_unclaimed": {
@@ -56,7 +66,6 @@
  "open_unheld": [
   "budget-003",
   "categories-002",
-  "report-004",
   "store-001"
  ],
  "project": "tally",
@@ -65,7 +74,9 @@
   "commit": "7cbdb6cdbb719a92b981bf27ab2814e9e807a1fc",
   "subject": "card: Hold rule 4"
  },
- "working": [],
- "written": 1797101943.1,
- "written_at": "2026-12-12 18:59:03 UTC"
+ "working": [
+  "Eve"
+ ],
+ "written": 1797101944.7,
+ "written_at": "2026-12-12 18:59:04 UTC"
 }
