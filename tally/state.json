@@ -1,6 +1,23 @@
 {
  "agents": [
   {
+   "agent": "Cal",
+   "card": "categories-146",
+   "claimed": 1797102907.769,
+   "last_sign_minutes_ago": 0.0,
+   "minutes_in_hand": 0.0,
+   "minutes_left": null,
+   "module": "categories",
+   "note": null,
+   "of": null,
+   "reason": null,
+   "state": "working",
+   "step": null,
+   "surface": [
+    "categories"
+   ]
+  },
+  {
    "agent": "Eve",
    "card": "report-148",
    "claimed": 1797102907.77,
@@ -36,12 +53,6 @@
    "state": "finished"
   },
   {
-   "agent": "Cal",
-   "card": "categories-142",
-   "minutes_ago": 0.4,
-   "state": "finished"
-  },
-  {
    "agent": "Dee",
    "card": "budget-143",
    "minutes_ago": 0.4,
@@ -50,7 +61,6 @@
  ],
  "faults": [
   "fault line: the card budget-147 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
-  "fault line: the card categories-146 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card store-145 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
  ],
  "needs_unclaimed": {
@@ -59,7 +69,6 @@
  },
  "open_unheld": [
   "budget-147",
-  "categories-146",
   "store-145"
  ],
  "project": "tally",
@@ -69,8 +78,9 @@
   "subject": "card: Hold rule 148"
  },
  "working": [
+  "Cal",
   "Eve"
  ],
- "written": 1797102907.9,
- "written_at": "2026-12-12 19:15:07 UTC"
+ "written": 1797102908.7,
+ "written_at": "2026-12-12 19:15:08 UTC"
 }
