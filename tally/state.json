@@ -1,23 +1,6 @@
 {
  "agents": [
   {
-   "agent": "Dee",
-   "card": "budget-263",
-   "claimed": 1797103625.692,
-   "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.3,
-   "minutes_left": null,
-   "module": "budget",
-   "note": null,
-   "of": null,
-   "reason": null,
-   "state": "working",
-   "step": null,
-   "surface": [
-    "budget"
-   ]
-  },
-  {
    "agent": "Ada",
    "card": "contract-241",
    "minutes_ago": 2.5,
@@ -42,6 +25,12 @@
    "state": "finished"
   },
   {
+   "agent": "Dee",
+   "card": "budget-263",
+   "minutes_ago": 0.0,
+   "state": "finished"
+  },
+  {
    "agent": "Eve",
    "card": "report-264",
    "minutes_ago": 0.0,
@@ -60,9 +49,7 @@
   "commit": "0ee6823227b0483534e96fc03d97d7bc97543701",
   "subject": "budget: rule 263 is held"
  },
- "working": [
-  "Dee"
- ],
- "written": 1797103641.7,
- "written_at": "2026-12-12 19:27:21 UTC"
+ "working": [],
+ "written": 1797103642.1,
+ "written_at": "2026-12-12 19:27:22 UTC"
 }
