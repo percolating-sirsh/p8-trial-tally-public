@@ -1,11 +1,28 @@
 {
  "agents": [
   {
+   "agent": "Ada",
+   "card": "7-first-cards",
+   "claimed": 1797101781.782,
+   "last_sign_minutes_ago": 0.0,
+   "minutes_in_hand": 0.0,
+   "minutes_left": null,
+   "module": "project",
+   "note": null,
+   "of": null,
+   "reason": null,
+   "state": "working",
+   "step": null,
+   "surface": [
+    "project"
+   ]
+  },
+  {
    "agent": "Bob",
    "card": "join-budget-categories-report-store",
    "claimed": 1797101738.245,
-   "last_sign_minutes_ago": 0.6,
-   "minutes_in_hand": 0.6,
+   "last_sign_minutes_ago": 0.7,
+   "minutes_in_hand": 0.7,
    "minutes_left": null,
    "module": "app",
    "note": null,
@@ -16,24 +33,14 @@
    "surface": [
     "app"
    ]
-  },
-  {
-   "agent": "Ada",
-   "card": "6-acceptance",
-   "minutes_ago": 0.3,
-   "state": "finished"
   }
  ],
- "faults": [
-  "fault line: the card 7-first-cards is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
- ],
+ "faults": [],
  "needs_unclaimed": {
   "count": 0,
   "oldest_minutes": null
  },
- "open_unheld": [
-  "7-first-cards"
- ],
+ "open_unheld": [],
  "project": "tally",
  "trunk": {
   "build": null,
@@ -41,8 +48,9 @@
   "subject": "project: the trial user accepts the founding"
  },
  "working": [
+  "Ada",
   "Bob"
  ],
- "written": 1797101775.4,
- "written_at": "2026-12-12 18:56:15 UTC"
+ "written": 1797101781.9,
+ "written_at": "2026-12-12 18:56:21 UTC"
 }
