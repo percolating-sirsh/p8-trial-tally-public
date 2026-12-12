@@ -1,27 +1,10 @@
 {
  "agents": [
   {
-   "agent": "Eve",
-   "card": "report-056",
-   "claimed": 1797102308.601,
-   "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.2,
-   "minutes_left": null,
-   "module": "report",
-   "note": null,
-   "of": null,
-   "reason": null,
-   "state": "working",
-   "step": null,
-   "surface": [
-    "report"
-   ]
-  },
-  {
    "agent": "Bea",
    "card": "store-053",
    "claimed": 1797102308.601,
-   "last_sign_minutes_ago": 0.1,
+   "last_sign_minutes_ago": 0.2,
    "minutes_in_hand": 0.2,
    "minutes_left": null,
    "module": "store",
@@ -59,6 +42,12 @@
    "state": "finished"
   },
   {
+   "agent": "Eve",
+   "card": "report-056",
+   "minutes_ago": 0.0,
+   "state": "finished"
+  },
+  {
    "agent": "Fin",
    "card": "build-cli",
    "minutes_ago": 7.8,
@@ -78,9 +67,8 @@
   "subject": "store: rule 53 is held"
  },
  "working": [
-  "Bea",
-  "Eve"
+  "Bea"
  ],
- "written": 1797102322.8,
- "written_at": "2026-12-12 19:05:22 UTC"
+ "written": 1797102323.3,
+ "written_at": "2026-12-12 19:05:23 UTC"
 }
