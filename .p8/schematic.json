@@ -1785,6 +1785,14 @@
       "surface": [
         "report"
       ]
+    },
+    {
+      "id": "store-173",
+      "module": "store",
+      "title": "Hold rule 173",
+      "surface": [
+        "store"
+      ]
     }
   ]
 }
