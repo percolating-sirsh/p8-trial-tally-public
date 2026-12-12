@@ -3,7 +3,7 @@
   {
    "agent": "Ada",
    "card": "7-first-cards",
-   "minutes_ago": 2.3,
+   "minutes_ago": 2.4,
    "state": "finished"
   },
   {
@@ -15,7 +15,7 @@
   {
    "agent": "Bob",
    "card": "join-budget-categories-report-store",
-   "minutes_ago": 2.5,
+   "minutes_ago": 2.6,
    "state": "finished"
   },
   {
@@ -39,13 +39,14 @@
   {
    "agent": "Fin",
    "card": "build-cli",
-   "minutes_ago": 3.1,
+   "minutes_ago": 3.2,
    "state": "finished"
   }
  ],
  "faults": [
   "fault line: the card budget-019 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card categories-018 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
+  "fault line: the card report-020 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card store-017 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
  ],
  "needs_unclaimed": {
@@ -55,15 +56,16 @@
  "open_unheld": [
   "budget-019",
   "categories-018",
+  "report-020",
   "store-017"
  ],
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "855443a03b2a458c3565ffd0517a95536d6ceaaf",
-  "subject": "card: Hold rule 19"
+  "commit": "4c0f0dea24b592d1ebaef5ac0bcdc2b5f6de4845",
+  "subject": "card: Hold rule 20"
  },
  "working": [],
- "written": 1797102041.8,
- "written_at": "2026-12-12 19:00:41 UTC"
+ "written": 1797102043.2,
+ "written_at": "2026-12-12 19:00:43 UTC"
 }
