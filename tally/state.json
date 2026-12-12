@@ -21,7 +21,7 @@
    "agent": "Cal",
    "card": "categories-042",
    "claimed": 1797102229.104,
-   "last_sign_minutes_ago": 0.1,
+   "last_sign_minutes_ago": 0.0,
    "minutes_in_hand": 0.1,
    "minutes_left": null,
    "module": "categories",
@@ -96,8 +96,8 @@
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "14e7f80695d863fbc56b3a975aed43392c335850",
-  "subject": "card: Hold rule 44"
+  "commit": "a94c57000ba233cc241f33cffe1cc3bb3e08127f",
+  "subject": "report: rule 44 is held"
  },
  "working": [
   "Bea",
@@ -105,6 +105,6 @@
   "Dee",
   "Eve"
  ],
- "written": 1797102233.1,
+ "written": 1797102233.7,
  "written_at": "2026-12-12 19:03:53 UTC"
 }
