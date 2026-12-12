@@ -2113,6 +2113,14 @@
       "surface": [
         "report"
       ]
+    },
+    {
+      "id": "store-213",
+      "module": "store",
+      "title": "Hold rule 213",
+      "surface": [
+        "store"
+      ]
     }
   ]
 }
