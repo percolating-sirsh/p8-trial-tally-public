@@ -21,7 +21,7 @@
    "agent": "Dee",
    "card": "build-budget",
    "claimed": 1797101832.336,
-   "last_sign_minutes_ago": 0.0,
+   "last_sign_minutes_ago": 0.1,
    "minutes_in_hand": 0.3,
    "minutes_left": null,
    "module": "budget",
@@ -38,7 +38,7 @@
    "agent": "Fin",
    "card": "build-cli",
    "claimed": 1797101832.333,
-   "last_sign_minutes_ago": 0.2,
+   "last_sign_minutes_ago": 0.0,
    "minutes_in_hand": 0.3,
    "minutes_left": null,
    "module": "cli",
@@ -117,6 +117,6 @@
   "Dee",
   "Fin"
  ],
- "written": 1797101849.8,
- "written_at": "2026-12-12 18:57:29 UTC"
+ "written": 1797101850.2,
+ "written_at": "2026-12-12 18:57:30 UTC"
 }
