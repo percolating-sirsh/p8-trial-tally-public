@@ -9,7 +9,7 @@
   {
    "agent": "Bea",
    "card": "store-237",
-   "minutes_ago": 0.3,
+   "minutes_ago": 0.4,
    "state": "finished"
   },
   {
@@ -50,6 +50,6 @@
   "subject": "app: joined after contract revision 60"
  },
  "working": [],
- "written": 1797103500.7,
- "written_at": "2026-12-12 19:25:00 UTC"
+ "written": 1797103502.9,
+ "written_at": "2026-12-12 19:25:02 UTC"
 }
