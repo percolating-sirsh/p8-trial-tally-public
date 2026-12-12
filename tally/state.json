@@ -5,7 +5,7 @@
    "card": "budget-295",
    "claimed": 1797103843.62,
    "last_sign_minutes_ago": 0.1,
-   "minutes_in_hand": 0.1,
+   "minutes_in_hand": 0.2,
    "minutes_left": null,
    "module": "budget",
    "note": null,
@@ -22,7 +22,7 @@
    "card": "categories-294",
    "claimed": 1797103843.621,
    "last_sign_minutes_ago": 0.1,
-   "minutes_in_hand": 0.1,
+   "minutes_in_hand": 0.2,
    "minutes_left": null,
    "module": "categories",
    "note": null,
@@ -39,7 +39,7 @@
    "card": "report-296",
    "claimed": 1797103843.622,
    "last_sign_minutes_ago": 0.1,
-   "minutes_in_hand": 0.1,
+   "minutes_in_hand": 0.2,
    "minutes_left": null,
    "module": "report",
    "note": null,
@@ -87,6 +87,6 @@
   "Dee",
   "Eve"
  ],
- "written": 1797103852.6,
- "written_at": "2026-12-12 19:30:52 UTC"
+ "written": 1797103853.2,
+ "written_at": "2026-12-12 19:30:53 UTC"
 }
