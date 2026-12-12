@@ -15,13 +15,13 @@
   {
    "agent": "Bob",
    "card": "join-store-5",
-   "minutes_ago": 0.0,
+   "minutes_ago": 0.1,
    "state": "finished"
   },
   {
    "agent": "Cal",
    "card": "categories-118",
-   "minutes_ago": 0.3,
+   "minutes_ago": 0.4,
    "state": "finished"
   },
   {
@@ -33,7 +33,7 @@
   {
    "agent": "Eve",
    "card": "report-120",
-   "minutes_ago": 0.4,
+   "minutes_ago": 0.5,
    "state": "finished"
   }
  ],
@@ -46,10 +46,10 @@
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "0b2da5e2e6dbd30bc8aa88e104f3ac766adecaad",
+  "commit": "177ed5623d83db8e333cfb20fa00f968d770fc36",
   "subject": "app: joined after contract revision 30"
  },
  "working": [],
- "written": 1797102737.3,
- "written_at": "2026-12-12 19:12:17 UTC"
+ "written": 1797102738.6,
+ "written_at": "2026-12-12 19:12:18 UTC"
 }
