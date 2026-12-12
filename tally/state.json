@@ -1,6 +1,23 @@
 {
  "agents": [
   {
+   "agent": "Cal",
+   "card": "categories-266",
+   "claimed": 1797103660.84,
+   "last_sign_minutes_ago": 0.0,
+   "minutes_in_hand": 0.0,
+   "minutes_left": null,
+   "module": "categories",
+   "note": null,
+   "of": null,
+   "reason": null,
+   "state": "working",
+   "step": null,
+   "surface": [
+    "categories"
+   ]
+  },
+  {
    "agent": "Bea",
    "card": "store-265",
    "claimed": 1797103660.84,
@@ -30,12 +47,6 @@
    "state": "finished"
   },
   {
-   "agent": "Cal",
-   "card": "categories-262",
-   "minutes_ago": 0.4,
-   "state": "finished"
-  },
-  {
    "agent": "Dee",
    "card": "budget-263",
    "minutes_ago": 0.3,
@@ -50,7 +61,6 @@
  ],
  "faults": [
   "fault line: the card budget-267 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
-  "fault line: the card categories-266 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card report-268 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
  ],
  "needs_unclaimed": {
@@ -59,7 +69,6 @@
  },
  "open_unheld": [
   "budget-267",
-  "categories-266",
   "report-268"
  ],
  "project": "tally",
@@ -69,8 +78,9 @@
   "subject": "card: Hold rule 268"
  },
  "working": [
-  "Bea"
+  "Bea",
+  "Cal"
  ],
- "written": 1797103661.0,
+ "written": 1797103661.7,
  "written_at": "2026-12-12 19:27:41 UTC"
 }
