@@ -38,7 +38,7 @@
    "agent": "Eve",
    "card": "report-160",
    "claimed": 1797102974.765,
-   "last_sign_minutes_ago": 0.0,
+   "last_sign_minutes_ago": 0.1,
    "minutes_in_hand": 0.1,
    "minutes_left": null,
    "module": "report",
@@ -55,7 +55,7 @@
    "agent": "Bea",
    "card": "store-157",
    "claimed": 1797102974.789,
-   "last_sign_minutes_ago": 0.0,
+   "last_sign_minutes_ago": 0.1,
    "minutes_in_hand": 0.1,
    "minutes_left": null,
    "module": "store",
@@ -90,8 +90,8 @@
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "d310353b999364098606d1117bbba00f3105994c",
-  "subject": "categories: rule 158 is held"
+  "commit": "2f4c0e4bc004f20b9652e51acfbf5c13e1df8daa",
+  "subject": "budget: rule 159 is held"
  },
  "working": [
   "Bea",
@@ -99,6 +99,6 @@
   "Dee",
   "Eve"
  ],
- "written": 1797102981.3,
- "written_at": "2026-12-12 19:16:21 UTC"
+ "written": 1797102982.2,
+ "written_at": "2026-12-12 19:16:22 UTC"
 }
