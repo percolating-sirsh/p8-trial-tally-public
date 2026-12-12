@@ -1,0 +1,10 @@
+{
+ "id": "join-store-6",
+ "module": "app",
+ "owner": null,
+ "status": "open",
+ "surface": [
+  "app"
+ ],
+ "title": "The app builds the users of a changed contract: store is used by budget, cli, report"
+}

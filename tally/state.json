@@ -32,7 +32,7 @@
   {
    "agent": "Cal",
    "card": "categories-142",
-   "minutes_ago": 0.1,
+   "minutes_ago": 0.2,
    "state": "finished"
   },
   {
@@ -44,16 +44,20 @@
   {
    "agent": "Eve",
    "card": "report-144",
-   "minutes_ago": 0.2,
+   "minutes_ago": 0.3,
    "state": "finished"
   }
  ],
- "faults": [],
+ "faults": [
+  "fault line: the card join-store-6 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
+ ],
  "needs_unclaimed": {
   "count": 0,
   "oldest_minutes": null
  },
- "open_unheld": [],
+ "open_unheld": [
+  "join-store-6"
+ ],
  "project": "tally",
  "trunk": {
   "build": null,
@@ -63,6 +67,6 @@
  "working": [
   "Ada"
  ],
- "written": 1797102891.9,
- "written_at": "2026-12-12 19:14:51 UTC"
+ "written": 1797102892.4,
+ "written_at": "2026-12-12 19:14:52 UTC"
 }
