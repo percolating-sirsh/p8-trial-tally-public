@@ -5,7 +5,7 @@
    "card": "budget-287",
    "claimed": 1797103789.806,
    "last_sign_minutes_ago": 0.1,
-   "minutes_in_hand": 0.1,
+   "minutes_in_hand": 0.2,
    "minutes_left": null,
    "module": "budget",
    "note": null,
@@ -22,7 +22,7 @@
    "card": "report-288",
    "claimed": 1797103789.804,
    "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.1,
+   "minutes_in_hand": 0.2,
    "minutes_left": null,
    "module": "report",
    "note": null,
@@ -39,7 +39,7 @@
    "card": "store-285",
    "claimed": 1797103789.802,
    "last_sign_minutes_ago": 0.1,
-   "minutes_in_hand": 0.1,
+   "minutes_in_hand": 0.2,
    "minutes_left": null,
    "module": "store",
    "note": null,
@@ -79,14 +79,14 @@
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "3a9ec41b871e3cd0835a03affad60e1cde41c69f",
-  "subject": "report: rule 288 is held"
+  "commit": "e29a153d501faf474679d75483df41aef0e10c1e",
+  "subject": "budget: rule 287 is held"
  },
  "working": [
   "Bea",
   "Dee",
   "Eve"
  ],
- "written": 1797103798.7,
- "written_at": "2026-12-12 19:29:58 UTC"
+ "written": 1797103799.7,
+ "written_at": "2026-12-12 19:29:59 UTC"
 }
