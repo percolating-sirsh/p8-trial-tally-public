@@ -9,7 +9,7 @@
   {
    "agent": "Bea",
    "card": "store-293",
-   "minutes_ago": 0.1,
+   "minutes_ago": 0.2,
    "state": "finished"
   },
   {
@@ -21,7 +21,7 @@
   {
    "agent": "Cal",
    "card": "categories-294",
-   "minutes_ago": 0.0,
+   "minutes_ago": 0.1,
    "state": "finished"
   },
   {
@@ -37,19 +37,23 @@
    "state": "finished"
   }
  ],
- "faults": [],
+ "faults": [
+  "fault line: the card store-297 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
+ ],
  "needs_unclaimed": {
   "count": 0,
   "oldest_minutes": null
  },
- "open_unheld": [],
+ "open_unheld": [
+  "store-297"
+ ],
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "7c610a8bce0d6cf4fc7644d4c97a4687bbcae0d3",
-  "subject": "budget: rule 295 is held"
+  "commit": "36e3087e56d3f3bf9856e172cc116398225c498e",
+  "subject": "card: Hold rule 297"
  },
  "working": [],
- "written": 1797103860.9,
- "written_at": "2026-12-12 19:31:00 UTC"
+ "written": 1797103862.1,
+ "written_at": "2026-12-12 19:31:02 UTC"
 }
