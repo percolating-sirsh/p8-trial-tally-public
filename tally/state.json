@@ -4,8 +4,8 @@
    "agent": "Dee",
    "card": "budget-075",
    "claimed": 1797102446.881,
-   "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.0,
+   "last_sign_minutes_ago": 0.1,
+   "minutes_in_hand": 0.1,
    "minutes_left": null,
    "module": "budget",
    "note": null,
@@ -22,7 +22,7 @@
    "card": "categories-074",
    "claimed": 1797102446.884,
    "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.0,
+   "minutes_in_hand": 0.1,
    "minutes_left": null,
    "module": "categories",
    "note": null,
@@ -39,7 +39,7 @@
    "card": "store-073",
    "claimed": 1797102446.881,
    "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.0,
+   "minutes_in_hand": 0.1,
    "minutes_left": null,
    "module": "store",
    "note": null,
@@ -66,7 +66,7 @@
   {
    "agent": "Eve",
    "card": "report-072",
-   "minutes_ago": 0.4,
+   "minutes_ago": 0.5,
    "state": "finished"
   },
   {
@@ -97,6 +97,6 @@
   "Cal",
   "Dee"
  ],
- "written": 1797102449.3,
+ "written": 1797102450.0,
  "written_at": "2026-12-12 19:07:29 UTC"
 }
