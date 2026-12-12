@@ -60,7 +60,7 @@
   {
    "agent": "Bob",
    "card": "join-budget-categories-report-store",
-   "minutes_ago": 2.3,
+   "minutes_ago": 2.4,
    "state": "finished"
   },
   {
@@ -93,6 +93,6 @@
   "Dee",
   "Eve"
  ],
- "written": 1797102029.8,
- "written_at": "2026-12-12 19:00:29 UTC"
+ "written": 1797102030.3,
+ "written_at": "2026-12-12 19:00:30 UTC"
 }
