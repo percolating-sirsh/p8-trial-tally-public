@@ -4,7 +4,7 @@
    "agent": "Eve",
    "card": "report-112",
    "claimed": 1797102663.599,
-   "last_sign_minutes_ago": 0.1,
+   "last_sign_minutes_ago": 0.0,
    "minutes_in_hand": 0.2,
    "minutes_left": null,
    "module": "report",
@@ -38,7 +38,7 @@
   {
    "agent": "Cal",
    "card": "categories-110",
-   "minutes_ago": 0.0,
+   "minutes_ago": 0.1,
    "state": "finished"
   },
   {
@@ -63,6 +63,6 @@
  "working": [
   "Eve"
  ],
- "written": 1797102675.3,
+ "written": 1797102675.7,
  "written_at": "2026-12-12 19:11:15 UTC"
 }
