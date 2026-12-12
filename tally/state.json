@@ -52,26 +52,15 @@
    ]
   },
   {
-   "agent": "Bea",
-   "card": "store-265",
-   "claimed": 1797103660.84,
-   "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.1,
-   "minutes_left": null,
-   "module": "store",
-   "note": null,
-   "of": null,
-   "reason": null,
-   "state": "working",
-   "step": null,
-   "surface": [
-    "store"
-   ]
-  },
-  {
    "agent": "Ada",
    "card": "contract-265",
    "minutes_ago": 0.3,
+   "state": "finished"
+  },
+  {
+   "agent": "Bea",
+   "card": "store-265",
+   "minutes_ago": 0.0,
    "state": "finished"
   },
   {
@@ -94,11 +83,10 @@
   "subject": "categories: rule 266 is held"
  },
  "working": [
-  "Bea",
   "Cal",
   "Dee",
   "Eve"
  ],
- "written": 1797103668.6,
- "written_at": "2026-12-12 19:27:48 UTC"
+ "written": 1797103669.1,
+ "written_at": "2026-12-12 19:27:49 UTC"
 }
