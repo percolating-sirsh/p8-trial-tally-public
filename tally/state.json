@@ -3,7 +3,7 @@
   {
    "agent": "Ada",
    "card": "contract-217",
-   "minutes_ago": 1.9,
+   "minutes_ago": 2.0,
    "state": "finished"
   },
   {
@@ -15,13 +15,13 @@
   {
    "agent": "Bob",
    "card": "join-store-9",
-   "minutes_ago": 1.8,
+   "minutes_ago": 1.9,
    "state": "finished"
   },
   {
    "agent": "Cal",
    "card": "categories-234",
-   "minutes_ago": 0.1,
+   "minutes_ago": 0.2,
    "state": "finished"
   },
   {
@@ -38,6 +38,7 @@
   }
  ],
  "faults": [
+  "fault line: the card categories-238 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card store-237 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
  ],
  "needs_unclaimed": {
@@ -45,15 +46,16 @@
   "oldest_minutes": null
  },
  "open_unheld": [
+  "categories-238",
   "store-237"
  ],
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "be59c793a027c7a3f0f88381d4c14a84b0de1804",
-  "subject": "card: Hold rule 237"
+  "commit": "7b54c07fa7adc3b2ccd8deb4d4f70de364945b4e",
+  "subject": "card: Hold rule 238"
  },
  "working": [],
- "written": 1797103464.8,
- "written_at": "2026-12-12 19:24:24 UTC"
+ "written": 1797103465.9,
+ "written_at": "2026-12-12 19:24:25 UTC"
 }
