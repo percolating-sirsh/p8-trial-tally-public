@@ -2849,6 +2849,14 @@
       "surface": [
         "report"
       ]
+    },
+    {
+      "id": "lost-1",
+      "module": "store",
+      "title": "Abandoned",
+      "surface": [
+        "store"
+      ]
     }
   ]
 }
