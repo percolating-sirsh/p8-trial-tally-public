@@ -9,7 +9,7 @@
   {
    "agent": "Bea",
    "card": "store-057",
-   "minutes_ago": 0.0,
+   "minutes_ago": 0.1,
    "state": "finished"
   },
   {
@@ -27,7 +27,7 @@
   {
    "agent": "Dee",
    "card": "budget-059",
-   "minutes_ago": 0.1,
+   "minutes_ago": 0.2,
    "state": "finished"
   },
   {
@@ -56,6 +56,6 @@
   "subject": "store: rule 57 is held"
  },
  "working": [],
- "written": 1797102350.9,
- "written_at": "2026-12-12 19:05:50 UTC"
+ "written": 1797102352.5,
+ "written_at": "2026-12-12 19:05:52 UTC"
 }
