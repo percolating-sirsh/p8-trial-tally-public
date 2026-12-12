@@ -4,7 +4,7 @@
    "agent": "Dee",
    "card": "budget-127",
    "claimed": 1797102777.457,
-   "last_sign_minutes_ago": 0.0,
+   "last_sign_minutes_ago": 0.1,
    "minutes_in_hand": 0.1,
    "minutes_left": null,
    "module": "budget",
@@ -99,6 +99,6 @@
   "Dee",
   "Eve"
  ],
- "written": 1797102783.9,
- "written_at": "2026-12-12 19:13:03 UTC"
+ "written": 1797102784.9,
+ "written_at": "2026-12-12 19:13:04 UTC"
 }
