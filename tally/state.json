@@ -52,15 +52,26 @@
    ]
   },
   {
+   "agent": "Bea",
+   "card": "store-249",
+   "claimed": 1797103559.438,
+   "last_sign_minutes_ago": 0.0,
+   "minutes_in_hand": 0.0,
+   "minutes_left": null,
+   "module": "store",
+   "note": null,
+   "of": null,
+   "reason": null,
+   "state": "working",
+   "step": null,
+   "surface": [
+    "store"
+   ]
+  },
+  {
    "agent": "Ada",
    "card": "contract-241",
    "minutes_ago": 1.2,
-   "state": "finished"
-  },
-  {
-   "agent": "Bea",
-   "card": "store-245",
-   "minutes_ago": 0.2,
    "state": "finished"
   },
   {
@@ -70,16 +81,12 @@
    "state": "finished"
   }
  ],
- "faults": [
-  "fault line: the card store-249 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
- ],
+ "faults": [],
  "needs_unclaimed": {
   "count": 0,
   "oldest_minutes": null
  },
- "open_unheld": [
-  "store-249"
- ],
+ "open_unheld": [],
  "project": "tally",
  "trunk": {
   "build": null,
@@ -87,10 +94,11 @@
   "subject": "card: Hold rule 252"
  },
  "working": [
+  "Bea",
   "Cal",
   "Dee",
   "Eve"
  ],
- "written": 1797103560.9,
- "written_at": "2026-12-12 19:26:00 UTC"
+ "written": 1797103561.6,
+ "written_at": "2026-12-12 19:26:01 UTC"
 }
