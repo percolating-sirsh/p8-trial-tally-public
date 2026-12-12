@@ -2033,6 +2033,14 @@
       "surface": [
         "categories"
       ]
+    },
+    {
+      "id": "budget-203",
+      "module": "budget",
+      "title": "Hold rule 203",
+      "surface": [
+        "budget"
+      ]
     }
   ]
 }
