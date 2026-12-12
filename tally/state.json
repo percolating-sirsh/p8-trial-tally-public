@@ -1,6 +1,23 @@
 {
  "agents": [
   {
+   "agent": "Dee",
+   "card": "budget-255",
+   "claimed": 1797103578.822,
+   "last_sign_minutes_ago": 0.0,
+   "minutes_in_hand": 0.0,
+   "minutes_left": null,
+   "module": "budget",
+   "note": null,
+   "of": null,
+   "reason": null,
+   "state": "working",
+   "step": null,
+   "surface": [
+    "budget"
+   ]
+  },
+  {
    "agent": "Cal",
    "card": "categories-254",
    "claimed": 1797103578.814,
@@ -62,24 +79,14 @@
    "card": "join-store-10",
    "minutes_ago": 1.4,
    "state": "finished"
-  },
-  {
-   "agent": "Dee",
-   "card": "budget-251",
-   "minutes_ago": 0.2,
-   "state": "finished"
   }
  ],
- "faults": [
-  "fault line: the card budget-255 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
- ],
+ "faults": [],
  "needs_unclaimed": {
   "count": 0,
   "oldest_minutes": null
  },
- "open_unheld": [
-  "budget-255"
- ],
+ "open_unheld": [],
  "project": "tally",
  "trunk": {
   "build": null,
@@ -89,8 +96,9 @@
  "working": [
   "Bea",
   "Cal",
+  "Dee",
   "Eve"
  ],
- "written": 1797103580.3,
+ "written": 1797103581.0,
  "written_at": "2026-12-12 19:26:20 UTC"
 }
