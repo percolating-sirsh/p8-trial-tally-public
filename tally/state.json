@@ -18,6 +18,23 @@
    ]
   },
   {
+   "agent": "Cal",
+   "card": "categories-002",
+   "claimed": 1797101944.446,
+   "last_sign_minutes_ago": 0.1,
+   "minutes_in_hand": 0.1,
+   "minutes_left": null,
+   "module": "categories",
+   "note": null,
+   "of": null,
+   "reason": null,
+   "state": "working",
+   "step": null,
+   "surface": [
+    "categories"
+   ]
+  },
+  {
    "agent": "Eve",
    "card": "report-004",
    "claimed": 1797101944.446,
@@ -64,39 +81,30 @@
    "state": "finished"
   },
   {
-   "agent": "Cal",
-   "card": "build-categories",
-   "minutes_ago": 1.7,
-   "state": "finished"
-  },
-  {
    "agent": "Fin",
    "card": "build-cli",
    "minutes_ago": 1.6,
    "state": "finished"
   }
  ],
- "faults": [
-  "fault line: the card categories-002 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
- ],
+ "faults": [],
  "needs_unclaimed": {
   "count": 0,
   "oldest_minutes": null
  },
- "open_unheld": [
-  "categories-002"
- ],
+ "open_unheld": [],
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "7cbdb6cdbb719a92b981bf27ab2814e9e807a1fc",
-  "subject": "card: Hold rule 4"
+  "commit": "1fa5f218412c998f58379465258b8e6c678e313c",
+  "subject": "report: rule 4 is held"
  },
  "working": [
   "Bea",
+  "Cal",
   "Dee",
   "Eve"
  ],
- "written": 1797101948.1,
- "written_at": "2026-12-12 18:59:08 UTC"
+ "written": 1797101949.1,
+ "written_at": "2026-12-12 18:59:09 UTC"
 }
