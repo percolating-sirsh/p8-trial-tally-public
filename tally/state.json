@@ -4,8 +4,8 @@
    "agent": "Ada",
    "card": "6-acceptance",
    "claimed": 1797101722.161,
-   "last_sign_minutes_ago": 0.3,
-   "minutes_in_hand": 0.3,
+   "last_sign_minutes_ago": 0.0,
+   "minutes_in_hand": 0.4,
    "minutes_left": null,
    "module": "project",
    "note": null,
@@ -55,6 +55,6 @@
   "Ada",
   "Bob"
  ],
- "written": 1797101741.6,
- "written_at": "2026-12-12 18:55:41 UTC"
+ "written": 1797101745.3,
+ "written_at": "2026-12-12 18:55:45 UTC"
 }
