@@ -1105,6 +1105,14 @@
       "surface": [
         "budget"
       ]
+    },
+    {
+      "id": "report-092",
+      "module": "report",
+      "title": "Hold rule 92",
+      "surface": [
+        "report"
+      ]
     }
   ]
 }
