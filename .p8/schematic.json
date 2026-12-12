@@ -1985,6 +1985,14 @@
       "surface": [
         "report"
       ]
+    },
+    {
+      "id": "store-197",
+      "module": "store",
+      "title": "Hold rule 197",
+      "surface": [
+        "store"
+      ]
     }
   ]
 }
