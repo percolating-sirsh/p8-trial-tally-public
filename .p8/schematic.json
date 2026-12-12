@@ -441,6 +441,14 @@
       "surface": [
         "budget"
       ]
+    },
+    {
+      "id": "report-012",
+      "module": "report",
+      "title": "Hold rule 12",
+      "surface": [
+        "report"
+      ]
     }
   ]
 }
