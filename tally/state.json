@@ -27,7 +27,7 @@
   {
    "agent": "Dee",
    "card": "budget-167",
-   "minutes_ago": 0.2,
+   "minutes_ago": 0.3,
    "state": "finished"
   },
   {
@@ -37,19 +37,23 @@
    "state": "finished"
   }
  ],
- "faults": [],
+ "faults": [
+  "fault line: the card store-169 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
+ ],
  "needs_unclaimed": {
   "count": 0,
   "oldest_minutes": null
  },
- "open_unheld": [],
+ "open_unheld": [
+  "store-169"
+ ],
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "783a1e1d1e845adb72e03cd83771b23a7d96a0a8",
-  "subject": "app: joined after contract revision 42"
+  "commit": "35485b4d183aaab57f7071bbaeb72bd138c5e20e",
+  "subject": "card: Hold rule 169"
  },
  "working": [],
- "written": 1797103059.2,
- "written_at": "2026-12-12 19:17:39 UTC"
+ "written": 1797103060.2,
+ "written_at": "2026-12-12 19:17:40 UTC"
 }
