@@ -3,53 +3,57 @@
   {
    "agent": "Ada",
    "card": "contract-289",
-   "minutes_ago": 1.2,
+   "minutes_ago": 2.3,
    "state": "finished"
   },
   {
    "agent": "Bea",
    "card": "store-297",
-   "minutes_ago": 0.2,
+   "minutes_ago": 1.2,
    "state": "finished"
   },
   {
    "agent": "Bob",
    "card": "join-store-12",
-   "minutes_ago": 1.1,
+   "minutes_ago": 2.2,
    "state": "finished"
   },
   {
    "agent": "Cal",
    "card": "categories-298",
-   "minutes_ago": 0.1,
+   "minutes_ago": 1.1,
    "state": "finished"
   },
   {
    "agent": "Dee",
    "card": "budget-299",
-   "minutes_ago": 0.1,
+   "minutes_ago": 1.1,
    "state": "finished"
   },
   {
    "agent": "Eve",
    "card": "report-300",
-   "minutes_ago": 0.1,
+   "minutes_ago": 1.2,
    "state": "finished"
   }
  ],
- "faults": [],
+ "faults": [
+  "fault line: the card lost-1 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
+ ],
  "needs_unclaimed": {
   "count": 0,
   "oldest_minutes": null
  },
- "open_unheld": [],
+ "open_unheld": [
+  "lost-1"
+ ],
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "3de03d63f3fe6da1d633712d3e2e759e2c2c5ac7",
-  "subject": "budget: rule 299 is held"
+  "commit": "5a8da739e6e611efbee748a1ff6e8f110d05c427",
+  "subject": "card: Abandoned"
  },
  "working": [],
- "written": 1797103886.0,
- "written_at": "2026-12-12 19:31:26 UTC"
+ "written": 1797103949.7,
+ "written_at": "2026-12-12 19:32:29 UTC"
 }
