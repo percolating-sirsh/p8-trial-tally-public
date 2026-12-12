@@ -337,6 +337,14 @@
       "surface": [
         "budget"
       ]
+    },
+    {
+      "id": "build-report",
+      "module": "report",
+      "title": "Build report",
+      "surface": [
+        "report"
+      ]
     }
   ]
 }
