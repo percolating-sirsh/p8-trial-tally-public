@@ -2177,6 +2177,14 @@
       "surface": [
         "budget"
       ]
+    },
+    {
+      "id": "report-220",
+      "module": "report",
+      "title": "Hold rule 220",
+      "surface": [
+        "report"
+      ]
     }
   ]
 }
