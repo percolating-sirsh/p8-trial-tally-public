@@ -1,6 +1,23 @@
 {
  "agents": [
   {
+   "agent": "Cal",
+   "card": "categories-210",
+   "claimed": 1797103301.049,
+   "last_sign_minutes_ago": 0.0,
+   "minutes_in_hand": 0.0,
+   "minutes_left": null,
+   "module": "categories",
+   "note": null,
+   "of": null,
+   "reason": null,
+   "state": "working",
+   "step": null,
+   "surface": [
+    "categories"
+   ]
+  },
+  {
    "agent": "Ada",
    "card": "contract-193",
    "minutes_ago": 1.8,
@@ -19,12 +36,6 @@
    "state": "finished"
   },
   {
-   "agent": "Cal",
-   "card": "categories-206",
-   "minutes_ago": 0.1,
-   "state": "finished"
-  },
-  {
    "agent": "Dee",
    "card": "budget-207",
    "minutes_ago": 0.2,
@@ -39,7 +50,6 @@
  ],
  "faults": [
   "fault line: the card budget-211 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
-  "fault line: the card categories-210 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card report-212 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card store-209 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
  ],
@@ -49,7 +59,6 @@
  },
  "open_unheld": [
   "budget-211",
-  "categories-210",
   "report-212",
   "store-209"
  ],
@@ -59,7 +68,9 @@
   "commit": "2e8abfa38c20e7f90997166260b1584896bd7d7d",
   "subject": "card: Hold rule 212"
  },
- "working": [],
- "written": 1797103300.0,
- "written_at": "2026-12-12 19:21:40 UTC"
+ "working": [
+  "Cal"
+ ],
+ "written": 1797103301.2,
+ "written_at": "2026-12-12 19:21:41 UTC"
 }
