@@ -38,7 +38,7 @@
    "agent": "Bea",
    "card": "store-085",
    "claimed": 1797102518.385,
-   "last_sign_minutes_ago": 0.1,
+   "last_sign_minutes_ago": 0.0,
    "minutes_in_hand": 0.1,
    "minutes_left": null,
    "module": "store",
@@ -87,6 +87,6 @@
   "Cal",
   "Eve"
  ],
- "written": 1797102526.7,
- "written_at": "2026-12-12 19:08:46 UTC"
+ "written": 1797102527.1,
+ "written_at": "2026-12-12 19:08:47 UTC"
 }
