@@ -21,13 +21,13 @@
   {
    "agent": "Cal",
    "card": "categories-018",
-   "minutes_ago": 0.1,
+   "minutes_ago": 0.2,
    "state": "finished"
   },
   {
    "agent": "Dee",
    "card": "budget-019",
-   "minutes_ago": 0.0,
+   "minutes_ago": 0.1,
    "state": "finished"
   },
   {
@@ -52,10 +52,10 @@
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "45c783567998ca6a6cf6eeb9116187dbf75124ed",
+  "commit": "ec8985c7fc814cef961a24f142ce42152285a896",
   "subject": "budget: rule 19 is held"
  },
  "working": [],
- "written": 1797102067.5,
- "written_at": "2026-12-12 19:01:07 UTC"
+ "written": 1797102069.3,
+ "written_at": "2026-12-12 19:01:09 UTC"
 }
