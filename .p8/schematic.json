@@ -921,6 +921,14 @@
       "surface": [
         "store"
       ]
+    },
+    {
+      "id": "categories-070",
+      "module": "categories",
+      "title": "Hold rule 70",
+      "surface": [
+        "categories"
+      ]
     }
   ]
 }
