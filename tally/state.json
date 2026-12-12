@@ -38,6 +38,7 @@
   }
  ],
  "faults": [
+  "fault line: the card categories-290 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card store-289 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
  ],
  "needs_unclaimed": {
@@ -45,15 +46,16 @@
   "oldest_minutes": null
  },
  "open_unheld": [
+  "categories-290",
   "store-289"
  ],
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "5346e7ff12f9fc9e09b308ce887ff3168c89a5b6",
-  "subject": "card: Hold rule 289"
+  "commit": "c8b08fc3577a313af76cbc07e2d6e220bd1043fd",
+  "subject": "card: Hold rule 290"
  },
  "working": [],
- "written": 1797103818.9,
- "written_at": "2026-12-12 19:30:18 UTC"
+ "written": 1797103819.8,
+ "written_at": "2026-12-12 19:30:19 UTC"
 }
