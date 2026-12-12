@@ -1025,6 +1025,14 @@
       "surface": [
         "store"
       ]
+    },
+    {
+      "id": "categories-082",
+      "module": "categories",
+      "title": "Hold rule 82",
+      "surface": [
+        "categories"
+      ]
     }
   ]
 }
