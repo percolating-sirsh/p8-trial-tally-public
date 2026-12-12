@@ -38,6 +38,7 @@
   }
  ],
  "faults": [
+  "fault line: the card categories-174 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card store-173 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
  ],
  "needs_unclaimed": {
@@ -45,15 +46,16 @@
   "oldest_minutes": null
  },
  "open_unheld": [
+  "categories-174",
   "store-173"
  ],
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "e45ec18899c928f0fdc5fec1e45966e247c4f828",
-  "subject": "card: Hold rule 173"
+  "commit": "5781c420f85ba7da0d13982ddb63f5f560d5966f",
+  "subject": "card: Hold rule 174"
  },
  "working": [],
- "written": 1797103083.9,
- "written_at": "2026-12-12 19:18:03 UTC"
+ "written": 1797103085.1,
+ "written_at": "2026-12-12 19:18:05 UTC"
 }
