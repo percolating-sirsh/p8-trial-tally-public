@@ -15,13 +15,13 @@
   {
    "agent": "Bob",
    "card": "join-store-11",
-   "minutes_ago": 2.1,
+   "minutes_ago": 2.2,
    "state": "finished"
   },
   {
    "agent": "Cal",
    "card": "categories-282",
-   "minutes_ago": 0.0,
+   "minutes_ago": 0.1,
    "state": "finished"
   },
   {
@@ -37,19 +37,23 @@
    "state": "finished"
   }
  ],
- "faults": [],
+ "faults": [
+  "fault line: the card store-285 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
+ ],
  "needs_unclaimed": {
   "count": 0,
   "oldest_minutes": null
  },
- "open_unheld": [],
+ "open_unheld": [
+  "store-285"
+ ],
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "14f28cc1f6c57f1b8c28fdb9af6f0f6cc8e901a7",
-  "subject": "report: rule 284 is held"
+  "commit": "b7a52a6eb4c3e5e6c88b9b519d85872c21946135",
+  "subject": "card: Hold rule 285"
  },
  "working": [],
- "written": 1797103784.3,
- "written_at": "2026-12-12 19:29:44 UTC"
+ "written": 1797103785.3,
+ "written_at": "2026-12-12 19:29:45 UTC"
 }
