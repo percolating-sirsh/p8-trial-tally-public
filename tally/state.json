@@ -21,7 +21,7 @@
   {
    "agent": "Cal",
    "card": "categories-178",
-   "minutes_ago": 0.1,
+   "minutes_ago": 0.2,
    "state": "finished"
   },
   {
@@ -37,19 +37,23 @@
    "state": "finished"
   }
  ],
- "faults": [],
+ "faults": [
+  "fault line: the card store-181 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
+ ],
  "needs_unclaimed": {
   "count": 0,
   "oldest_minutes": null
  },
- "open_unheld": [],
+ "open_unheld": [
+  "store-181"
+ ],
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "c692ab2e84a70eee2c63d3e49f5815ab5b678207",
-  "subject": "budget: rule 179 is held"
+  "commit": "f58755a4a1bdfc72388aee3f1a1924c6ac310a47",
+  "subject": "card: Hold rule 181"
  },
  "working": [],
- "written": 1797103129.8,
- "written_at": "2026-12-12 19:18:49 UTC"
+ "written": 1797103131.1,
+ "written_at": "2026-12-12 19:18:51 UTC"
 }
