@@ -2649,6 +2649,14 @@
       "surface": [
         "report"
       ]
+    },
+    {
+      "id": "store-277",
+      "module": "store",
+      "title": "Hold rule 277",
+      "surface": [
+        "store"
+      ]
     }
   ]
 }
