@@ -27,7 +27,7 @@
   {
    "agent": "Dee",
    "card": "budget-291",
-   "minutes_ago": 0.0,
+   "minutes_ago": 0.1,
    "state": "finished"
   },
   {
@@ -37,19 +37,23 @@
    "state": "finished"
   }
  ],
- "faults": [],
+ "faults": [
+  "fault line: the card store-293 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
+ ],
  "needs_unclaimed": {
   "count": 0,
   "oldest_minutes": null
  },
- "open_unheld": [],
+ "open_unheld": [
+  "store-293"
+ ],
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "cc040ff1b58ae9c897ed04e9bbf2424750aff2b5",
-  "subject": "categories: rule 290 is held"
+  "commit": "f52c746e6ad0cff52c7bd5dbc40ae2f91b24a0b1",
+  "subject": "card: Hold rule 293"
  },
  "working": [],
- "written": 1797103837.2,
- "written_at": "2026-12-12 19:30:37 UTC"
+ "written": 1797103838.2,
+ "written_at": "2026-12-12 19:30:38 UTC"
 }
