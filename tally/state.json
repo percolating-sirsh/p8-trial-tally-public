@@ -1,23 +1,6 @@
 {
  "agents": [
   {
-   "agent": "Eve",
-   "card": "report-052",
-   "claimed": 1797102286.189,
-   "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.3,
-   "minutes_left": null,
-   "module": "report",
-   "note": null,
-   "of": null,
-   "reason": null,
-   "state": "working",
-   "step": null,
-   "surface": [
-    "report"
-   ]
-  },
-  {
    "agent": "Ada",
    "card": "contract-049",
    "minutes_ago": 0.5,
@@ -48,6 +31,12 @@
    "state": "finished"
   },
   {
+   "agent": "Eve",
+   "card": "report-052",
+   "minutes_ago": 0.0,
+   "state": "finished"
+  },
+  {
    "agent": "Fin",
    "card": "build-cli",
    "minutes_ago": 7.5,
@@ -66,9 +55,7 @@
   "commit": "266afd14958eb58a4c5b7d734c1af4cf32da74fc",
   "subject": "report: rule 52 is held"
  },
- "working": [
-  "Eve"
- ],
- "written": 1797102302.4,
+ "working": [],
+ "written": 1797102302.8,
  "written_at": "2026-12-12 19:05:02 UTC"
 }
