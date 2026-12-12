@@ -3,43 +3,43 @@
   {
    "agent": "Ada",
    "card": "7-first-cards",
-   "minutes_ago": 0.0,
+   "minutes_ago": 0.6,
    "state": "finished"
   },
   {
    "agent": "Bea",
    "card": "build-store",
-   "minutes_ago": 0.8,
+   "minutes_ago": 1.3,
    "state": "finished"
   },
   {
    "agent": "Bob",
    "card": "join-budget-categories-report-store",
-   "minutes_ago": 0.2,
+   "minutes_ago": 0.8,
    "state": "finished"
   },
   {
    "agent": "Cal",
    "card": "build-categories",
-   "minutes_ago": 0.9,
+   "minutes_ago": 1.5,
    "state": "finished"
   },
   {
    "agent": "Dee",
    "card": "build-budget",
-   "minutes_ago": 0.8,
+   "minutes_ago": 1.4,
    "state": "finished"
   },
   {
    "agent": "Eve",
    "card": "build-report",
-   "minutes_ago": 0.9,
+   "minutes_ago": 1.5,
    "state": "finished"
   },
   {
    "agent": "Fin",
    "card": "build-cli",
-   "minutes_ago": 0.8,
+   "minutes_ago": 1.4,
    "state": "finished"
   }
  ],
@@ -56,6 +56,6 @@
   "subject": "project: the first building cards are cut and the README says how to run tally"
  },
  "working": [],
- "written": 1797101902.2,
- "written_at": "2026-12-12 18:58:22 UTC"
+ "written": 1797101936.8,
+ "written_at": "2026-12-12 18:58:56 UTC"
 }
