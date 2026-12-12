@@ -3,7 +3,7 @@
   {
    "agent": "Ada",
    "card": "contract-193",
-   "minutes_ago": 2.4,
+   "minutes_ago": 2.5,
    "state": "finished"
   },
   {
@@ -33,23 +33,27 @@
   {
    "agent": "Eve",
    "card": "report-216",
-   "minutes_ago": 0.0,
+   "minutes_ago": 0.1,
    "state": "finished"
   }
  ],
- "faults": [],
+ "faults": [
+  "fault line: the card contract-217 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
+ ],
  "needs_unclaimed": {
   "count": 0,
   "oldest_minutes": null
  },
- "open_unheld": [],
+ "open_unheld": [
+  "contract-217"
+ ],
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "ac02b05250c12df91f8373d587dc0de4d15f15fa",
-  "subject": "store: rule 213 is held"
+  "commit": "09259873aa43558691606045e95c1ffde53cdc0a",
+  "subject": "card: Say more in the store contract"
  },
  "working": [],
- "written": 1797103341.7,
- "written_at": "2026-12-12 19:22:21 UTC"
+ "written": 1797103342.7,
+ "written_at": "2026-12-12 19:22:22 UTC"
 }
