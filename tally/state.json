@@ -38,6 +38,7 @@
   }
  ],
  "faults": [
+  "fault line: the card budget-183 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card categories-182 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card store-181 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
  ],
@@ -46,16 +47,17 @@
   "oldest_minutes": null
  },
  "open_unheld": [
+  "budget-183",
   "categories-182",
   "store-181"
  ],
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "60a69d371da425768a79096c3e886b4942a26ce3",
-  "subject": "card: Hold rule 182"
+  "commit": "0bf6319231a46fbdbdb754ef3b1137c4231a613a",
+  "subject": "card: Hold rule 183"
  },
  "working": [],
- "written": 1797103132.2,
- "written_at": "2026-12-12 19:18:52 UTC"
+ "written": 1797103133.2,
+ "written_at": "2026-12-12 19:18:53 UTC"
 }
