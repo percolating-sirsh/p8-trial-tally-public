@@ -18,26 +18,15 @@
    ]
   },
   {
-   "agent": "Bea",
-   "card": "store-177",
-   "claimed": 1797103111.767,
-   "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.2,
-   "minutes_left": null,
-   "module": "store",
-   "note": null,
-   "of": null,
-   "reason": null,
-   "state": "working",
-   "step": null,
-   "surface": [
-    "store"
-   ]
-  },
-  {
    "agent": "Ada",
    "card": "contract-169",
    "minutes_ago": 1.2,
+   "state": "finished"
+  },
+  {
+   "agent": "Bea",
+   "card": "store-177",
+   "minutes_ago": 0.0,
    "state": "finished"
   },
   {
@@ -72,9 +61,8 @@
   "subject": "budget: rule 179 is held"
  },
  "working": [
-  "Bea",
   "Dee"
  ],
- "written": 1797103123.8,
- "written_at": "2026-12-12 19:18:43 UTC"
+ "written": 1797103124.3,
+ "written_at": "2026-12-12 19:18:44 UTC"
 }
