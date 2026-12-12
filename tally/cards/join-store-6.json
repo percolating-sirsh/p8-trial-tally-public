@@ -1,8 +1,8 @@
 {
  "id": "join-store-6",
  "module": "app",
- "owner": null,
- "status": "open",
+ "owner": "Bob",
+ "status": "doing",
  "surface": [
   "app"
  ],
