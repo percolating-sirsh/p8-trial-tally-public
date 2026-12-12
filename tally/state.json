@@ -5,7 +5,7 @@
    "card": "report-088",
    "claimed": 1797102518.392,
    "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.2,
+   "minutes_in_hand": 0.3,
    "minutes_left": null,
    "module": "report",
    "note": null,
@@ -63,6 +63,6 @@
  "working": [
   "Eve"
  ],
- "written": 1797102532.8,
- "written_at": "2026-12-12 19:08:52 UTC"
+ "written": 1797102533.7,
+ "written_at": "2026-12-12 19:08:53 UTC"
 }
