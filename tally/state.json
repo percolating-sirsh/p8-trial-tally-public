@@ -3,7 +3,7 @@
   {
    "agent": "Ada",
    "card": "contract-169",
-   "minutes_ago": 1.6,
+   "minutes_ago": 1.7,
    "state": "finished"
   },
   {
@@ -15,7 +15,7 @@
   {
    "agent": "Bob",
    "card": "join-store-7",
-   "minutes_ago": 1.5,
+   "minutes_ago": 1.6,
    "state": "finished"
   },
   {
@@ -33,11 +33,12 @@
   {
    "agent": "Eve",
    "card": "report-184",
-   "minutes_ago": 0.0,
+   "minutes_ago": 0.1,
    "state": "finished"
   }
  ],
  "faults": [
+  "fault line: the card budget-187 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card categories-186 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card store-185 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
  ],
@@ -46,16 +47,17 @@
   "oldest_minutes": null
  },
  "open_unheld": [
+  "budget-187",
   "categories-186",
   "store-185"
  ],
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "686a9245cf4185c00e3847a43387d3e6228b5501",
-  "subject": "card: Hold rule 186"
+  "commit": "29db57244562499ce0d4a818f2bd53006837946e",
+  "subject": "card: Hold rule 187"
  },
  "working": [],
- "written": 1797103152.1,
- "written_at": "2026-12-12 19:19:12 UTC"
+ "written": 1797103153.2,
+ "written_at": "2026-12-12 19:19:13 UTC"
 }
