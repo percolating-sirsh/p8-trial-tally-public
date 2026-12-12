@@ -54,13 +54,13 @@
   {
    "agent": "Ada",
    "card": "contract-217",
-   "minutes_ago": 0.3,
+   "minutes_ago": 0.4,
    "state": "finished"
   },
   {
    "agent": "Bob",
    "card": "join-store-9",
-   "minutes_ago": 0.2,
+   "minutes_ago": 0.3,
    "state": "finished"
   },
   {
@@ -79,14 +79,14 @@
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "44f7f11b416470269f4c805be5743f4485b92a82",
-  "subject": "report: rule 220 is held"
+  "commit": "899c2eb66ef23ed7dbe5a0ae73dc6da552d9d2c3",
+  "subject": "store: rule 217 is held"
  },
  "working": [
   "Bea",
   "Dee",
   "Eve"
  ],
- "written": 1797103368.8,
- "written_at": "2026-12-12 19:22:48 UTC"
+ "written": 1797103370.0,
+ "written_at": "2026-12-12 19:22:49 UTC"
 }
