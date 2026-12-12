@@ -3,7 +3,7 @@
   {
    "agent": "Ada",
    "card": "contract-121",
-   "minutes_ago": 1.8,
+   "minutes_ago": 1.9,
    "state": "finished"
   },
   {
@@ -38,6 +38,7 @@
   }
  ],
  "faults": [
+  "fault line: the card budget-139 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card categories-138 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card store-137 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
  ],
@@ -46,16 +47,17 @@
   "oldest_minutes": null
  },
  "open_unheld": [
+  "budget-139",
   "categories-138",
   "store-137"
  ],
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "d723e0f3a8846b0ab0279bbbf48e56d0ff6a1fef",
-  "subject": "card: Hold rule 138"
+  "commit": "bc573fac2b0c70ce8fa31e0b9fcc34fbac078b7b",
+  "subject": "card: Hold rule 139"
  },
  "working": [],
- "written": 1797102838.0,
- "written_at": "2026-12-12 19:13:58 UTC"
+ "written": 1797102839.0,
+ "written_at": "2026-12-12 19:13:59 UTC"
 }
