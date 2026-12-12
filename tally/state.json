@@ -5,7 +5,7 @@
    "card": "budget-119",
    "claimed": 1797102702.33,
    "last_sign_minutes_ago": 0.2,
-   "minutes_in_hand": 0.2,
+   "minutes_in_hand": 0.3,
    "minutes_left": null,
    "module": "budget",
    "note": null,
@@ -18,23 +18,6 @@
    ]
   },
   {
-   "agent": "Cal",
-   "card": "categories-118",
-   "claimed": 1797102702.331,
-   "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.2,
-   "minutes_left": null,
-   "module": "categories",
-   "note": null,
-   "of": null,
-   "reason": null,
-   "state": "working",
-   "step": null,
-   "surface": [
-    "categories"
-   ]
-  },
-  {
    "agent": "Ada",
    "card": "contract-097",
    "minutes_ago": 2.2,
@@ -43,13 +26,19 @@
   {
    "agent": "Bea",
    "card": "store-117",
-   "minutes_ago": 0.0,
+   "minutes_ago": 0.1,
    "state": "finished"
   },
   {
    "agent": "Bob",
    "card": "join-store-4",
    "minutes_ago": 2.1,
+   "state": "finished"
+  },
+  {
+   "agent": "Cal",
+   "card": "categories-118",
+   "minutes_ago": 0.0,
    "state": "finished"
   },
   {
@@ -72,9 +61,8 @@
   "subject": "budget: rule 119 is held"
  },
  "working": [
-  "Cal",
   "Dee"
  ],
- "written": 1797102717.0,
+ "written": 1797102717.6,
  "written_at": "2026-12-12 19:11:57 UTC"
 }
