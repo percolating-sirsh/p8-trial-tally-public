@@ -1,23 +1,6 @@
 {
  "agents": [
   {
-   "agent": "Cal",
-   "card": "categories-194",
-   "claimed": 1797103205.346,
-   "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.2,
-   "minutes_left": null,
-   "module": "categories",
-   "note": null,
-   "of": null,
-   "reason": null,
-   "state": "working",
-   "step": null,
-   "surface": [
-    "categories"
-   ]
-  },
-  {
    "agent": "Ada",
    "card": "contract-193",
    "minutes_ago": 0.4,
@@ -33,6 +16,12 @@
    "agent": "Bob",
    "card": "join-store-8",
    "minutes_ago": 0.3,
+   "state": "finished"
+  },
+  {
+   "agent": "Cal",
+   "card": "categories-194",
+   "minutes_ago": 0.0,
    "state": "finished"
   },
   {
@@ -60,9 +49,7 @@
   "commit": "d041eb7927c0911670ff64a8dd980042b4d73d1d",
   "subject": "categories: rule 194 is held"
  },
- "working": [
-  "Cal"
- ],
- "written": 1797103218.2,
+ "working": [],
+ "written": 1797103218.6,
  "written_at": "2026-12-12 19:20:18 UTC"
 }
