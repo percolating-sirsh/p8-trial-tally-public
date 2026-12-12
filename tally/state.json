@@ -2,14 +2,23 @@
  "agents": [
   {
    "agent": "Ada",
-   "card": "5-interfaces",
-   "minutes_ago": 0.1,
-   "state": "finished"
+   "card": "6-acceptance",
+   "claimed": 1797101722.161,
+   "last_sign_minutes_ago": 0.0,
+   "minutes_in_hand": 0.0,
+   "minutes_left": null,
+   "module": "project",
+   "note": null,
+   "of": null,
+   "reason": null,
+   "state": "working",
+   "step": null,
+   "surface": [
+    "project"
+   ]
   }
  ],
  "faults": [
-  "fault line: the card 6-acceptance is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
-  "fault line: the card 7-first-cards is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card join-budget-categories-report-store is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
  ],
  "needs_unclaimed": {
@@ -17,7 +26,6 @@
   "oldest_minutes": null
  },
  "open_unheld": [
-  "6-acceptance",
   "7-first-cards",
   "join-budget-categories-report-store"
  ],
@@ -27,7 +35,9 @@
   "commit": "097ded408143add6b31865ec79317bec78d1f861",
   "subject": "contracts: five modules have an interface, a fake and contract tests"
  },
- "working": [],
- "written": 1797101717.9,
- "written_at": "2026-12-12 18:55:17 UTC"
+ "working": [
+  "Ada"
+ ],
+ "written": 1797101722.3,
+ "written_at": "2026-12-12 18:55:22 UTC"
 }
