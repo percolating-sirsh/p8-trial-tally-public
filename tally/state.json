@@ -18,6 +18,23 @@
    ]
   },
   {
+   "agent": "Eve",
+   "card": "report-256",
+   "claimed": 1797103578.821,
+   "last_sign_minutes_ago": 0.0,
+   "minutes_in_hand": 0.0,
+   "minutes_left": null,
+   "module": "report",
+   "note": null,
+   "of": null,
+   "reason": null,
+   "state": "working",
+   "step": null,
+   "surface": [
+    "report"
+   ]
+  },
+  {
    "agent": "Bea",
    "card": "store-253",
    "claimed": 1797103578.824,
@@ -51,25 +68,17 @@
    "card": "budget-251",
    "minutes_ago": 0.2,
    "state": "finished"
-  },
-  {
-   "agent": "Eve",
-   "card": "report-252",
-   "minutes_ago": 0.2,
-   "state": "finished"
   }
  ],
  "faults": [
-  "fault line: the card budget-255 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
-  "fault line: the card report-256 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
+  "fault line: the card budget-255 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
  ],
  "needs_unclaimed": {
   "count": 0,
   "oldest_minutes": null
  },
  "open_unheld": [
-  "budget-255",
-  "report-256"
+  "budget-255"
  ],
  "project": "tally",
  "trunk": {
@@ -79,8 +88,9 @@
  },
  "working": [
   "Bea",
-  "Cal"
+  "Cal",
+  "Eve"
  ],
- "written": 1797103579.6,
- "written_at": "2026-12-12 19:26:19 UTC"
+ "written": 1797103580.3,
+ "written_at": "2026-12-12 19:26:20 UTC"
 }
