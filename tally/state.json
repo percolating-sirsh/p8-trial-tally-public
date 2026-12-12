@@ -38,7 +38,7 @@
    "agent": "Bea",
    "card": "store-073",
    "claimed": 1797102446.881,
-   "last_sign_minutes_ago": 0.0,
+   "last_sign_minutes_ago": 0.1,
    "minutes_in_hand": 0.2,
    "minutes_left": null,
    "module": "store",
@@ -79,14 +79,14 @@
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "3800a4e09aaa41bd34f59d6359c3b48867e24b14",
-  "subject": "budget: rule 75 is held"
+  "commit": "5fe375785dbf0ad6cf585d14d217e40bcbcbc086",
+  "subject": "report: rule 76 is held"
  },
  "working": [
   "Bea",
   "Dee",
   "Eve"
  ],
- "written": 1797102456.9,
- "written_at": "2026-12-12 19:07:36 UTC"
+ "written": 1797102457.7,
+ "written_at": "2026-12-12 19:07:37 UTC"
 }
