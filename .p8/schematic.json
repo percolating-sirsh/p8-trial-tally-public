@@ -1921,6 +1921,14 @@
       "surface": [
         "store"
       ]
+    },
+    {
+      "id": "categories-190",
+      "module": "categories",
+      "title": "Hold rule 190",
+      "surface": [
+        "categories"
+      ]
     }
   ]
 }
