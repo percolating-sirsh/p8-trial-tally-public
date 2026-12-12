@@ -48,12 +48,16 @@
    "state": "finished"
   }
  ],
- "faults": [],
+ "faults": [
+  "fault line: the card join-store-9 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
+ ],
  "needs_unclaimed": {
   "count": 0,
   "oldest_minutes": null
  },
- "open_unheld": [],
+ "open_unheld": [
+  "join-store-9"
+ ],
  "project": "tally",
  "trunk": {
   "build": null,
@@ -63,6 +67,6 @@
  "working": [
   "Ada"
  ],
- "written": 1797103346.9,
- "written_at": "2026-12-12 19:22:26 UTC"
+ "written": 1797103347.3,
+ "written_at": "2026-12-12 19:22:27 UTC"
 }
