@@ -38,7 +38,7 @@
    "agent": "Eve",
    "card": "report-076",
    "claimed": 1797102446.881,
-   "last_sign_minutes_ago": 0.1,
+   "last_sign_minutes_ago": 0.0,
    "minutes_in_hand": 0.1,
    "minutes_left": null,
    "module": "report",
@@ -55,7 +55,7 @@
    "agent": "Bea",
    "card": "store-073",
    "claimed": 1797102446.881,
-   "last_sign_minutes_ago": 0.0,
+   "last_sign_minutes_ago": 0.1,
    "minutes_in_hand": 0.1,
    "minutes_left": null,
    "module": "store",
@@ -96,8 +96,8 @@
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "a44cfca07a9f61f6dd5c1c94b04d5e377b62f7cd",
-  "subject": "categories: rule 74 is held"
+  "commit": "e6a2953266d16cf3afb588cc126ff5e253686a83",
+  "subject": "store: rule 73 is held"
  },
  "working": [
   "Bea",
@@ -105,6 +105,6 @@
   "Dee",
   "Eve"
  ],
- "written": 1797102452.6,
- "written_at": "2026-12-12 19:07:32 UTC"
+ "written": 1797102453.3,
+ "written_at": "2026-12-12 19:07:33 UTC"
 }
