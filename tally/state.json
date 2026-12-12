@@ -21,7 +21,7 @@
    "agent": "Bea",
    "card": "store-137",
    "claimed": 1797102841.223,
-   "last_sign_minutes_ago": 0.1,
+   "last_sign_minutes_ago": 0.2,
    "minutes_in_hand": 0.2,
    "minutes_left": null,
    "module": "store",
@@ -68,13 +68,13 @@
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "1575947e8c771ebbd9c627a5915bd609201d71d0",
-  "subject": "report: rule 140 is held"
+  "commit": "052858feb91a4b12e97b8edb6e13ef6231e25e4a",
+  "subject": "store: rule 137 is held"
  },
  "working": [
   "Bea",
   "Eve"
  ],
- "written": 1797102853.9,
- "written_at": "2026-12-12 19:14:13 UTC"
+ "written": 1797102855.1,
+ "written_at": "2026-12-12 19:14:15 UTC"
 }
