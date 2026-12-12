@@ -38,7 +38,7 @@
    "agent": "Eve",
    "card": "report-248",
    "claimed": 1797103539.763,
-   "last_sign_minutes_ago": 0.1,
+   "last_sign_minutes_ago": 0.0,
    "minutes_in_hand": 0.1,
    "minutes_left": null,
    "module": "report",
@@ -90,8 +90,8 @@
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "036203642f550545987bbe24241812592727c25b",
-  "subject": "card: Hold rule 248"
+  "commit": "570ee9bae84f030f0b70d4c636067e935f8dddf0",
+  "subject": "budget: rule 247 is held"
  },
  "working": [
   "Bea",
@@ -99,6 +99,6 @@
   "Dee",
   "Eve"
  ],
- "written": 1797103543.6,
- "written_at": "2026-12-12 19:25:43 UTC"
+ "written": 1797103544.4,
+ "written_at": "2026-12-12 19:25:44 UTC"
 }
