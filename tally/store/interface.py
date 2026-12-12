@@ -1,4 +1,4 @@
-"""Contract for Store: the entries in a file on the person's own machine.
+"""Contract for Store: the entries in a file on the person's own machine. Revision 6.
 
 Build signature: tally.store._impl.build(path: str) -> Store
 """
