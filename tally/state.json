@@ -1,6 +1,23 @@
 {
  "agents": [
   {
+   "agent": "Gone",
+   "card": "lost-1",
+   "claimed": 1797103950.641,
+   "last_sign_minutes_ago": 0.0,
+   "minutes_in_hand": 0.0,
+   "minutes_left": null,
+   "module": "store",
+   "note": null,
+   "of": null,
+   "reason": null,
+   "state": "working",
+   "step": null,
+   "surface": [
+    "store"
+   ]
+  },
+  {
    "agent": "Ada",
    "card": "contract-289",
    "minutes_ago": 2.3,
@@ -21,7 +38,7 @@
   {
    "agent": "Cal",
    "card": "categories-298",
-   "minutes_ago": 1.1,
+   "minutes_ago": 1.2,
    "state": "finished"
   },
   {
@@ -37,23 +54,21 @@
    "state": "finished"
   }
  ],
- "faults": [
-  "fault line: the card lost-1 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
- ],
+ "faults": [],
  "needs_unclaimed": {
   "count": 0,
   "oldest_minutes": null
  },
- "open_unheld": [
-  "lost-1"
- ],
+ "open_unheld": [],
  "project": "tally",
  "trunk": {
   "build": null,
   "commit": "5a8da739e6e611efbee748a1ff6e8f110d05c427",
   "subject": "card: Abandoned"
  },
- "working": [],
- "written": 1797103949.7,
- "written_at": "2026-12-12 19:32:29 UTC"
+ "working": [
+  "Gone"
+ ],
+ "written": 1797103950.8,
+ "written_at": "2026-12-12 19:32:30 UTC"
 }

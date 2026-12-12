@@ -1,8 +1,8 @@
 {
  "id": "lost-1",
  "module": "store",
- "owner": null,
- "status": "open",
+ "owner": "Gone",
+ "status": "doing",
  "surface": [
   "store"
  ],
