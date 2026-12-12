@@ -4,7 +4,7 @@
    "agent": "Dee",
    "card": "budget-163",
    "claimed": 1797103006.713,
-   "last_sign_minutes_ago": 0.1,
+   "last_sign_minutes_ago": 0.0,
    "minutes_in_hand": 0.1,
    "minutes_left": null,
    "module": "budget",
@@ -55,7 +55,7 @@
    "agent": "Bea",
    "card": "store-161",
    "claimed": 1797103006.713,
-   "last_sign_minutes_ago": 0.0,
+   "last_sign_minutes_ago": 0.1,
    "minutes_in_hand": 0.1,
    "minutes_left": null,
    "module": "store",
@@ -99,6 +99,6 @@
   "Dee",
   "Eve"
  ],
- "written": 1797103013.7,
- "written_at": "2026-12-12 19:16:53 UTC"
+ "written": 1797103014.2,
+ "written_at": "2026-12-12 19:16:54 UTC"
 }
