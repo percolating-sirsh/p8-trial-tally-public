@@ -35,26 +35,15 @@
    ]
   },
   {
-   "agent": "Bea",
-   "card": "store-133",
-   "claimed": 1797102821.197,
-   "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.2,
-   "minutes_left": null,
-   "module": "store",
-   "note": null,
-   "of": null,
-   "reason": null,
-   "state": "working",
-   "step": null,
-   "surface": [
-    "store"
-   ]
-  },
-  {
    "agent": "Ada",
    "card": "contract-121",
    "minutes_ago": 1.7,
+   "state": "finished"
+  },
+  {
+   "agent": "Bea",
+   "card": "store-133",
+   "minutes_ago": 0.0,
    "state": "finished"
   },
   {
@@ -83,10 +72,9 @@
   "subject": "report: rule 136 is held"
  },
  "working": [
-  "Bea",
   "Dee",
   "Eve"
  ],
- "written": 1797102830.9,
- "written_at": "2026-12-12 19:13:50 UTC"
+ "written": 1797102831.4,
+ "written_at": "2026-12-12 19:13:51 UTC"
 }
