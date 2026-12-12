@@ -38,7 +38,7 @@
    "agent": "Eve",
    "card": "report-264",
    "claimed": 1797103625.663,
-   "last_sign_minutes_ago": 0.1,
+   "last_sign_minutes_ago": 0.0,
    "minutes_in_hand": 0.1,
    "minutes_left": null,
    "module": "report",
@@ -90,8 +90,8 @@
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "38ce07c4a5ab97d79cac604af05952769f6bdc94",
-  "subject": "card: Hold rule 264"
+  "commit": "4d1eab1e0f4023ad79d54c7f591c3fca6ad55d7b",
+  "subject": "store: rule 261 is held"
  },
  "working": [
   "Bea",
@@ -99,6 +99,6 @@
   "Dee",
   "Eve"
  ],
- "written": 1797103629.7,
- "written_at": "2026-12-12 19:27:09 UTC"
+ "written": 1797103630.6,
+ "written_at": "2026-12-12 19:27:10 UTC"
 }
