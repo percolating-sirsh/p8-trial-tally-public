@@ -21,7 +21,7 @@
    "agent": "Bea",
    "card": "store-149",
    "claimed": 1797102929.186,
-   "last_sign_minutes_ago": 0.1,
+   "last_sign_minutes_ago": 0.0,
    "minutes_in_hand": 0.2,
    "minutes_left": null,
    "module": "store",
@@ -75,6 +75,6 @@
   "Bea",
   "Eve"
  ],
- "written": 1797102939.8,
- "written_at": "2026-12-12 19:15:39 UTC"
+ "written": 1797102940.2,
+ "written_at": "2026-12-12 19:15:40 UTC"
 }
