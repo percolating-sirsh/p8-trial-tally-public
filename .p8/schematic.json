@@ -465,6 +465,14 @@
       "surface": [
         "categories"
       ]
+    },
+    {
+      "id": "budget-015",
+      "module": "budget",
+      "title": "Hold rule 15",
+      "surface": [
+        "budget"
+      ]
     }
   ]
 }
