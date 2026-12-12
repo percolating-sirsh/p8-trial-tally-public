@@ -641,6 +641,14 @@
       "surface": [
         "budget"
       ]
+    },
+    {
+      "id": "report-036",
+      "module": "report",
+      "title": "Hold rule 36",
+      "surface": [
+        "report"
+      ]
     }
   ]
 }
