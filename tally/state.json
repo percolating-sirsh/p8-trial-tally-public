@@ -21,7 +21,7 @@
   {
    "agent": "Cal",
    "card": "categories-054",
-   "minutes_ago": 0.1,
+   "minutes_ago": 0.2,
    "state": "finished"
   },
   {
@@ -46,6 +46,7 @@
  "faults": [
   "fault line: the card budget-059 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card categories-058 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
+  "fault line: the card report-060 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card store-057 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
  ],
  "needs_unclaimed": {
@@ -55,15 +56,16 @@
  "open_unheld": [
   "budget-059",
   "categories-058",
+  "report-060",
   "store-057"
  ],
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "2c66ffd33c9e0ac20418ecf3e74e338c04b0b388",
-  "subject": "card: Hold rule 59"
+  "commit": "9f46ac2ef0e12b13db4a5d9e42818cd72891c1e1",
+  "subject": "card: Hold rule 60"
  },
  "working": [],
- "written": 1797102329.0,
- "written_at": "2026-12-12 19:05:28 UTC"
+ "written": 1797102330.0,
+ "written_at": "2026-12-12 19:05:30 UTC"
 }
