@@ -5,7 +5,7 @@
    "card": "budget-147",
    "claimed": 1797102907.769,
    "last_sign_minutes_ago": 0.2,
-   "minutes_in_hand": 0.2,
+   "minutes_in_hand": 0.3,
    "minutes_left": null,
    "module": "budget",
    "note": null,
@@ -32,13 +32,13 @@
   {
    "agent": "Bob",
    "card": "join-store-6",
-   "minutes_ago": 0.3,
+   "minutes_ago": 0.4,
    "state": "finished"
   },
   {
    "agent": "Cal",
    "card": "categories-146",
-   "minutes_ago": 0.0,
+   "minutes_ago": 0.1,
    "state": "finished"
   },
   {
@@ -63,6 +63,6 @@
  "working": [
   "Dee"
  ],
- "written": 1797102922.2,
+ "written": 1797102922.8,
  "written_at": "2026-12-12 19:15:22 UTC"
 }
