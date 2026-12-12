@@ -2,9 +2,20 @@
  "agents": [
   {
    "agent": "Ada",
-   "card": "contract-193",
-   "minutes_ago": 2.5,
-   "state": "finished"
+   "card": "contract-217",
+   "claimed": 1797103343.6,
+   "last_sign_minutes_ago": 0.0,
+   "minutes_in_hand": 0.0,
+   "minutes_left": null,
+   "module": "contracts",
+   "note": null,
+   "of": null,
+   "reason": null,
+   "state": "working",
+   "step": null,
+   "surface": [
+    "contracts"
+   ]
   },
   {
    "agent": "Bea",
@@ -27,7 +38,7 @@
   {
    "agent": "Dee",
    "card": "budget-215",
-   "minutes_ago": 0.1,
+   "minutes_ago": 0.2,
    "state": "finished"
   },
   {
@@ -37,23 +48,21 @@
    "state": "finished"
   }
  ],
- "faults": [
-  "fault line: the card contract-217 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
- ],
+ "faults": [],
  "needs_unclaimed": {
   "count": 0,
   "oldest_minutes": null
  },
- "open_unheld": [
-  "contract-217"
- ],
+ "open_unheld": [],
  "project": "tally",
  "trunk": {
   "build": null,
   "commit": "09259873aa43558691606045e95c1ffde53cdc0a",
   "subject": "card: Say more in the store contract"
  },
- "working": [],
- "written": 1797103342.7,
- "written_at": "2026-12-12 19:22:22 UTC"
+ "working": [
+  "Ada"
+ ],
+ "written": 1797103343.7,
+ "written_at": "2026-12-12 19:22:23 UTC"
 }
