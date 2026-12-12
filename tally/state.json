@@ -5,7 +5,7 @@
    "card": "budget-267",
    "claimed": 1797103660.857,
    "last_sign_minutes_ago": 0.1,
-   "minutes_in_hand": 0.1,
+   "minutes_in_hand": 0.2,
    "minutes_left": null,
    "module": "budget",
    "note": null,
@@ -21,8 +21,8 @@
    "agent": "Cal",
    "card": "categories-266",
    "claimed": 1797103660.84,
-   "last_sign_minutes_ago": 0.1,
-   "minutes_in_hand": 0.1,
+   "last_sign_minutes_ago": 0.0,
+   "minutes_in_hand": 0.2,
    "minutes_left": null,
    "module": "categories",
    "note": null,
@@ -39,7 +39,7 @@
    "card": "report-268",
    "claimed": 1797103660.86,
    "last_sign_minutes_ago": 0.1,
-   "minutes_in_hand": 0.1,
+   "minutes_in_hand": 0.2,
    "minutes_left": null,
    "module": "report",
    "note": null,
@@ -54,7 +54,7 @@
   {
    "agent": "Ada",
    "card": "contract-265",
-   "minutes_ago": 0.3,
+   "minutes_ago": 0.4,
    "state": "finished"
   },
   {
@@ -87,6 +87,6 @@
   "Dee",
   "Eve"
  ],
- "written": 1797103669.7,
- "written_at": "2026-12-12 19:27:49 UTC"
+ "written": 1797103670.1,
+ "written_at": "2026-12-12 19:27:50 UTC"
 }
