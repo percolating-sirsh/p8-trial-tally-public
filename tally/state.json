@@ -21,7 +21,7 @@
   {
    "agent": "Cal",
    "card": "categories-238",
-   "minutes_ago": 0.5,
+   "minutes_ago": 0.6,
    "state": "finished"
   },
   {
@@ -38,6 +38,7 @@
   }
  ],
  "faults": [
+  "fault line: the card categories-242 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card store-241 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
  ],
  "needs_unclaimed": {
@@ -45,15 +46,16 @@
   "oldest_minutes": null
  },
  "open_unheld": [
+  "categories-242",
   "store-241"
  ],
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "8b2e40d3063a540b992b45205bc6af5ec05696bf",
-  "subject": "card: Hold rule 241"
+  "commit": "96b62cb4e2a8c2aa58ce52258b450c733d4dc406",
+  "subject": "card: Hold rule 242"
  },
  "working": [],
- "written": 1797103515.8,
- "written_at": "2026-12-12 19:25:15 UTC"
+ "written": 1797103516.9,
+ "written_at": "2026-12-12 19:25:16 UTC"
 }
