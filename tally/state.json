@@ -27,7 +27,7 @@
   {
    "agent": "Dee",
    "card": "budget-083",
-   "minutes_ago": 0.0,
+   "minutes_ago": 0.1,
    "state": "finished"
   },
   {
@@ -37,19 +37,23 @@
    "state": "finished"
   }
  ],
- "faults": [],
+ "faults": [
+  "fault line: the card store-085 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
+ ],
  "needs_unclaimed": {
   "count": 0,
   "oldest_minutes": null
  },
- "open_unheld": [],
+ "open_unheld": [
+  "store-085"
+ ],
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "18ae5b875654845e925f61164db07a4b0a46f18c",
-  "subject": "report: rule 84 is held"
+  "commit": "0f898441c51f8735e8709599bf69d7e0df345f38",
+  "subject": "card: Hold rule 85"
  },
  "working": [],
- "written": 1797102513.4,
- "written_at": "2026-12-12 19:08:33 UTC"
+ "written": 1797102514.4,
+ "written_at": "2026-12-12 19:08:34 UTC"
 }
