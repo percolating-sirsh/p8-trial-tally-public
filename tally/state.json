@@ -5,7 +5,7 @@
    "card": "budget-239",
    "claimed": 1797103468.963,
    "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.1,
+   "minutes_in_hand": 0.2,
    "minutes_left": null,
    "module": "budget",
    "note": null,
@@ -22,7 +22,7 @@
    "card": "categories-238",
    "claimed": 1797103468.959,
    "last_sign_minutes_ago": 0.1,
-   "minutes_in_hand": 0.1,
+   "minutes_in_hand": 0.2,
    "minutes_left": null,
    "module": "categories",
    "note": null,
@@ -39,7 +39,7 @@
    "card": "store-237",
    "claimed": 1797103468.958,
    "last_sign_minutes_ago": 0.1,
-   "minutes_in_hand": 0.1,
+   "minutes_in_hand": 0.2,
    "minutes_left": null,
    "module": "store",
    "note": null,
@@ -54,7 +54,7 @@
   {
    "agent": "Ada",
    "card": "contract-217",
-   "minutes_ago": 2.1,
+   "minutes_ago": 2.2,
    "state": "finished"
   },
   {
@@ -79,14 +79,14 @@
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "e24c2db159f8fb2916708ddf37836514717a0b1c",
-  "subject": "budget: rule 239 is held"
+  "commit": "f605d30d8f5ec4b1e8418ea459b7bf8632bd85f3",
+  "subject": "store: rule 237 is held"
  },
  "working": [
   "Bea",
   "Cal",
   "Dee"
  ],
- "written": 1797103477.5,
- "written_at": "2026-12-12 19:24:37 UTC"
+ "written": 1797103478.5,
+ "written_at": "2026-12-12 19:24:38 UTC"
 }
