@@ -21,7 +21,7 @@
    "agent": "Bea",
    "card": "store-257",
    "claimed": 1797103598.636,
-   "last_sign_minutes_ago": 0.1,
+   "last_sign_minutes_ago": 0.2,
    "minutes_in_hand": 0.2,
    "minutes_left": null,
    "module": "store",
@@ -68,13 +68,13 @@
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "0148f22bc207503f9247e816953c9fdae8bccec1",
-  "subject": "categories: rule 258 is held"
+  "commit": "492b5ff18eac4458f17ae4c91d8b2f969c4930a6",
+  "subject": "store: rule 257 is held"
  },
  "working": [
   "Bea",
   "Cal"
  ],
- "written": 1797103611.0,
- "written_at": "2026-12-12 19:26:50 UTC"
+ "written": 1797103612.0,
+ "written_at": "2026-12-12 19:26:51 UTC"
 }
