@@ -553,6 +553,14 @@
       "surface": [
         "contracts"
       ]
+    },
+    {
+      "id": "store-025",
+      "module": "store",
+      "title": "Hold rule 25",
+      "surface": [
+        "store"
+      ]
     }
   ]
 }
