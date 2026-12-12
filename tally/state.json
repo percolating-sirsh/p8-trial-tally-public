@@ -18,6 +18,23 @@
    ]
   },
   {
+   "agent": "Cal",
+   "card": "categories-166",
+   "claimed": 1797103030.217,
+   "last_sign_minutes_ago": 0.0,
+   "minutes_in_hand": 0.0,
+   "minutes_left": null,
+   "module": "categories",
+   "note": null,
+   "of": null,
+   "reason": null,
+   "state": "working",
+   "step": null,
+   "surface": [
+    "categories"
+   ]
+  },
+  {
    "agent": "Eve",
    "card": "report-168",
    "claimed": 1797103030.218,
@@ -51,16 +68,9 @@
    "card": "join-store-6",
    "minutes_ago": 2.2,
    "state": "finished"
-  },
-  {
-   "agent": "Cal",
-   "card": "categories-162",
-   "minutes_ago": 0.2,
-   "state": "finished"
   }
  ],
  "faults": [
-  "fault line: the card categories-166 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card store-165 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
  ],
  "needs_unclaimed": {
@@ -68,7 +78,6 @@
   "oldest_minutes": null
  },
  "open_unheld": [
-  "categories-166",
   "store-165"
  ],
  "project": "tally",
@@ -78,9 +87,10 @@
   "subject": "card: Hold rule 168"
  },
  "working": [
+  "Cal",
   "Dee",
   "Eve"
  ],
- "written": 1797103031.3,
- "written_at": "2026-12-12 19:17:11 UTC"
+ "written": 1797103032.1,
+ "written_at": "2026-12-12 19:17:12 UTC"
 }
