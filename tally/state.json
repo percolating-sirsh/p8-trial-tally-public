@@ -15,7 +15,7 @@
   {
    "agent": "Bob",
    "card": "join-store-7",
-   "minutes_ago": 1.8,
+   "minutes_ago": 1.9,
    "state": "finished"
   },
   {
@@ -38,6 +38,7 @@
   }
  ],
  "faults": [
+  "fault line: the card categories-190 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card store-189 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
  ],
  "needs_unclaimed": {
@@ -45,15 +46,16 @@
   "oldest_minutes": null
  },
  "open_unheld": [
+  "categories-190",
   "store-189"
  ],
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "ee8c709513efe0a57bc29a695f7035dacc04b436",
-  "subject": "card: Hold rule 189"
+  "commit": "6179ff523c2bda2c37fc3f248ccfc5a67aae8f5f",
+  "subject": "card: Hold rule 190"
  },
  "working": [],
- "written": 1797103169.2,
- "written_at": "2026-12-12 19:19:29 UTC"
+ "written": 1797103170.2,
+ "written_at": "2026-12-12 19:19:30 UTC"
 }
