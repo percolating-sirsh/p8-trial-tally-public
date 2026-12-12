@@ -1,27 +1,38 @@
 {
  "agents": [
   {
+   "agent": "Cal",
+   "card": "categories-158",
+   "claimed": 1797102974.759,
+   "last_sign_minutes_ago": 0.0,
+   "minutes_in_hand": 0.0,
+   "minutes_left": null,
+   "module": "categories",
+   "note": null,
+   "of": null,
+   "reason": null,
+   "state": "working",
+   "step": null,
+   "surface": [
+    "categories"
+   ]
+  },
+  {
    "agent": "Ada",
    "card": "contract-145",
-   "minutes_ago": 1.3,
+   "minutes_ago": 1.4,
    "state": "finished"
   },
   {
    "agent": "Bea",
    "card": "store-153",
-   "minutes_ago": 0.2,
+   "minutes_ago": 0.3,
    "state": "finished"
   },
   {
    "agent": "Bob",
    "card": "join-store-6",
    "minutes_ago": 1.2,
-   "state": "finished"
-  },
-  {
-   "agent": "Cal",
-   "card": "categories-154",
-   "minutes_ago": 0.1,
    "state": "finished"
   },
   {
@@ -33,13 +44,12 @@
   {
    "agent": "Eve",
    "card": "report-156",
-   "minutes_ago": 0.1,
+   "minutes_ago": 0.2,
    "state": "finished"
   }
  ],
  "faults": [
   "fault line: the card budget-159 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
-  "fault line: the card categories-158 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card report-160 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card store-157 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
  ],
@@ -49,7 +59,6 @@
  },
  "open_unheld": [
   "budget-159",
-  "categories-158",
   "report-160",
   "store-157"
  ],
@@ -59,7 +68,9 @@
   "commit": "a8611908424f5915f87d43f9ed40fc735f6fb38e",
   "subject": "card: Hold rule 160"
  },
- "working": [],
- "written": 1797102973.5,
- "written_at": "2026-12-12 19:16:13 UTC"
+ "working": [
+  "Cal"
+ ],
+ "written": 1797102974.9,
+ "written_at": "2026-12-12 19:16:14 UTC"
 }
