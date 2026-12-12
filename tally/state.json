@@ -15,13 +15,13 @@
   {
    "agent": "Bob",
    "card": "join-store",
-   "minutes_ago": 1.6,
+   "minutes_ago": 1.7,
    "state": "finished"
   },
   {
    "agent": "Cal",
    "card": "categories-038",
-   "minutes_ago": 0.0,
+   "minutes_ago": 0.1,
    "state": "finished"
   },
   {
@@ -39,7 +39,7 @@
   {
    "agent": "Fin",
    "card": "build-cli",
-   "minutes_ago": 6.0,
+   "minutes_ago": 6.1,
    "state": "finished"
   }
  ],
@@ -56,6 +56,6 @@
   "subject": "budget: rule 39 is held"
  },
  "working": [],
- "written": 1797102215.9,
- "written_at": "2026-12-12 19:03:35 UTC"
+ "written": 1797102217.2,
+ "written_at": "2026-12-12 19:03:37 UTC"
 }
