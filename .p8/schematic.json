@@ -1281,6 +1281,14 @@
       "surface": [
         "report"
       ]
+    },
+    {
+      "id": "store-113",
+      "module": "store",
+      "title": "Hold rule 113",
+      "surface": [
+        "store"
+      ]
     }
   ]
 }
