@@ -4,8 +4,8 @@
    "agent": "Cal",
    "card": "categories-094",
    "claimed": 1797102563.109,
-   "last_sign_minutes_ago": 0.2,
-   "minutes_in_hand": 0.2,
+   "last_sign_minutes_ago": 0.0,
+   "minutes_in_hand": 0.3,
    "minutes_left": null,
    "module": "categories",
    "note": null,
@@ -63,6 +63,6 @@
  "working": [
   "Cal"
  ],
- "written": 1797102578.1,
+ "written": 1797102578.5,
  "written_at": "2026-12-12 19:09:38 UTC"
 }
