@@ -52,15 +52,26 @@
    ]
   },
   {
+   "agent": "Bea",
+   "card": "store-221",
+   "claimed": 1797103387.446,
+   "last_sign_minutes_ago": 0.0,
+   "minutes_in_hand": 0.0,
+   "minutes_left": null,
+   "module": "store",
+   "note": null,
+   "of": null,
+   "reason": null,
+   "state": "working",
+   "step": null,
+   "surface": [
+    "store"
+   ]
+  },
+  {
    "agent": "Ada",
    "card": "contract-217",
    "minutes_ago": 0.7,
-   "state": "finished"
-  },
-  {
-   "agent": "Bea",
-   "card": "store-217",
-   "minutes_ago": 0.3,
    "state": "finished"
   },
   {
@@ -70,16 +81,12 @@
    "state": "finished"
   }
  ],
- "faults": [
-  "fault line: the card store-221 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
- ],
+ "faults": [],
  "needs_unclaimed": {
   "count": 0,
   "oldest_minutes": null
  },
- "open_unheld": [
-  "store-221"
- ],
+ "open_unheld": [],
  "project": "tally",
  "trunk": {
   "build": null,
@@ -87,10 +94,11 @@
   "subject": "card: Hold rule 224"
  },
  "working": [
+  "Bea",
   "Cal",
   "Dee",
   "Eve"
  ],
- "written": 1797103389.3,
- "written_at": "2026-12-12 19:23:09 UTC"
+ "written": 1797103390.1,
+ "written_at": "2026-12-12 19:23:10 UTC"
 }
