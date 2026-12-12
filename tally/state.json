@@ -9,7 +9,7 @@
   {
    "agent": "Bea",
    "card": "store-137",
-   "minutes_ago": 0.0,
+   "minutes_ago": 0.1,
    "state": "finished"
   },
   {
@@ -21,7 +21,7 @@
   {
    "agent": "Cal",
    "card": "categories-138",
-   "minutes_ago": 0.1,
+   "minutes_ago": 0.2,
    "state": "finished"
   },
   {
@@ -46,10 +46,10 @@
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "052858feb91a4b12e97b8edb6e13ef6231e25e4a",
+  "commit": "125ce3bed7ba1aceb3abbf44ae8df7c1213102d8",
   "subject": "store: rule 137 is held"
  },
  "working": [],
- "written": 1797102861.0,
- "written_at": "2026-12-12 19:14:20 UTC"
+ "written": 1797102862.3,
+ "written_at": "2026-12-12 19:14:22 UTC"
 }
