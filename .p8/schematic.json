@@ -1441,6 +1441,14 @@
       "surface": [
         "budget"
       ]
+    },
+    {
+      "id": "report-132",
+      "module": "report",
+      "title": "Hold rule 132",
+      "surface": [
+        "report"
+      ]
     }
   ]
 }
