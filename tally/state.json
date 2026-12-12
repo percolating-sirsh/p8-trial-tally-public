@@ -5,7 +5,7 @@
    "card": "budget-071",
    "claimed": 1797102410.121,
    "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.1,
+   "minutes_in_hand": 0.2,
    "minutes_left": null,
    "module": "budget",
    "note": null,
@@ -22,7 +22,7 @@
    "card": "categories-070",
    "claimed": 1797102410.13,
    "last_sign_minutes_ago": 0.1,
-   "minutes_in_hand": 0.1,
+   "minutes_in_hand": 0.2,
    "minutes_left": null,
    "module": "categories",
    "note": null,
@@ -39,7 +39,7 @@
    "card": "report-072",
    "claimed": 1797102410.121,
    "last_sign_minutes_ago": 0.1,
-   "minutes_in_hand": 0.1,
+   "minutes_in_hand": 0.2,
    "minutes_left": null,
    "module": "report",
    "note": null,
@@ -56,7 +56,7 @@
    "card": "store-069",
    "claimed": 1797102410.136,
    "last_sign_minutes_ago": 0.1,
-   "minutes_in_hand": 0.1,
+   "minutes_in_hand": 0.2,
    "minutes_left": null,
    "module": "store",
    "note": null,
@@ -96,8 +96,8 @@
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "921a55873bdc47a2c5131e1ef17769e8379d0464",
-  "subject": "budget: rule 71 is held"
+  "commit": "46e7f5ca5a535eb1c5cea06492df1f75157bf350",
+  "subject": "report: rule 72 is held"
  },
  "working": [
   "Bea",
@@ -105,6 +105,6 @@
   "Dee",
   "Eve"
  ],
- "written": 1797102418.3,
- "written_at": "2026-12-12 19:06:58 UTC"
+ "written": 1797102419.8,
+ "written_at": "2026-12-12 19:06:59 UTC"
 }
