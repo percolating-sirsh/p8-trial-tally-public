@@ -18,23 +18,6 @@
    ]
   },
   {
-   "agent": "Eve",
-   "card": "report-116",
-   "claimed": 1797102681.756,
-   "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.2,
-   "minutes_left": null,
-   "module": "report",
-   "note": null,
-   "of": null,
-   "reason": null,
-   "state": "working",
-   "step": null,
-   "surface": [
-    "report"
-   ]
-  },
-  {
    "agent": "Ada",
    "card": "contract-097",
    "minutes_ago": 1.8,
@@ -57,6 +40,12 @@
    "card": "budget-115",
    "minutes_ago": 0.0,
    "state": "finished"
+  },
+  {
+   "agent": "Eve",
+   "card": "report-116",
+   "minutes_ago": 0.0,
+   "state": "finished"
   }
  ],
  "faults": [],
@@ -72,9 +61,8 @@
   "subject": "categories: rule 114 is held"
  },
  "working": [
-  "Cal",
-  "Eve"
+  "Cal"
  ],
- "written": 1797102694.7,
- "written_at": "2026-12-12 19:11:34 UTC"
+ "written": 1797102695.2,
+ "written_at": "2026-12-12 19:11:35 UTC"
 }
