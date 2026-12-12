@@ -21,7 +21,7 @@
    "agent": "Cal",
    "card": "categories-142",
    "claimed": 1797102868.64,
-   "last_sign_minutes_ago": 0.1,
+   "last_sign_minutes_ago": 0.0,
    "minutes_in_hand": 0.1,
    "minutes_left": null,
    "module": "categories",
@@ -90,8 +90,8 @@
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "636fa8e399eeb5d0fffede2aa8181f796f515824",
-  "subject": "card: Hold rule 144"
+  "commit": "2d4358412b125d8ef13c112fe34a5960e8a6b3e6",
+  "subject": "report: rule 144 is held"
  },
  "working": [
   "Bea",
@@ -99,6 +99,6 @@
   "Dee",
   "Eve"
  ],
- "written": 1797102872.9,
- "written_at": "2026-12-12 19:14:32 UTC"
+ "written": 1797102873.7,
+ "written_at": "2026-12-12 19:14:33 UTC"
 }
