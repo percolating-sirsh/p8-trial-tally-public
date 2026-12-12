@@ -9,7 +9,7 @@
   {
    "agent": "Bea",
    "card": "store-277",
-   "minutes_ago": 0.0,
+   "minutes_ago": 0.1,
    "state": "finished"
   },
   {
@@ -50,6 +50,6 @@
   "subject": "report: rule 280 is held"
  },
  "working": [],
- "written": 1797103743.1,
- "written_at": "2026-12-12 19:29:03 UTC"
+ "written": 1797103744.3,
+ "written_at": "2026-12-12 19:29:04 UTC"
 }
