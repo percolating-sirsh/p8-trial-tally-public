@@ -43,7 +43,7 @@
   {
    "agent": "Bob",
    "card": "join-store-6",
-   "minutes_ago": 0.6,
+   "minutes_ago": 0.7,
    "state": "finished"
   },
   {
@@ -68,13 +68,13 @@
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "c3fd346ee010aa8e8b1125c251e01f653291b369",
-  "subject": "store: rule 149 is held"
+  "commit": "8f97fe18635fce5e30d1e93aafd84b3124b5327c",
+  "subject": "report: rule 152 is held"
  },
  "working": [
   "Bea",
   "Eve"
  ],
- "written": 1797102940.2,
- "written_at": "2026-12-12 19:15:40 UTC"
+ "written": 1797102941.1,
+ "written_at": "2026-12-12 19:15:41 UTC"
 }
