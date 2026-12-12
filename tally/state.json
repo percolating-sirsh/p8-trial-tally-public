@@ -26,7 +26,7 @@
   {
    "agent": "Bea",
    "card": "store-069",
-   "minutes_ago": 0.1,
+   "minutes_ago": 0.2,
    "state": "finished"
   },
   {
@@ -44,7 +44,7 @@
   {
    "agent": "Eve",
    "card": "report-072",
-   "minutes_ago": 0.2,
+   "minutes_ago": 0.3,
    "state": "finished"
   },
   {
@@ -69,6 +69,6 @@
  "working": [
   "Bob"
  ],
- "written": 1797102437.1,
- "written_at": "2026-12-12 19:07:17 UTC"
+ "written": 1797102438.4,
+ "written_at": "2026-12-12 19:07:18 UTC"
 }
