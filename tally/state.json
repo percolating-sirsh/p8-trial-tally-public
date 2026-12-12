@@ -3,7 +3,7 @@
   {
    "agent": "Ada",
    "card": "contract-073",
-   "minutes_ago": 0.4,
+   "minutes_ago": 0.5,
    "state": "finished"
   },
   {
@@ -15,7 +15,7 @@
   {
    "agent": "Bob",
    "card": "join-store-3",
-   "minutes_ago": 0.3,
+   "minutes_ago": 0.4,
    "state": "finished"
   },
   {
@@ -37,19 +37,23 @@
    "state": "finished"
   }
  ],
- "faults": [],
+ "faults": [
+  "fault line: the card store-077 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
+ ],
  "needs_unclaimed": {
   "count": 0,
   "oldest_minutes": null
  },
- "open_unheld": [],
+ "open_unheld": [
+  "store-077"
+ ],
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "5fe375785dbf0ad6cf585d14d217e40bcbcbc086",
-  "subject": "report: rule 76 is held"
+  "commit": "04ff1d8c88e0f2a57b1e00d827963668bae98e08",
+  "subject": "card: Hold rule 77"
  },
  "working": [],
- "written": 1797102461.7,
- "written_at": "2026-12-12 19:07:41 UTC"
+ "written": 1797102462.8,
+ "written_at": "2026-12-12 19:07:42 UTC"
 }
