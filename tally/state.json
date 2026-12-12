@@ -15,7 +15,7 @@
   {
    "agent": "Bob",
    "card": "join-store",
-   "minutes_ago": 0.8,
+   "minutes_ago": 0.9,
    "state": "finished"
   },
   {
@@ -27,23 +27,24 @@
   {
    "agent": "Dee",
    "card": "budget-031",
-   "minutes_ago": 0.1,
+   "minutes_ago": 0.2,
    "state": "finished"
   },
   {
    "agent": "Eve",
    "card": "report-032",
-   "minutes_ago": 0.0,
+   "minutes_ago": 0.1,
    "state": "finished"
   },
   {
    "agent": "Fin",
    "card": "build-cli",
-   "minutes_ago": 5.2,
+   "minutes_ago": 5.3,
    "state": "finished"
   }
  ],
  "faults": [
+  "fault line: the card budget-035 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card categories-034 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card store-033 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
  ],
@@ -52,16 +53,17 @@
   "oldest_minutes": null
  },
  "open_unheld": [
+  "budget-035",
   "categories-034",
   "store-033"
  ],
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "703697894271352f2b95a27981343942835dce1f",
-  "subject": "card: Hold rule 34"
+  "commit": "e317d86dcabf2a5ee52002ef8b6981058dc3d86a",
+  "subject": "card: Hold rule 35"
  },
  "working": [],
- "written": 1797102168.6,
- "written_at": "2026-12-12 19:02:48 UTC"
+ "written": 1797102170.1,
+ "written_at": "2026-12-12 19:02:50 UTC"
 }
