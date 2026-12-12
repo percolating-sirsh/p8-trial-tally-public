@@ -3,7 +3,7 @@
   {
    "agent": "Ada",
    "card": "contract-241",
-   "minutes_ago": 2.1,
+   "minutes_ago": 2.2,
    "state": "finished"
   },
   {
@@ -15,7 +15,7 @@
   {
    "agent": "Bob",
    "card": "join-store-10",
-   "minutes_ago": 2.0,
+   "minutes_ago": 2.1,
    "state": "finished"
   },
   {
@@ -37,19 +37,23 @@
    "state": "finished"
   }
  ],
- "faults": [],
+ "faults": [
+  "fault line: the card store-261 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
+ ],
  "needs_unclaimed": {
   "count": 0,
   "oldest_minutes": null
  },
- "open_unheld": [],
+ "open_unheld": [
+  "store-261"
+ ],
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "c2908276a60cb22100179af68a229d29e6493584",
-  "subject": "store: rule 257 is held"
+  "commit": "b203847fd39a975c66e0a7a88888131b8ec1c6f6",
+  "subject": "card: Hold rule 261"
  },
  "working": [],
- "written": 1797103619.0,
- "written_at": "2026-12-12 19:26:59 UTC"
+ "written": 1797103620.7,
+ "written_at": "2026-12-12 19:27:00 UTC"
 }
