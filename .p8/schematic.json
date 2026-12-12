@@ -529,6 +529,14 @@
       "surface": [
         "categories"
       ]
+    },
+    {
+      "id": "budget-023",
+      "module": "budget",
+      "title": "Hold rule 23",
+      "surface": [
+        "budget"
+      ]
     }
   ]
 }
