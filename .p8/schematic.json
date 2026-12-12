@@ -433,6 +433,14 @@
       "surface": [
         "categories"
       ]
+    },
+    {
+      "id": "budget-011",
+      "module": "budget",
+      "title": "Hold rule 11",
+      "surface": [
+        "budget"
+      ]
     }
   ]
 }
