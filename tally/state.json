@@ -21,7 +21,7 @@
    "agent": "Cal",
    "card": "categories-078",
    "claimed": 1797102468.373,
-   "last_sign_minutes_ago": 0.0,
+   "last_sign_minutes_ago": 0.1,
    "minutes_in_hand": 0.1,
    "minutes_left": null,
    "module": "categories",
@@ -38,7 +38,7 @@
    "agent": "Eve",
    "card": "report-080",
    "claimed": 1797102468.373,
-   "last_sign_minutes_ago": 0.1,
+   "last_sign_minutes_ago": 0.0,
    "minutes_in_hand": 0.1,
    "minutes_left": null,
    "module": "report",
@@ -90,8 +90,8 @@
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "c59c0b536dd3037be5d2bd14f62f3b7291730155",
-  "subject": "budget: rule 79 is held"
+  "commit": "2f151b7cc96f6eb0b64a707d2a9def0a1a6037a0",
+  "subject": "store: rule 77 is held"
  },
  "working": [
   "Bea",
@@ -99,6 +99,6 @@
   "Dee",
   "Eve"
  ],
- "written": 1797102474.8,
- "written_at": "2026-12-12 19:07:54 UTC"
+ "written": 1797102475.7,
+ "written_at": "2026-12-12 19:07:55 UTC"
 }
