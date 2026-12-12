@@ -2753,6 +2753,14 @@
       "surface": [
         "contracts"
       ]
+    },
+    {
+      "id": "store-289",
+      "module": "store",
+      "title": "Hold rule 289",
+      "surface": [
+        "store"
+      ]
     }
   ]
 }
