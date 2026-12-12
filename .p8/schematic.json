@@ -1665,6 +1665,14 @@
       "surface": [
         "categories"
       ]
+    },
+    {
+      "id": "budget-159",
+      "module": "budget",
+      "title": "Hold rule 159",
+      "surface": [
+        "budget"
+      ]
     }
   ]
 }
