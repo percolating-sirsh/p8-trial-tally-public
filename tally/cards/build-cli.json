@@ -2,7 +2,7 @@
  "id": "build-cli",
  "module": "cli",
  "owner": "Fin",
- "status": "doing",
+ "status": "done",
  "surface": [
   "cli"
  ],
