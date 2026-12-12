@@ -5,7 +5,7 @@
    "card": "budget-243",
    "claimed": 1797103520.222,
    "last_sign_minutes_ago": 0.1,
-   "minutes_in_hand": 0.1,
+   "minutes_in_hand": 0.2,
    "minutes_left": null,
    "module": "budget",
    "note": null,
@@ -22,7 +22,7 @@
    "card": "report-244",
    "claimed": 1797103520.217,
    "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.1,
+   "minutes_in_hand": 0.2,
    "minutes_left": null,
    "module": "report",
    "note": null,
@@ -39,7 +39,7 @@
    "card": "store-241",
    "claimed": 1797103520.224,
    "last_sign_minutes_ago": 0.1,
-   "minutes_in_hand": 0.1,
+   "minutes_in_hand": 0.2,
    "minutes_left": null,
    "module": "store",
    "note": null,
@@ -79,14 +79,14 @@
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "051779445acc684102ca8f526415808399db1c79",
-  "subject": "report: rule 244 is held"
+  "commit": "4c42219861d3b1e613f475fe9f99a8123a7401bf",
+  "subject": "store: rule 241 is held"
  },
  "working": [
   "Bea",
   "Dee",
   "Eve"
  ],
- "written": 1797103528.9,
- "written_at": "2026-12-12 19:25:28 UTC"
+ "written": 1797103529.8,
+ "written_at": "2026-12-12 19:25:29 UTC"
 }
