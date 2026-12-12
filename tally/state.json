@@ -38,7 +38,7 @@
    "agent": "Cal",
    "card": "build-categories",
    "claimed": 1797101832.355,
-   "last_sign_minutes_ago": 0.0,
+   "last_sign_minutes_ago": 0.1,
    "minutes_in_hand": 0.2,
    "minutes_left": null,
    "module": "categories",
@@ -129,8 +129,8 @@
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "bb26d1aad1707c3bcfca9867face0f49a61db2ac",
-  "subject": "report: built to its contract"
+  "commit": "563e976359609d304941c22be68d4a41cbed6b9b",
+  "subject": "budget: built to its contract"
  },
  "working": [
   "Ada",
@@ -141,6 +141,6 @@
   "Eve",
   "Fin"
  ],
- "written": 1797101845.2,
- "written_at": "2026-12-12 18:57:25 UTC"
+ "written": 1797101846.5,
+ "written_at": "2026-12-12 18:57:26 UTC"
 }
