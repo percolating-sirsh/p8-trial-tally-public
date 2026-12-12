@@ -5,7 +5,7 @@
    "card": "categories-246",
    "claimed": 1797103539.746,
    "last_sign_minutes_ago": 0.1,
-   "minutes_in_hand": 0.1,
+   "minutes_in_hand": 0.2,
    "minutes_left": null,
    "module": "categories",
    "note": null,
@@ -22,7 +22,7 @@
    "card": "report-248",
    "claimed": 1797103539.763,
    "last_sign_minutes_ago": 0.1,
-   "minutes_in_hand": 0.1,
+   "minutes_in_hand": 0.2,
    "minutes_left": null,
    "module": "report",
    "note": null,
@@ -39,7 +39,7 @@
    "card": "store-245",
    "claimed": 1797103539.745,
    "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.1,
+   "minutes_in_hand": 0.2,
    "minutes_left": null,
    "module": "store",
    "note": null,
@@ -79,14 +79,14 @@
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "e2e429d4329b7b93dd7c281ec2ce770854733ead",
-  "subject": "store: rule 245 is held"
+  "commit": "3030b58f84e4d8ba1f3495329f6ef10132573147",
+  "subject": "report: rule 248 is held"
  },
  "working": [
   "Bea",
   "Cal",
   "Eve"
  ],
- "written": 1797103548.5,
- "written_at": "2026-12-12 19:25:48 UTC"
+ "written": 1797103549.5,
+ "written_at": "2026-12-12 19:25:49 UTC"
 }
