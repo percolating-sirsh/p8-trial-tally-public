@@ -15,7 +15,7 @@
   {
    "agent": "Bob",
    "card": "join-store-6",
-   "minutes_ago": 1.1,
+   "minutes_ago": 1.2,
    "state": "finished"
   },
   {
@@ -38,6 +38,7 @@
   }
  ],
  "faults": [
+  "fault line: the card categories-158 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card store-157 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
  ],
  "needs_unclaimed": {
@@ -45,15 +46,16 @@
   "oldest_minutes": null
  },
  "open_unheld": [
+  "categories-158",
   "store-157"
  ],
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "640e8c36e287e0d78c414b278909712966aeae42",
-  "subject": "card: Hold rule 157"
+  "commit": "687ce40e96e265c38dddb1cb75ddeaee88697f2d",
+  "subject": "card: Hold rule 158"
  },
  "working": [],
- "written": 1797102969.6,
- "written_at": "2026-12-12 19:16:09 UTC"
+ "written": 1797102971.0,
+ "written_at": "2026-12-12 19:16:11 UTC"
 }
