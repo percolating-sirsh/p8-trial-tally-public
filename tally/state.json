@@ -5,7 +5,7 @@
    "card": "categories-022",
    "claimed": 1797102076.841,
    "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.3,
+   "minutes_in_hand": 0.4,
    "minutes_left": null,
    "module": "categories",
    "note": null,
@@ -69,6 +69,6 @@
  "working": [
   "Cal"
  ],
- "written": 1797102097.3,
- "written_at": "2026-12-12 19:01:37 UTC"
+ "written": 1797102098.7,
+ "written_at": "2026-12-12 19:01:38 UTC"
 }
