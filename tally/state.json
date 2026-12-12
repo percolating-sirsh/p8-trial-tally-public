@@ -55,7 +55,7 @@
    "agent": "Bea",
    "card": "store-241",
    "claimed": 1797103520.224,
-   "last_sign_minutes_ago": 0.1,
+   "last_sign_minutes_ago": 0.0,
    "minutes_in_hand": 0.1,
    "minutes_left": null,
    "module": "store",
@@ -71,13 +71,13 @@
   {
    "agent": "Ada",
    "card": "contract-241",
-   "minutes_ago": 0.5,
+   "minutes_ago": 0.6,
    "state": "finished"
   },
   {
    "agent": "Bob",
    "card": "join-store-10",
-   "minutes_ago": 0.4,
+   "minutes_ago": 0.5,
    "state": "finished"
   }
  ],
@@ -90,8 +90,8 @@
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "aba0f766cacd43cdf7692df1ed0777ff70a32b26",
-  "subject": "card: Hold rule 244"
+  "commit": "1728879765cf42bcac2cd2d86e5554b9760955f4",
+  "subject": "categories: rule 242 is held"
  },
  "working": [
   "Bea",
@@ -99,6 +99,6 @@
   "Dee",
   "Eve"
  ],
- "written": 1797103523.9,
- "written_at": "2026-12-12 19:25:23 UTC"
+ "written": 1797103524.4,
+ "written_at": "2026-12-12 19:25:24 UTC"
 }
