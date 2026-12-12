@@ -18,23 +18,6 @@
    ]
   },
   {
-   "agent": "Cal",
-   "card": "categories-274",
-   "claimed": 1797103707.077,
-   "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.2,
-   "minutes_left": null,
-   "module": "categories",
-   "note": null,
-   "of": null,
-   "reason": null,
-   "state": "working",
-   "step": null,
-   "surface": [
-    "categories"
-   ]
-  },
-  {
    "agent": "Eve",
    "card": "report-276",
    "claimed": 1797103707.068,
@@ -68,6 +51,12 @@
    "card": "join-store-11",
    "minutes_ago": 1.0,
    "state": "finished"
+  },
+  {
+   "agent": "Cal",
+   "card": "categories-274",
+   "minutes_ago": 0.0,
+   "state": "finished"
   }
  ],
  "faults": [],
@@ -83,10 +72,9 @@
   "subject": "budget: rule 275 is held"
  },
  "working": [
-  "Cal",
   "Dee",
   "Eve"
  ],
- "written": 1797103717.4,
+ "written": 1797103718.0,
  "written_at": "2026-12-12 19:28:37 UTC"
 }
