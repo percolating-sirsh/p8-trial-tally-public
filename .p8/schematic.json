@@ -673,6 +673,14 @@
       "surface": [
         "budget"
       ]
+    },
+    {
+      "id": "report-040",
+      "module": "report",
+      "title": "Hold rule 40",
+      "surface": [
+        "report"
+      ]
     }
   ]
 }
