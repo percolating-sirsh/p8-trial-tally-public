@@ -37,7 +37,7 @@
   {
    "agent": "Ada",
    "card": "contract-073",
-   "minutes_ago": 0.7,
+   "minutes_ago": 0.8,
    "state": "finished"
   },
   {
@@ -49,13 +49,13 @@
   {
    "agent": "Bob",
    "card": "join-store-3",
-   "minutes_ago": 0.6,
+   "minutes_ago": 0.7,
    "state": "finished"
   },
   {
    "agent": "Dee",
    "card": "budget-079",
-   "minutes_ago": 0.0,
+   "minutes_ago": 0.1,
    "state": "finished"
   }
  ],
@@ -68,13 +68,13 @@
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "6897f5fd41e51f4215fb5f72bde8a7f5e9a0ca4a",
-  "subject": "categories: rule 78 is held"
+  "commit": "7f67497bf769b01084a8e815d1c2adbf8f21ec79",
+  "subject": "report: rule 80 is held"
  },
  "working": [
   "Cal",
   "Eve"
  ],
- "written": 1797102480.4,
- "written_at": "2026-12-12 19:08:00 UTC"
+ "written": 1797102481.4,
+ "written_at": "2026-12-12 19:08:01 UTC"
 }
