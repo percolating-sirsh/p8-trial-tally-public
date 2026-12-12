@@ -1241,6 +1241,14 @@
       "surface": [
         "budget"
       ]
+    },
+    {
+      "id": "report-108",
+      "module": "report",
+      "title": "Hold rule 108",
+      "surface": [
+        "report"
+      ]
     }
   ]
 }
