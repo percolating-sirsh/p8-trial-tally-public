@@ -1,23 +1,6 @@
 {
  "agents": [
   {
-   "agent": "Cal",
-   "card": "categories-090",
-   "claimed": 1797102539.451,
-   "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.3,
-   "minutes_left": null,
-   "module": "categories",
-   "note": null,
-   "of": null,
-   "reason": null,
-   "state": "working",
-   "step": null,
-   "surface": [
-    "categories"
-   ]
-  },
-  {
    "agent": "Ada",
    "card": "contract-073",
    "minutes_ago": 2.0,
@@ -33,6 +16,12 @@
    "agent": "Bob",
    "card": "join-store-3",
    "minutes_ago": 1.9,
+   "state": "finished"
+  },
+  {
+   "agent": "Cal",
+   "card": "categories-090",
+   "minutes_ago": 0.0,
    "state": "finished"
   },
   {
@@ -60,9 +49,7 @@
   "commit": "afb0d3d8ea9b294b316365ba9647e3d4c0056cb6",
   "subject": "categories: rule 90 is held"
  },
- "working": [
-  "Cal"
- ],
- "written": 1797102557.3,
+ "working": [],
+ "written": 1797102557.8,
  "written_at": "2026-12-12 19:09:17 UTC"
 }
