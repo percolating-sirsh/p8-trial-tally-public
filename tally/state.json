@@ -5,7 +5,7 @@
    "card": "categories-070",
    "claimed": 1797102410.13,
    "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.2,
+   "minutes_in_hand": 0.3,
    "minutes_left": null,
    "module": "categories",
    "note": null,
@@ -22,7 +22,7 @@
    "card": "store-069",
    "claimed": 1797102410.136,
    "last_sign_minutes_ago": 0.2,
-   "minutes_in_hand": 0.2,
+   "minutes_in_hand": 0.3,
    "minutes_left": null,
    "module": "store",
    "note": null,
@@ -74,13 +74,13 @@
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "c9f78354411ad655eab67427c3f052f41991e8d9",
-  "subject": "categories: rule 70 is held"
+  "commit": "cb11f04761bff4c5b2bf9a4bdc69fcc88050bac3",
+  "subject": "store: rule 69 is held"
  },
  "working": [
   "Bea",
   "Cal"
  ],
- "written": 1797102424.2,
- "written_at": "2026-12-12 19:07:04 UTC"
+ "written": 1797102425.3,
+ "written_at": "2026-12-12 19:07:05 UTC"
 }
