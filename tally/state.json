@@ -129,8 +129,8 @@
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "3b6881b268c952b4b051b598b4804cfd4d48def9",
-  "subject": "categories: built to its contract"
+  "commit": "bb26d1aad1707c3bcfca9867face0f49a61db2ac",
+  "subject": "report: built to its contract"
  },
  "working": [
   "Ada",
@@ -141,6 +141,6 @@
   "Eve",
   "Fin"
  ],
- "written": 1797101843.4,
- "written_at": "2026-12-12 18:57:23 UTC"
+ "written": 1797101844.8,
+ "written_at": "2026-12-12 18:57:24 UTC"
 }
