@@ -38,7 +38,7 @@
    "agent": "Eve",
    "card": "report-140",
    "claimed": 1797102841.231,
-   "last_sign_minutes_ago": 0.0,
+   "last_sign_minutes_ago": 0.1,
    "minutes_in_hand": 0.1,
    "minutes_left": null,
    "module": "report",
@@ -90,8 +90,8 @@
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "3326002f7004bec1519de1fcc0e7539fa3d5aca5",
-  "subject": "budget: rule 139 is held"
+  "commit": "1c56ae611f72302c6ec5738c3b358e037ecda3ee",
+  "subject": "categories: rule 138 is held"
  },
  "working": [
   "Bea",
@@ -99,6 +99,6 @@
   "Dee",
   "Eve"
  ],
- "written": 1797102848.3,
- "written_at": "2026-12-12 19:14:08 UTC"
+ "written": 1797102849.4,
+ "written_at": "2026-12-12 19:14:09 UTC"
 }
