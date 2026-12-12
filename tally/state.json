@@ -21,7 +21,7 @@
    "agent": "Cal",
    "card": "categories-122",
    "claimed": 1797102750.195,
-   "last_sign_minutes_ago": 0.1,
+   "last_sign_minutes_ago": 0.0,
    "minutes_in_hand": 0.2,
    "minutes_left": null,
    "module": "categories",
@@ -66,7 +66,7 @@
   {
    "agent": "Bob",
    "card": "join-store-5",
-   "minutes_ago": 0.4,
+   "minutes_ago": 0.5,
    "state": "finished"
   }
  ],
@@ -87,6 +87,6 @@
   "Dee",
   "Eve"
  ],
- "written": 1797102761.4,
+ "written": 1797102762.0,
  "written_at": "2026-12-12 19:12:41 UTC"
 }
