@@ -3,7 +3,7 @@
   {
    "agent": "Ada",
    "card": "contract-265",
-   "minutes_ago": 1.9,
+   "minutes_ago": 2.0,
    "state": "finished"
   },
   {
@@ -38,6 +38,7 @@
   }
  ],
  "faults": [
+  "fault line: the card categories-282 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card store-281 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
  ],
  "needs_unclaimed": {
@@ -45,15 +46,16 @@
   "oldest_minutes": null
  },
  "open_unheld": [
+  "categories-282",
   "store-281"
  ],
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "661b61c5ba3eff989c8f849d105cef6e03cb5352",
-  "subject": "card: Hold rule 281"
+  "commit": "771e71fd9ef2b90b20d278e073d74e4cb4c04bb4",
+  "subject": "card: Hold rule 282"
  },
  "working": [],
- "written": 1797103765.5,
- "written_at": "2026-12-12 19:29:25 UTC"
+ "written": 1797103766.5,
+ "written_at": "2026-12-12 19:29:26 UTC"
 }
