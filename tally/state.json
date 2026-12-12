@@ -5,7 +5,7 @@
    "card": "budget-195",
    "claimed": 1797103205.349,
    "last_sign_minutes_ago": 0.1,
-   "minutes_in_hand": 0.1,
+   "minutes_in_hand": 0.2,
    "minutes_left": null,
    "module": "budget",
    "note": null,
@@ -22,7 +22,7 @@
    "card": "categories-194",
    "claimed": 1797103205.346,
    "last_sign_minutes_ago": 0.1,
-   "minutes_in_hand": 0.1,
+   "minutes_in_hand": 0.2,
    "minutes_left": null,
    "module": "categories",
    "note": null,
@@ -75,6 +75,6 @@
   "Cal",
   "Dee"
  ],
- "written": 1797103214.2,
+ "written": 1797103214.7,
  "written_at": "2026-12-12 19:20:14 UTC"
 }
