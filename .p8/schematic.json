@@ -2625,6 +2625,14 @@
       "surface": [
         "store"
       ]
+    },
+    {
+      "id": "categories-274",
+      "module": "categories",
+      "title": "Hold rule 274",
+      "surface": [
+        "categories"
+      ]
     }
   ]
 }
