@@ -33,23 +33,27 @@
   {
    "agent": "Eve",
    "card": "report-136",
-   "minutes_ago": 0.0,
+   "minutes_ago": 0.1,
    "state": "finished"
   }
  ],
- "faults": [],
+ "faults": [
+  "fault line: the card store-137 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
+ ],
  "needs_unclaimed": {
   "count": 0,
   "oldest_minutes": null
  },
- "open_unheld": [],
+ "open_unheld": [
+  "store-137"
+ ],
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "dac7066015954fa180de1f713d1a8395cd71692a",
-  "subject": "budget: rule 135 is held"
+  "commit": "1ed3af16887f0d8094d8228a730eac0b9f5f4d10",
+  "subject": "card: Hold rule 137"
  },
  "working": [],
- "written": 1797102836.1,
- "written_at": "2026-12-12 19:13:56 UTC"
+ "written": 1797102837.0,
+ "written_at": "2026-12-12 19:13:57 UTC"
 }
