@@ -4,7 +4,7 @@
    "agent": "Dee",
    "card": "budget-295",
    "claimed": 1797103843.62,
-   "last_sign_minutes_ago": 0.1,
+   "last_sign_minutes_ago": 0.2,
    "minutes_in_hand": 0.2,
    "minutes_left": null,
    "module": "budget",
@@ -15,23 +15,6 @@
    "step": null,
    "surface": [
     "budget"
-   ]
-  },
-  {
-   "agent": "Cal",
-   "card": "categories-294",
-   "claimed": 1797103843.621,
-   "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.2,
-   "minutes_left": null,
-   "module": "categories",
-   "note": null,
-   "of": null,
-   "reason": null,
-   "state": "working",
-   "step": null,
-   "surface": [
-    "categories"
    ]
   },
   {
@@ -53,9 +36,15 @@
    "state": "finished"
   },
   {
+   "agent": "Cal",
+   "card": "categories-294",
+   "minutes_ago": 0.0,
+   "state": "finished"
+  },
+  {
    "agent": "Eve",
    "card": "report-296",
-   "minutes_ago": 0.0,
+   "minutes_ago": 0.1,
    "state": "finished"
   }
  ],
@@ -72,9 +61,8 @@
   "subject": "budget: rule 295 is held"
  },
  "working": [
-  "Cal",
   "Dee"
  ],
- "written": 1797103857.6,
- "written_at": "2026-12-12 19:30:57 UTC"
+ "written": 1797103858.1,
+ "written_at": "2026-12-12 19:30:58 UTC"
 }
