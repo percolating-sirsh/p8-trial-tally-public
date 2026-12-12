@@ -44,7 +44,7 @@
   {
    "agent": "Eve",
    "card": "report-288",
-   "minutes_ago": 0.0,
+   "minutes_ago": 0.1,
    "state": "finished"
   }
  ],
@@ -63,6 +63,6 @@
  "working": [
   "Bea"
  ],
- "written": 1797103802.7,
- "written_at": "2026-12-12 19:30:02 UTC"
+ "written": 1797103803.3,
+ "written_at": "2026-12-12 19:30:03 UTC"
 }
