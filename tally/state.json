@@ -1,23 +1,6 @@
 {
  "agents": [
   {
-   "agent": "Dee",
-   "card": "budget-211",
-   "claimed": 1797103301.05,
-   "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.3,
-   "minutes_left": null,
-   "module": "budget",
-   "note": null,
-   "of": null,
-   "reason": null,
-   "state": "working",
-   "step": null,
-   "surface": [
-    "budget"
-   ]
-  },
-  {
    "agent": "Eve",
    "card": "report-212",
    "claimed": 1797103301.05,
@@ -43,7 +26,7 @@
   {
    "agent": "Bea",
    "card": "store-209",
-   "minutes_ago": 0.0,
+   "minutes_ago": 0.1,
    "state": "finished"
   },
   {
@@ -56,6 +39,12 @@
    "agent": "Cal",
    "card": "categories-210",
    "minutes_ago": 0.1,
+   "state": "finished"
+  },
+  {
+   "agent": "Dee",
+   "card": "budget-211",
+   "minutes_ago": 0.0,
    "state": "finished"
   }
  ],
@@ -72,9 +61,8 @@
   "subject": "report: rule 212 is held"
  },
  "working": [
-  "Dee",
   "Eve"
  ],
- "written": 1797103316.4,
- "written_at": "2026-12-12 19:21:56 UTC"
+ "written": 1797103317.1,
+ "written_at": "2026-12-12 19:21:57 UTC"
 }
