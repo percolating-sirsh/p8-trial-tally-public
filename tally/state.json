@@ -9,7 +9,7 @@
   {
    "agent": "Bea",
    "card": "store-173",
-   "minutes_ago": 0.1,
+   "minutes_ago": 0.2,
    "state": "finished"
   },
   {
@@ -27,7 +27,7 @@
   {
    "agent": "Dee",
    "card": "budget-175",
-   "minutes_ago": 0.0,
+   "minutes_ago": 0.1,
    "state": "finished"
   },
   {
@@ -37,19 +37,23 @@
    "state": "finished"
   }
  ],
- "faults": [],
+ "faults": [
+  "fault line: the card store-177 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
+ ],
  "needs_unclaimed": {
   "count": 0,
   "oldest_minutes": null
  },
- "open_unheld": [],
+ "open_unheld": [
+  "store-177"
+ ],
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "61f32af0c8188a0eac22375083e05200857ff5c5",
-  "subject": "report: rule 176 is held"
+  "commit": "55d999ee22b2566728a4481d4b1778bccb09c0b8",
+  "subject": "card: Hold rule 177"
  },
  "working": [],
- "written": 1797103106.1,
- "written_at": "2026-12-12 19:18:26 UTC"
+ "written": 1797103107.2,
+ "written_at": "2026-12-12 19:18:27 UTC"
 }
