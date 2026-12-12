@@ -32,7 +32,7 @@
   {
    "agent": "Cal",
    "card": "categories-238",
-   "minutes_ago": 0.0,
+   "minutes_ago": 0.1,
    "state": "finished"
   },
   {
@@ -63,6 +63,6 @@
  "working": [
   "Ada"
  ],
- "written": 1797103486.0,
- "written_at": "2026-12-12 19:24:46 UTC"
+ "written": 1797103487.3,
+ "written_at": "2026-12-12 19:24:47 UTC"
 }
