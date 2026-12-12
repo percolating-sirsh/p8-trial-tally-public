@@ -4,7 +4,7 @@
    "agent": "Dee",
    "card": "budget-151",
    "claimed": 1797102929.186,
-   "last_sign_minutes_ago": 0.0,
+   "last_sign_minutes_ago": 0.1,
    "minutes_in_hand": 0.1,
    "minutes_left": null,
    "module": "budget",
@@ -77,7 +77,7 @@
   {
    "agent": "Bob",
    "card": "join-store-6",
-   "minutes_ago": 0.5,
+   "minutes_ago": 0.6,
    "state": "finished"
   }
  ],
@@ -99,6 +99,6 @@
   "Dee",
   "Eve"
  ],
- "written": 1797102934.2,
+ "written": 1797102934.8,
  "written_at": "2026-12-12 19:15:34 UTC"
 }
