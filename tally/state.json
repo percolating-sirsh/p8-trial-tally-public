@@ -5,7 +5,7 @@
    "card": "budget-003",
    "claimed": 1797101944.446,
    "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.2,
+   "minutes_in_hand": 0.3,
    "minutes_left": null,
    "module": "budget",
    "note": null,
@@ -22,7 +22,7 @@
    "card": "categories-002",
    "claimed": 1797101944.446,
    "last_sign_minutes_ago": 0.1,
-   "minutes_in_hand": 0.2,
+   "minutes_in_hand": 0.3,
    "minutes_left": null,
    "module": "categories",
    "note": null,
@@ -37,7 +37,7 @@
   {
    "agent": "Ada",
    "card": "7-first-cards",
-   "minutes_ago": 0.9,
+   "minutes_ago": 1.0,
    "state": "finished"
   },
   {
@@ -61,7 +61,7 @@
   {
    "agent": "Fin",
    "card": "build-cli",
-   "minutes_ago": 1.7,
+   "minutes_ago": 1.8,
    "state": "finished"
   }
  ],
@@ -74,13 +74,13 @@
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "ee146335170d7cd4a81e984bf918f55b0e860798",
-  "subject": "budget: rule 3 is held"
+  "commit": "e9f6d38743becc1d28387f753cb00c4da821e607",
+  "subject": "categories: rule 2 is held"
  },
  "working": [
   "Cal",
   "Dee"
  ],
- "written": 1797101958.5,
- "written_at": "2026-12-12 18:59:18 UTC"
+ "written": 1797101959.9,
+ "written_at": "2026-12-12 18:59:19 UTC"
 }
