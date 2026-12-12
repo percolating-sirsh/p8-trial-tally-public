@@ -1,23 +1,6 @@
 {
  "agents": [
   {
-   "agent": "Eve",
-   "card": "report-236",
-   "claimed": 1797103448.963,
-   "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.2,
-   "minutes_left": null,
-   "module": "report",
-   "note": null,
-   "of": null,
-   "reason": null,
-   "state": "working",
-   "step": null,
-   "surface": [
-    "report"
-   ]
-  },
-  {
    "agent": "Ada",
    "card": "contract-217",
    "minutes_ago": 1.9,
@@ -46,6 +29,12 @@
    "card": "budget-235",
    "minutes_ago": 0.1,
    "state": "finished"
+  },
+  {
+   "agent": "Eve",
+   "card": "report-236",
+   "minutes_ago": 0.0,
+   "state": "finished"
   }
  ],
  "faults": [],
@@ -60,9 +49,7 @@
   "commit": "f4d5d175004ec3f2084f34583697522710b92e72",
   "subject": "report: rule 236 is held"
  },
- "working": [
-  "Eve"
- ],
- "written": 1797103463.4,
+ "working": [],
+ "written": 1797103463.9,
  "written_at": "2026-12-12 19:24:23 UTC"
 }
