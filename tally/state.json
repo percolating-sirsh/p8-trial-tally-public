@@ -1,6 +1,23 @@
 {
  "agents": [
   {
+   "agent": "Dee",
+   "card": "budget-011",
+   "claimed": 1797101999.692,
+   "last_sign_minutes_ago": 0.0,
+   "minutes_in_hand": 0.0,
+   "minutes_left": null,
+   "module": "budget",
+   "note": null,
+   "of": null,
+   "reason": null,
+   "state": "working",
+   "step": null,
+   "surface": [
+    "budget"
+   ]
+  },
+  {
    "agent": "Eve",
    "card": "report-012",
    "claimed": 1797101999.682,
@@ -32,19 +49,13 @@
   {
    "agent": "Bob",
    "card": "join-budget-categories-report-store",
-   "minutes_ago": 1.8,
+   "minutes_ago": 1.9,
    "state": "finished"
   },
   {
    "agent": "Cal",
    "card": "categories-006",
    "minutes_ago": 0.3,
-   "state": "finished"
-  },
-  {
-   "agent": "Dee",
-   "card": "budget-007",
-   "minutes_ago": 0.4,
    "state": "finished"
   },
   {
@@ -55,7 +66,6 @@
   }
  ],
  "faults": [
-  "fault line: the card budget-011 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card categories-010 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card store-009 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
  ],
@@ -64,7 +74,6 @@
   "oldest_minutes": null
  },
  "open_unheld": [
-  "budget-011",
   "categories-010",
   "store-009"
  ],
@@ -75,8 +84,9 @@
   "subject": "card: Hold rule 12"
  },
  "working": [
+  "Dee",
   "Eve"
  ],
- "written": 1797102000.0,
- "written_at": "2026-12-12 18:59:59 UTC"
+ "written": 1797102000.9,
+ "written_at": "2026-12-12 19:00:00 UTC"
 }
