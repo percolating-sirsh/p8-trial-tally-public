@@ -761,6 +761,14 @@
       "surface": [
         "store"
       ]
+    },
+    {
+      "id": "categories-050",
+      "module": "categories",
+      "title": "Hold rule 50",
+      "surface": [
+        "categories"
+      ]
     }
   ]
 }
