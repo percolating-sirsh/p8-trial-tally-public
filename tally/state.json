@@ -5,7 +5,7 @@
    "card": "store-257",
    "claimed": 1797103598.636,
    "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.2,
+   "minutes_in_hand": 0.3,
    "minutes_left": null,
    "module": "store",
    "note": null,
@@ -20,13 +20,13 @@
   {
    "agent": "Ada",
    "card": "contract-241",
-   "minutes_ago": 2.0,
+   "minutes_ago": 2.1,
    "state": "finished"
   },
   {
    "agent": "Bob",
    "card": "join-store-10",
-   "minutes_ago": 1.9,
+   "minutes_ago": 2.0,
    "state": "finished"
   },
   {
@@ -63,6 +63,6 @@
  "working": [
   "Bea"
  ],
- "written": 1797103613.5,
- "written_at": "2026-12-12 19:26:53 UTC"
+ "written": 1797103614.4,
+ "written_at": "2026-12-12 19:26:54 UTC"
 }
