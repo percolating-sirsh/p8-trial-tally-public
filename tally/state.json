@@ -1,23 +1,6 @@
 {
  "agents": [
   {
-   "agent": "Eve",
-   "card": "report-036",
-   "claimed": 1797102173.472,
-   "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.3,
-   "minutes_left": null,
-   "module": "report",
-   "note": null,
-   "of": null,
-   "reason": null,
-   "state": "working",
-   "step": null,
-   "surface": [
-    "report"
-   ]
-  },
-  {
    "agent": "Bea",
    "card": "store-033",
    "claimed": 1797102173.474,
@@ -55,6 +38,12 @@
   {
    "agent": "Dee",
    "card": "budget-035",
+   "minutes_ago": 0.1,
+   "state": "finished"
+  },
+  {
+   "agent": "Eve",
+   "card": "report-036",
    "minutes_ago": 0.0,
    "state": "finished"
   },
@@ -78,9 +67,8 @@
   "subject": "store: rule 33 is held"
  },
  "working": [
-  "Bea",
-  "Eve"
+  "Bea"
  ],
- "written": 1797102189.0,
- "written_at": "2026-12-12 19:03:08 UTC"
+ "written": 1797102189.6,
+ "written_at": "2026-12-12 19:03:09 UTC"
 }
