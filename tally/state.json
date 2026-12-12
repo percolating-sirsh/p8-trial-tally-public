@@ -21,7 +21,7 @@
   {
    "agent": "Cal",
    "card": "categories-042",
-   "minutes_ago": 0.0,
+   "minutes_ago": 0.1,
    "state": "finished"
   },
   {
@@ -43,19 +43,23 @@
    "state": "finished"
   }
  ],
- "faults": [],
+ "faults": [
+  "fault line: the card store-045 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
+ ],
  "needs_unclaimed": {
   "count": 0,
   "oldest_minutes": null
  },
- "open_unheld": [],
+ "open_unheld": [
+  "store-045"
+ ],
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "af5e5151a6bd23a6d5f751cbc334e3f98d9ae71b",
-  "subject": "budget: rule 43 is held"
+  "commit": "4147a5ea889b0563dab6d5159f6b181eb3064f40",
+  "subject": "card: Hold rule 45"
  },
  "working": [],
- "written": 1797102244.6,
- "written_at": "2026-12-12 19:04:04 UTC"
+ "written": 1797102245.7,
+ "written_at": "2026-12-12 19:04:05 UTC"
 }
