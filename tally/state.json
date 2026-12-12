@@ -38,7 +38,7 @@
    "agent": "Bea",
    "card": "store-125",
    "claimed": 1797102777.458,
-   "last_sign_minutes_ago": 0.1,
+   "last_sign_minutes_ago": 0.2,
    "minutes_in_hand": 0.2,
    "minutes_left": null,
    "module": "store",
@@ -79,14 +79,14 @@
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "d915e1c366f2f9518f1ef1a939f0cdd467c476f3",
-  "subject": "report: rule 128 is held"
+  "commit": "00ff5c1d90612461c747d6d4be03f6078ae8786d",
+  "subject": "store: rule 125 is held"
  },
  "working": [
   "Bea",
   "Cal",
   "Eve"
  ],
- "written": 1797102788.6,
- "written_at": "2026-12-12 19:13:08 UTC"
+ "written": 1797102789.9,
+ "written_at": "2026-12-12 19:13:09 UTC"
 }
