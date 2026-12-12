@@ -1,6 +1,23 @@
 {
  "agents": [
   {
+   "agent": "Dee",
+   "card": "budget-039",
+   "claimed": 1797102200.171,
+   "last_sign_minutes_ago": 0.0,
+   "minutes_in_hand": 0.0,
+   "minutes_left": null,
+   "module": "budget",
+   "note": null,
+   "of": null,
+   "reason": null,
+   "state": "working",
+   "step": null,
+   "surface": [
+    "budget"
+   ]
+  },
+  {
    "agent": "Eve",
    "card": "report-040",
    "claimed": 1797102200.16,
@@ -53,12 +70,6 @@
    "state": "finished"
   },
   {
-   "agent": "Dee",
-   "card": "budget-035",
-   "minutes_ago": 0.2,
-   "state": "finished"
-  },
-  {
    "agent": "Fin",
    "card": "build-cli",
    "minutes_ago": 5.8,
@@ -66,7 +77,6 @@
   }
  ],
  "faults": [
-  "fault line: the card budget-039 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card categories-038 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
  ],
  "needs_unclaimed": {
@@ -74,7 +84,6 @@
   "oldest_minutes": null
  },
  "open_unheld": [
-  "budget-039",
   "categories-038"
  ],
  "project": "tally",
@@ -85,8 +94,9 @@
  },
  "working": [
   "Bea",
+  "Dee",
   "Eve"
  ],
- "written": 1797102201.4,
- "written_at": "2026-12-12 19:03:21 UTC"
+ "written": 1797102202.1,
+ "written_at": "2026-12-12 19:03:22 UTC"
 }
