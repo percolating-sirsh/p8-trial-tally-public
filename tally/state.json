@@ -35,26 +35,15 @@
    ]
   },
   {
-   "agent": "Bea",
-   "card": "store-209",
-   "claimed": 1797103301.05,
-   "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.2,
-   "minutes_left": null,
-   "module": "store",
-   "note": null,
-   "of": null,
-   "reason": null,
-   "state": "working",
-   "step": null,
-   "surface": [
-    "store"
-   ]
-  },
-  {
    "agent": "Ada",
    "card": "contract-193",
    "minutes_ago": 2.0,
+   "state": "finished"
+  },
+  {
+   "agent": "Bea",
+   "card": "store-209",
+   "minutes_ago": 0.0,
    "state": "finished"
   },
   {
@@ -66,7 +55,7 @@
   {
    "agent": "Cal",
    "card": "categories-210",
-   "minutes_ago": 0.0,
+   "minutes_ago": 0.1,
    "state": "finished"
   }
  ],
@@ -83,10 +72,9 @@
   "subject": "budget: rule 211 is held"
  },
  "working": [
-  "Bea",
   "Dee",
   "Eve"
  ],
- "written": 1797103312.9,
- "written_at": "2026-12-12 19:21:52 UTC"
+ "written": 1797103313.6,
+ "written_at": "2026-12-12 19:21:53 UTC"
 }
