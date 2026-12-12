@@ -5,7 +5,7 @@
    "card": "budget-211",
    "claimed": 1797103301.05,
    "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.2,
+   "minutes_in_hand": 0.3,
    "minutes_left": null,
    "module": "budget",
    "note": null,
@@ -22,7 +22,7 @@
    "card": "report-212",
    "claimed": 1797103301.05,
    "last_sign_minutes_ago": 0.2,
-   "minutes_in_hand": 0.2,
+   "minutes_in_hand": 0.3,
    "minutes_left": null,
    "module": "report",
    "note": null,
@@ -68,13 +68,13 @@
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "96d7bf5daa9eb277947736e737aa7eae076a716f",
-  "subject": "budget: rule 211 is held"
+  "commit": "74bf5e09eb68a5ece2fd655899a3841d842bc365",
+  "subject": "report: rule 212 is held"
  },
  "working": [
   "Dee",
   "Eve"
  ],
- "written": 1797103314.9,
- "written_at": "2026-12-12 19:21:54 UTC"
+ "written": 1797103316.4,
+ "written_at": "2026-12-12 19:21:56 UTC"
 }
