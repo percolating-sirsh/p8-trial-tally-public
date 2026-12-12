@@ -1,6 +1,23 @@
 {
  "agents": [
   {
+   "agent": "Dee",
+   "card": "budget-127",
+   "claimed": 1797102777.457,
+   "last_sign_minutes_ago": 0.0,
+   "minutes_in_hand": 0.0,
+   "minutes_left": null,
+   "module": "budget",
+   "note": null,
+   "of": null,
+   "reason": null,
+   "state": "working",
+   "step": null,
+   "surface": [
+    "budget"
+   ]
+  },
+  {
    "agent": "Bea",
    "card": "store-125",
    "claimed": 1797102777.458,
@@ -36,12 +53,6 @@
    "state": "finished"
   },
   {
-   "agent": "Dee",
-   "card": "budget-123",
-   "minutes_ago": 0.1,
-   "state": "finished"
-  },
-  {
    "agent": "Eve",
    "card": "report-124",
    "minutes_ago": 0.2,
@@ -49,7 +60,6 @@
   }
  ],
  "faults": [
-  "fault line: the card budget-127 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card categories-126 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card report-128 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
  ],
@@ -58,7 +68,6 @@
   "oldest_minutes": null
  },
  "open_unheld": [
-  "budget-127",
   "categories-126",
   "report-128"
  ],
@@ -69,8 +78,9 @@
   "subject": "card: Hold rule 128"
  },
  "working": [
-  "Bea"
+  "Bea",
+  "Dee"
  ],
- "written": 1797102777.7,
- "written_at": "2026-12-12 19:12:57 UTC"
+ "written": 1797102778.6,
+ "written_at": "2026-12-12 19:12:58 UTC"
 }
