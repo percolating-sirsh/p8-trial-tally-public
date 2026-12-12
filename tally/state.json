@@ -38,7 +38,7 @@
    "agent": "Eve",
    "card": "report-056",
    "claimed": 1797102308.601,
-   "last_sign_minutes_ago": 0.1,
+   "last_sign_minutes_ago": 0.0,
    "minutes_in_hand": 0.1,
    "minutes_left": null,
    "module": "report",
@@ -96,8 +96,8 @@
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "1b04467e8bfa3006233cc6b0ca337345151130b1",
-  "subject": "card: Hold rule 56"
+  "commit": "7f9e017b44d4871627c0905b9d3907ce965ad0f1",
+  "subject": "budget: rule 55 is held"
  },
  "working": [
   "Bea",
@@ -105,6 +105,6 @@
   "Dee",
   "Eve"
  ],
- "written": 1797102313.4,
- "written_at": "2026-12-12 19:05:13 UTC"
+ "written": 1797102314.3,
+ "written_at": "2026-12-12 19:05:14 UTC"
 }
