@@ -9,7 +9,7 @@
   {
    "agent": "Bea",
    "card": "store-157",
-   "minutes_ago": 0.0,
+   "minutes_ago": 0.1,
    "state": "finished"
   },
   {
@@ -50,6 +50,6 @@
   "subject": "report: rule 160 is held"
  },
  "working": [],
- "written": 1797102989.5,
- "written_at": "2026-12-12 19:16:29 UTC"
+ "written": 1797102990.7,
+ "written_at": "2026-12-12 19:16:30 UTC"
 }
