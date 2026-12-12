@@ -1425,6 +1425,14 @@
       "surface": [
         "store"
       ]
+    },
+    {
+      "id": "categories-130",
+      "module": "categories",
+      "title": "Hold rule 130",
+      "surface": [
+        "categories"
+      ]
     }
   ]
 }
