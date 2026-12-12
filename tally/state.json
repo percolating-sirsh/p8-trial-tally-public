@@ -5,7 +5,7 @@
    "card": "store-005",
    "claimed": 1797101969.817,
    "last_sign_minutes_ago": 0.2,
-   "minutes_in_hand": 0.2,
+   "minutes_in_hand": 0.3,
    "minutes_left": null,
    "module": "store",
    "note": null,
@@ -69,6 +69,6 @@
  "working": [
   "Bea"
  ],
- "written": 1797101984.6,
- "written_at": "2026-12-12 18:59:44 UTC"
+ "written": 1797101985.3,
+ "written_at": "2026-12-12 18:59:45 UTC"
 }
