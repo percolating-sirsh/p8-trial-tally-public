@@ -5,7 +5,7 @@
    "card": "budget-295",
    "claimed": 1797103843.62,
    "last_sign_minutes_ago": 0.2,
-   "minutes_in_hand": 0.2,
+   "minutes_in_hand": 0.3,
    "minutes_left": null,
    "module": "budget",
    "note": null,
@@ -63,6 +63,6 @@
  "working": [
   "Dee"
  ],
- "written": 1797103858.1,
+ "written": 1797103858.8,
  "written_at": "2026-12-12 19:30:58 UTC"
 }
