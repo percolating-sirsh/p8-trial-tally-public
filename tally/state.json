@@ -5,7 +5,7 @@
    "card": "budget-111",
    "claimed": 1797102663.599,
    "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.0,
+   "minutes_in_hand": 0.1,
    "minutes_left": null,
    "module": "budget",
    "note": null,
@@ -22,7 +22,7 @@
    "card": "categories-110",
    "claimed": 1797102663.6,
    "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.0,
+   "minutes_in_hand": 0.1,
    "minutes_left": null,
    "module": "categories",
    "note": null,
@@ -39,7 +39,7 @@
    "card": "store-109",
    "claimed": 1797102663.61,
    "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.0,
+   "minutes_in_hand": 0.1,
    "minutes_left": null,
    "module": "store",
    "note": null,
@@ -83,14 +83,14 @@
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "5acc55730ab9378ab366d6bf0257179911096497",
-  "subject": "card: Hold rule 112"
+  "commit": "904403eefed5227337ee6cc25ea61eafcc35b4bd",
+  "subject": "budget: rule 111 is held"
  },
  "working": [
   "Bea",
   "Cal",
   "Dee"
  ],
- "written": 1797102666.2,
+ "written": 1797102666.8,
  "written_at": "2026-12-12 19:11:06 UTC"
 }
