@@ -1585,6 +1585,14 @@
       "surface": [
         "report"
       ]
+    },
+    {
+      "id": "store-149",
+      "module": "store",
+      "title": "Hold rule 149",
+      "surface": [
+        "store"
+      ]
     }
   ]
 }
