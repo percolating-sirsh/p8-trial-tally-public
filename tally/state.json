@@ -5,7 +5,7 @@
    "card": "report-268",
    "claimed": 1797103660.86,
    "last_sign_minutes_ago": 0.2,
-   "minutes_in_hand": 0.2,
+   "minutes_in_hand": 0.3,
    "minutes_left": null,
    "module": "report",
    "note": null,
@@ -20,7 +20,7 @@
   {
    "agent": "Ada",
    "card": "contract-265",
-   "minutes_ago": 0.4,
+   "minutes_ago": 0.5,
    "state": "finished"
   },
   {
@@ -63,6 +63,6 @@
  "working": [
   "Eve"
  ],
- "written": 1797103675.5,
- "written_at": "2026-12-12 19:27:55 UTC"
+ "written": 1797103676.4,
+ "written_at": "2026-12-12 19:27:56 UTC"
 }
