@@ -40,6 +40,7 @@
  "faults": [
   "fault line: the card budget-247 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card categories-246 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
+  "fault line: the card report-248 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card store-245 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
  ],
  "needs_unclaimed": {
@@ -49,15 +50,16 @@
  "open_unheld": [
   "budget-247",
   "categories-246",
+  "report-248",
   "store-245"
  ],
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "f483153af6ac57689bee7195aeff16d1fc9a14ec",
-  "subject": "card: Hold rule 247"
+  "commit": "036203642f550545987bbe24241812592727c25b",
+  "subject": "card: Hold rule 248"
  },
  "working": [],
- "written": 1797103537.8,
- "written_at": "2026-12-12 19:25:37 UTC"
+ "written": 1797103538.8,
+ "written_at": "2026-12-12 19:25:38 UTC"
 }
