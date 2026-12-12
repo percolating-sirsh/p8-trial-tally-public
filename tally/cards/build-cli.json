@@ -1,8 +1,8 @@
 {
  "id": "build-cli",
  "module": "cli",
- "owner": null,
- "status": "open",
+ "owner": "Fin",
+ "status": "doing",
  "surface": [
   "cli"
  ],
