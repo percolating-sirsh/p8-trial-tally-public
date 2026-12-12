@@ -21,7 +21,7 @@
    "agent": "Eve",
    "card": "report-088",
    "claimed": 1797102518.392,
-   "last_sign_minutes_ago": 0.1,
+   "last_sign_minutes_ago": 0.2,
    "minutes_in_hand": 0.2,
    "minutes_left": null,
    "module": "report",
@@ -68,13 +68,13 @@
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "1c97617b70e37ddc89132af9d3dbd3251650dbe0",
-  "subject": "categories: rule 86 is held"
+  "commit": "3a630610952c384540d7b66b092b4e06802e1d8b",
+  "subject": "report: rule 88 is held"
  },
  "working": [
   "Cal",
   "Eve"
  ],
- "written": 1797102530.0,
- "written_at": "2026-12-12 19:08:49 UTC"
+ "written": 1797102531.2,
+ "written_at": "2026-12-12 19:08:51 UTC"
 }
