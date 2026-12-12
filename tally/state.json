@@ -18,26 +18,15 @@
    ]
   },
   {
-   "agent": "Bea",
-   "card": "store-129",
-   "claimed": 1797102803.239,
-   "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.2,
-   "minutes_left": null,
-   "module": "store",
-   "note": null,
-   "of": null,
-   "reason": null,
-   "state": "working",
-   "step": null,
-   "surface": [
-    "store"
-   ]
-  },
-  {
    "agent": "Ada",
    "card": "contract-121",
    "minutes_ago": 1.4,
+   "state": "finished"
+  },
+  {
+   "agent": "Bea",
+   "card": "store-129",
+   "minutes_ago": 0.0,
    "state": "finished"
   },
   {
@@ -55,7 +44,7 @@
   {
    "agent": "Eve",
    "card": "report-132",
-   "minutes_ago": 0.0,
+   "minutes_ago": 0.1,
    "state": "finished"
   }
  ],
@@ -72,9 +61,8 @@
   "subject": "categories: rule 130 is held"
  },
  "working": [
-  "Bea",
   "Cal"
  ],
- "written": 1797102813.8,
- "written_at": "2026-12-12 19:13:33 UTC"
+ "written": 1797102814.3,
+ "written_at": "2026-12-12 19:13:34 UTC"
 }
