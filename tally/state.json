@@ -38,7 +38,7 @@
    "agent": "Bea",
    "card": "store-017",
    "claimed": 1797102044.657,
-   "last_sign_minutes_ago": 0.1,
+   "last_sign_minutes_ago": 0.2,
    "minutes_in_hand": 0.2,
    "minutes_left": null,
    "module": "store",
@@ -85,14 +85,14 @@
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "86cdf9c9f096846ca1ff69df1f82b2c9f75a8de1",
-  "subject": "categories: rule 18 is held"
+  "commit": "2e9789c88517efa39b6a637d4ce409944a0800fe",
+  "subject": "store: rule 17 is held"
  },
  "working": [
   "Bea",
   "Cal",
   "Dee"
  ],
- "written": 1797102056.5,
- "written_at": "2026-12-12 19:00:56 UTC"
+ "written": 1797102058.0,
+ "written_at": "2026-12-12 19:00:57 UTC"
 }
