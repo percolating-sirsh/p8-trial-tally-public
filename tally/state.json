@@ -1,27 +1,10 @@
 {
  "agents": [
   {
-   "agent": "Dee",
-   "card": "budget-167",
-   "claimed": 1797103030.217,
-   "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.2,
-   "minutes_left": null,
-   "module": "budget",
-   "note": null,
-   "of": null,
-   "reason": null,
-   "state": "working",
-   "step": null,
-   "surface": [
-    "budget"
-   ]
-  },
-  {
    "agent": "Bea",
    "card": "store-165",
    "claimed": 1797103030.216,
-   "last_sign_minutes_ago": 0.1,
+   "last_sign_minutes_ago": 0.2,
    "minutes_in_hand": 0.2,
    "minutes_left": null,
    "module": "store",
@@ -53,6 +36,12 @@
    "state": "finished"
   },
   {
+   "agent": "Dee",
+   "card": "budget-167",
+   "minutes_ago": 0.0,
+   "state": "finished"
+  },
+  {
    "agent": "Eve",
    "card": "report-168",
    "minutes_ago": 0.1,
@@ -72,9 +61,8 @@
   "subject": "store: rule 165 is held"
  },
  "working": [
-  "Bea",
-  "Dee"
+  "Bea"
  ],
- "written": 1797103043.9,
- "written_at": "2026-12-12 19:17:23 UTC"
+ "written": 1797103044.3,
+ "written_at": "2026-12-12 19:17:24 UTC"
 }
