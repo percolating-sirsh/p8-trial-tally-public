@@ -4,8 +4,8 @@
    "agent": "Ada",
    "card": "2-settings",
    "claimed": 1797101580.443,
-   "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.6,
+   "last_sign_minutes_ago": 0.1,
+   "minutes_in_hand": 0.7,
    "minutes_left": null,
    "module": "project",
    "note": null,
@@ -35,12 +35,12 @@
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "ab3481bd1c09928f7b2258d06a990f125245f7f7",
-  "subject": "project: tally is a spending tracker for one person, on their own machine"
+  "commit": "ca6ce191566c11327ad7699729d02b7bb48167e7",
+  "subject": "project: the defaults stand Clause: PRJ-2: the project runs on the P8 Build defaults"
  },
  "working": [
   "Ada"
  ],
- "written": 1797101616.0,
- "written_at": "2026-12-12 18:53:35 UTC"
+ "written": 1797101619.9,
+ "written_at": "2026-12-12 18:53:39 UTC"
 }
