@@ -38,7 +38,7 @@
    "agent": "Bea",
    "card": "build-store",
    "claimed": 1797101832.499,
-   "last_sign_minutes_ago": 0.2,
+   "last_sign_minutes_ago": 0.0,
    "minutes_in_hand": 0.3,
    "minutes_left": null,
    "module": "store",
@@ -83,7 +83,7 @@
   {
    "agent": "Eve",
    "card": "build-report",
-   "minutes_ago": 0.0,
+   "minutes_ago": 0.1,
    "state": "finished"
   }
  ],
@@ -105,6 +105,6 @@
   "Bob",
   "Fin"
  ],
- "written": 1797101852.1,
+ "written": 1797101852.5,
  "written_at": "2026-12-12 18:57:32 UTC"
 }
