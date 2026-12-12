@@ -601,6 +601,14 @@
       "surface": [
         "categories"
       ]
+    },
+    {
+      "id": "budget-031",
+      "module": "budget",
+      "title": "Hold rule 31",
+      "surface": [
+        "budget"
+      ]
     }
   ]
 }
