@@ -21,8 +21,8 @@
    "agent": "Dee",
    "card": "build-budget",
    "claimed": 1797101832.336,
-   "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.1,
+   "last_sign_minutes_ago": 0.1,
+   "minutes_in_hand": 0.2,
    "minutes_left": null,
    "module": "budget",
    "note": null,
@@ -38,8 +38,8 @@
    "agent": "Cal",
    "card": "build-categories",
    "claimed": 1797101832.355,
-   "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.1,
+   "last_sign_minutes_ago": 0.1,
+   "minutes_in_hand": 0.2,
    "minutes_left": null,
    "module": "categories",
    "note": null,
@@ -55,8 +55,8 @@
    "agent": "Fin",
    "card": "build-cli",
    "claimed": 1797101832.333,
-   "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.1,
+   "last_sign_minutes_ago": 0.1,
+   "minutes_in_hand": 0.2,
    "minutes_left": null,
    "module": "cli",
    "note": null,
@@ -72,8 +72,8 @@
    "agent": "Eve",
    "card": "build-report",
    "claimed": 1797101832.355,
-   "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.1,
+   "last_sign_minutes_ago": 0.1,
+   "minutes_in_hand": 0.2,
    "minutes_left": null,
    "module": "report",
    "note": null,
@@ -89,8 +89,8 @@
    "agent": "Bea",
    "card": "build-store",
    "claimed": 1797101832.499,
-   "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.1,
+   "last_sign_minutes_ago": 0.1,
+   "minutes_in_hand": 0.2,
    "minutes_left": null,
    "module": "store",
    "note": null,
@@ -129,8 +129,8 @@
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "2276ea32b8cd8c9c3dd1e5363656a658cbd0260f",
-  "subject": "card: Build cli"
+  "commit": "3b6881b268c952b4b051b598b4804cfd4d48def9",
+  "subject": "categories: built to its contract"
  },
  "working": [
   "Ada",
@@ -141,6 +141,6 @@
   "Eve",
   "Fin"
  ],
- "written": 1797101841.2,
- "written_at": "2026-12-12 18:57:21 UTC"
+ "written": 1797101842.9,
+ "written_at": "2026-12-12 18:57:22 UTC"
 }
