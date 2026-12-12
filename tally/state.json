@@ -55,7 +55,7 @@
    "agent": "Bea",
    "card": "store-253",
    "claimed": 1797103578.824,
-   "last_sign_minutes_ago": 0.1,
+   "last_sign_minutes_ago": 0.0,
    "minutes_in_hand": 0.1,
    "minutes_left": null,
    "module": "store",
@@ -90,8 +90,8 @@
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "b7f5f46d1eb631d1889760b8764d076a3ce6b105",
-  "subject": "card: Hold rule 256"
+  "commit": "6a427c2b0ba5cba0147c3a45f8ee69a0dd738584",
+  "subject": "categories: rule 254 is held"
  },
  "working": [
   "Bea",
@@ -99,6 +99,6 @@
   "Dee",
   "Eve"
  ],
- "written": 1797103582.4,
- "written_at": "2026-12-12 19:26:22 UTC"
+ "written": 1797103583.3,
+ "written_at": "2026-12-12 19:26:23 UTC"
 }
