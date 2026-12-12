@@ -18,15 +18,26 @@
    ]
   },
   {
+   "agent": "Bea",
+   "card": "store-193",
+   "claimed": 1797103205.349,
+   "last_sign_minutes_ago": 0.0,
+   "minutes_in_hand": 0.0,
+   "minutes_left": null,
+   "module": "store",
+   "note": null,
+   "of": null,
+   "reason": null,
+   "state": "working",
+   "step": null,
+   "surface": [
+    "store"
+   ]
+  },
+  {
    "agent": "Ada",
    "card": "contract-193",
    "minutes_ago": 0.2,
-   "state": "finished"
-  },
-  {
-   "agent": "Bea",
-   "card": "store-189",
-   "minutes_ago": 0.4,
    "state": "finished"
   },
   {
@@ -50,8 +61,7 @@
  ],
  "faults": [
   "fault line: the card budget-195 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
-  "fault line: the card categories-194 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
-  "fault line: the card store-193 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
+  "fault line: the card categories-194 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
  ],
  "needs_unclaimed": {
   "count": 0,
@@ -59,8 +69,7 @@
  },
  "open_unheld": [
   "budget-195",
-  "categories-194",
-  "store-193"
+  "categories-194"
  ],
  "project": "tally",
  "trunk": {
@@ -69,8 +78,9 @@
   "subject": "card: Hold rule 196"
  },
  "working": [
+  "Bea",
   "Eve"
  ],
- "written": 1797103205.5,
- "written_at": "2026-12-12 19:20:05 UTC"
+ "written": 1797103206.2,
+ "written_at": "2026-12-12 19:20:06 UTC"
 }
