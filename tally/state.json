@@ -3,7 +3,7 @@
   {
    "agent": "Ada",
    "card": "contract-025",
-   "minutes_ago": 1.8,
+   "minutes_ago": 1.9,
    "state": "finished"
   },
   {
@@ -33,7 +33,7 @@
   {
    "agent": "Eve",
    "card": "report-040",
-   "minutes_ago": 0.1,
+   "minutes_ago": 0.2,
    "state": "finished"
   },
   {
@@ -56,6 +56,6 @@
   "subject": "budget: rule 39 is held"
  },
  "working": [],
- "written": 1797102219.6,
- "written_at": "2026-12-12 19:03:39 UTC"
+ "written": 1797102221.4,
+ "written_at": "2026-12-12 19:03:41 UTC"
 }
