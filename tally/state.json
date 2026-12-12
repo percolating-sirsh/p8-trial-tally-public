@@ -5,7 +5,7 @@
    "card": "report-112",
    "claimed": 1797102663.599,
    "last_sign_minutes_ago": 0.1,
-   "minutes_in_hand": 0.1,
+   "minutes_in_hand": 0.2,
    "minutes_left": null,
    "module": "report",
    "note": null,
@@ -22,7 +22,7 @@
    "card": "store-109",
    "claimed": 1797102663.61,
    "last_sign_minutes_ago": 0.1,
-   "minutes_in_hand": 0.1,
+   "minutes_in_hand": 0.2,
    "minutes_left": null,
    "module": "store",
    "note": null,
@@ -75,6 +75,6 @@
   "Bea",
   "Eve"
  ],
- "written": 1797102672.5,
- "written_at": "2026-12-12 19:11:12 UTC"
+ "written": 1797102673.0,
+ "written_at": "2026-12-12 19:11:13 UTC"
 }
