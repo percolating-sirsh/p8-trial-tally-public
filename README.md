@@ -14,3 +14,5 @@ A P8 Build project.
 - Every `interface.py` and every `test_contract.py` belongs to the module `contracts`, so a builder cannot change its own contract.
 
 Order of work: fill in the contracts and the arrows, write the fakes, then let agents claim cards.
+
+Run it: `TALLY_HOME=<folder with budgets.json> python3 -m tally.app add 2026-01-02 12.50 food lunch`
