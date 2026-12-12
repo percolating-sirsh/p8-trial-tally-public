@@ -2,7 +2,7 @@
  "id": "join-store-4",
  "module": "app",
  "owner": "Bob",
- "status": "doing",
+ "status": "done",
  "surface": [
   "app"
  ],
