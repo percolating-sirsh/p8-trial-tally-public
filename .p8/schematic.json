@@ -1233,6 +1233,14 @@
       "surface": [
         "categories"
       ]
+    },
+    {
+      "id": "budget-107",
+      "module": "budget",
+      "title": "Hold rule 107",
+      "surface": [
+        "budget"
+      ]
     }
   ]
 }
