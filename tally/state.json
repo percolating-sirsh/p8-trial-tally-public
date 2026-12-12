@@ -1,6 +1,23 @@
 {
  "agents": [
   {
+   "agent": "Bob",
+   "card": "join-store-8",
+   "claimed": 1797103196.061,
+   "last_sign_minutes_ago": 0.0,
+   "minutes_in_hand": 0.0,
+   "minutes_left": null,
+   "module": "app",
+   "note": null,
+   "of": null,
+   "reason": null,
+   "state": "working",
+   "step": null,
+   "surface": [
+    "app"
+   ]
+  },
+  {
    "agent": "Ada",
    "card": "contract-193",
    "minutes_ago": 0.0,
@@ -9,13 +26,7 @@
   {
    "agent": "Bea",
    "card": "store-189",
-   "minutes_ago": 0.2,
-   "state": "finished"
-  },
-  {
-   "agent": "Bob",
-   "card": "join-store-7",
-   "minutes_ago": 2.3,
+   "minutes_ago": 0.3,
    "state": "finished"
   },
   {
@@ -33,27 +44,25 @@
   {
    "agent": "Eve",
    "card": "report-192",
-   "minutes_ago": 0.1,
+   "minutes_ago": 0.2,
    "state": "finished"
   }
  ],
- "faults": [
-  "fault line: the card join-store-8 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
- ],
+ "faults": [],
  "needs_unclaimed": {
   "count": 0,
   "oldest_minutes": null
  },
- "open_unheld": [
-  "join-store-8"
- ],
+ "open_unheld": [],
  "project": "tally",
  "trunk": {
   "build": null,
   "commit": "eda2c4fccc472c1afda56692c33cec0caa8caac7",
   "subject": "contracts: the store contract is at revision 48"
  },
- "working": [],
- "written": 1797103194.8,
- "written_at": "2026-12-12 19:19:54 UTC"
+ "working": [
+  "Bob"
+ ],
+ "written": 1797103196.2,
+ "written_at": "2026-12-12 19:19:56 UTC"
 }
