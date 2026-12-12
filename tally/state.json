@@ -33,23 +33,27 @@
   {
    "agent": "Eve",
    "card": "report-192",
-   "minutes_ago": 0.2,
+   "minutes_ago": 0.3,
    "state": "finished"
   }
  ],
- "faults": [],
+ "faults": [
+  "fault line: the card store-193 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
+ ],
  "needs_unclaimed": {
   "count": 0,
   "oldest_minutes": null
  },
- "open_unheld": [],
+ "open_unheld": [
+  "store-193"
+ ],
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "a3425037b2beb52507c8cd62cab5585a5a0e5fd1",
-  "subject": "app: joined after contract revision 48"
+  "commit": "8056791b758749fc017ac1784a1dab7334c76013",
+  "subject": "card: Hold rule 193"
  },
  "working": [],
- "written": 1797103200.5,
- "written_at": "2026-12-12 19:20:00 UTC"
+ "written": 1797103201.5,
+ "written_at": "2026-12-12 19:20:01 UTC"
 }
