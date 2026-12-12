@@ -35,26 +35,15 @@
    ]
   },
   {
-   "agent": "Bea",
-   "card": "store-041",
-   "claimed": 1797102229.099,
-   "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.2,
-   "minutes_left": null,
-   "module": "store",
-   "note": null,
-   "of": null,
-   "reason": null,
-   "state": "working",
-   "step": null,
-   "surface": [
-    "store"
-   ]
-  },
-  {
    "agent": "Ada",
    "card": "contract-025",
    "minutes_ago": 2.2,
+   "state": "finished"
+  },
+  {
+   "agent": "Bea",
+   "card": "store-041",
+   "minutes_ago": 0.0,
    "state": "finished"
   },
   {
@@ -89,10 +78,9 @@
   "subject": "categories: rule 42 is held"
  },
  "working": [
-  "Bea",
   "Cal",
   "Dee"
  ],
- "written": 1797102239.2,
+ "written": 1797102239.8,
  "written_at": "2026-12-12 19:03:59 UTC"
 }
