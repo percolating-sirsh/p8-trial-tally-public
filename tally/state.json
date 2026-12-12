@@ -9,13 +9,13 @@
   {
    "agent": "Bea",
    "card": "store-209",
-   "minutes_ago": 0.1,
+   "minutes_ago": 0.2,
    "state": "finished"
   },
   {
    "agent": "Bob",
    "card": "join-store-8",
-   "minutes_ago": 2.0,
+   "minutes_ago": 2.1,
    "state": "finished"
   },
   {
@@ -33,11 +33,12 @@
   {
    "agent": "Eve",
    "card": "report-212",
-   "minutes_ago": 0.0,
+   "minutes_ago": 0.1,
    "state": "finished"
   }
  ],
  "faults": [
+  "fault line: the card budget-215 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card categories-214 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card store-213 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
  ],
@@ -46,16 +47,17 @@
   "oldest_minutes": null
  },
  "open_unheld": [
+  "budget-215",
   "categories-214",
   "store-213"
  ],
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "3352371b4f5d7f1ae3633705e3f4e4c06b060a16",
-  "subject": "card: Hold rule 214"
+  "commit": "52eadef598c7108f0ecbcc71285bac93390171bf",
+  "subject": "card: Hold rule 215"
  },
  "working": [],
- "written": 1797103322.3,
- "written_at": "2026-12-12 19:22:02 UTC"
+ "written": 1797103323.6,
+ "written_at": "2026-12-12 19:22:03 UTC"
 }
