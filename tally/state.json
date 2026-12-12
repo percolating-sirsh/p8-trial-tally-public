@@ -3,7 +3,7 @@
   {
    "agent": "Ada",
    "card": "contract-049",
-   "minutes_ago": 2.1,
+   "minutes_ago": 2.2,
    "state": "finished"
   },
   {
@@ -15,7 +15,7 @@
   {
    "agent": "Bob",
    "card": "join-store-2",
-   "minutes_ago": 2.0,
+   "minutes_ago": 2.1,
    "state": "finished"
   },
   {
@@ -39,23 +39,27 @@
   {
    "agent": "Fin",
    "card": "build-cli",
-   "minutes_ago": 9.1,
+   "minutes_ago": 9.2,
    "state": "finished"
   }
  ],
- "faults": [],
+ "faults": [
+  "fault line: the card store-069 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
+ ],
  "needs_unclaimed": {
   "count": 0,
   "oldest_minutes": null
  },
- "open_unheld": [],
+ "open_unheld": [
+  "store-069"
+ ],
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "a065e69bdb873c2d4aee01274f617d382bed2d51",
-  "subject": "store: rule 65 is held"
+  "commit": "8dc5d2b38d97bc4efcd086ab447d933aa5a284fb",
+  "subject": "card: Hold rule 69"
  },
  "working": [],
- "written": 1797102402.7,
- "written_at": "2026-12-12 19:06:42 UTC"
+ "written": 1797102404.3,
+ "written_at": "2026-12-12 19:06:44 UTC"
 }
