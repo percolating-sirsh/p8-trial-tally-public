@@ -5,7 +5,7 @@
    "card": "budget-131",
    "claimed": 1797102803.241,
    "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.0,
+   "minutes_in_hand": 0.1,
    "minutes_left": null,
    "module": "budget",
    "note": null,
@@ -22,7 +22,7 @@
    "card": "report-132",
    "claimed": 1797102803.24,
    "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.0,
+   "minutes_in_hand": 0.1,
    "minutes_left": null,
    "module": "report",
    "note": null,
@@ -39,7 +39,7 @@
    "card": "store-129",
    "claimed": 1797102803.239,
    "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.0,
+   "minutes_in_hand": 0.1,
    "minutes_left": null,
    "module": "store",
    "note": null,
@@ -66,7 +66,7 @@
   {
    "agent": "Cal",
    "card": "categories-126",
-   "minutes_ago": 0.1,
+   "minutes_ago": 0.2,
    "state": "finished"
   }
  ],
@@ -83,14 +83,14 @@
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "e5cfacfd61663ecf2bcb08b5ce8d3a72c5d99f51",
-  "subject": "card: Hold rule 132"
+  "commit": "477062fa4da14850d3a1e7f64ca40788c6e7e538",
+  "subject": "report: rule 132 is held"
  },
  "working": [
   "Bea",
   "Dee",
   "Eve"
  ],
- "written": 1797102805.8,
- "written_at": "2026-12-12 19:13:25 UTC"
+ "written": 1797102806.5,
+ "written_at": "2026-12-12 19:13:26 UTC"
 }
