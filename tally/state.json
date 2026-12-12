@@ -55,7 +55,7 @@
    "agent": "Bea",
    "card": "store-157",
    "claimed": 1797102974.789,
-   "last_sign_minutes_ago": 0.1,
+   "last_sign_minutes_ago": 0.0,
    "minutes_in_hand": 0.1,
    "minutes_left": null,
    "module": "store",
@@ -90,8 +90,8 @@
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "a8611908424f5915f87d43f9ed40fc735f6fb38e",
-  "subject": "card: Hold rule 160"
+  "commit": "d310353b999364098606d1117bbba00f3105994c",
+  "subject": "categories: rule 158 is held"
  },
  "working": [
   "Bea",
@@ -99,6 +99,6 @@
   "Dee",
   "Eve"
  ],
- "written": 1797102978.9,
- "written_at": "2026-12-12 19:16:18 UTC"
+ "written": 1797102979.6,
+ "written_at": "2026-12-12 19:16:19 UTC"
 }
