@@ -4,7 +4,7 @@
    "agent": "Dee",
    "card": "budget-075",
    "claimed": 1797102446.881,
-   "last_sign_minutes_ago": 0.1,
+   "last_sign_minutes_ago": 0.0,
    "minutes_in_hand": 0.2,
    "minutes_left": null,
    "module": "budget",
@@ -54,13 +54,13 @@
   {
    "agent": "Ada",
    "card": "contract-073",
-   "minutes_ago": 0.3,
+   "minutes_ago": 0.4,
    "state": "finished"
   },
   {
    "agent": "Bob",
    "card": "join-store-3",
-   "minutes_ago": 0.2,
+   "minutes_ago": 0.3,
    "state": "finished"
   },
   {
@@ -87,6 +87,6 @@
   "Dee",
   "Eve"
  ],
- "written": 1797102456.4,
+ "written": 1797102456.9,
  "written_at": "2026-12-12 19:07:36 UTC"
 }
