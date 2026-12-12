@@ -74,13 +74,13 @@
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "10dd025905c16f3a0e68c817c7e29afb74f1e01d",
-  "subject": "categories: rule 50 is held"
+  "commit": "266afd14958eb58a4c5b7d734c1af4cf32da74fc",
+  "subject": "report: rule 52 is held"
  },
  "working": [
   "Cal",
   "Eve"
  ],
- "written": 1797102298.9,
- "written_at": "2026-12-12 19:04:58 UTC"
+ "written": 1797102300.0,
+ "written_at": "2026-12-12 19:04:59 UTC"
 }
