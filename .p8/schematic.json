@@ -497,6 +497,14 @@
       "surface": [
         "categories"
       ]
+    },
+    {
+      "id": "budget-019",
+      "module": "budget",
+      "title": "Hold rule 19",
+      "surface": [
+        "budget"
+      ]
     }
   ]
 }
