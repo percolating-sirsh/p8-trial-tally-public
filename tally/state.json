@@ -33,7 +33,7 @@
   {
    "agent": "Eve",
    "card": "report-028",
-   "minutes_ago": 0.0,
+   "minutes_ago": 0.1,
    "state": "finished"
   },
   {
@@ -43,19 +43,23 @@
    "state": "finished"
   }
  ],
- "faults": [],
+ "faults": [
+  "fault line: the card store-029 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
+ ],
  "needs_unclaimed": {
   "count": 0,
   "oldest_minutes": null
  },
- "open_unheld": [],
+ "open_unheld": [
+  "store-029"
+ ],
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "9be2a8f71f8bd711433ed822b4309fd2d7a99ef5",
-  "subject": "store: rule 25 is held"
+  "commit": "6ecab8fca35139e2897fe4f18ce17b3cdfebcfb8",
+  "subject": "card: Hold rule 29"
  },
  "working": [],
- "written": 1797102143.9,
- "written_at": "2026-12-12 19:02:23 UTC"
+ "written": 1797102144.9,
+ "written_at": "2026-12-12 19:02:24 UTC"
 }
