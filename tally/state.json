@@ -27,7 +27,7 @@
   {
    "agent": "Dee",
    "card": "budget-279",
-   "minutes_ago": 0.1,
+   "minutes_ago": 0.2,
    "state": "finished"
   },
   {
@@ -50,6 +50,6 @@
   "subject": "report: rule 280 is held"
  },
  "working": [],
- "written": 1797103744.3,
- "written_at": "2026-12-12 19:29:04 UTC"
+ "written": 1797103745.3,
+ "written_at": "2026-12-12 19:29:05 UTC"
 }
