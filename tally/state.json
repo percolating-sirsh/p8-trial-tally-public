@@ -4,7 +4,7 @@
    "agent": "Cal",
    "card": "categories-022",
    "claimed": 1797102076.841,
-   "last_sign_minutes_ago": 0.1,
+   "last_sign_minutes_ago": 0.2,
    "minutes_in_hand": 0.2,
    "minutes_left": null,
    "module": "categories",
@@ -54,25 +54,25 @@
   {
    "agent": "Ada",
    "card": "7-first-cards",
-   "minutes_ago": 3.1,
+   "minutes_ago": 3.2,
    "state": "finished"
   },
   {
    "agent": "Bob",
    "card": "join-budget-categories-report-store",
-   "minutes_ago": 3.3,
+   "minutes_ago": 3.4,
    "state": "finished"
   },
   {
    "agent": "Dee",
    "card": "budget-023",
-   "minutes_ago": 0.0,
+   "minutes_ago": 0.1,
    "state": "finished"
   },
   {
    "agent": "Fin",
    "card": "build-cli",
-   "minutes_ago": 3.9,
+   "minutes_ago": 4.0,
    "state": "finished"
   }
  ],
@@ -85,14 +85,14 @@
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "c91d6109ae51ad6c060cf83f7d89c2e0216bee10",
-  "subject": "report: rule 24 is held"
+  "commit": "dd00f4a4158ed9b10bea223e842ec6d5d7fc08a7",
+  "subject": "store: rule 21 is held"
  },
  "working": [
   "Bea",
   "Cal",
   "Eve"
  ],
- "written": 1797102089.6,
- "written_at": "2026-12-12 19:01:29 UTC"
+ "written": 1797102091.3,
+ "written_at": "2026-12-12 19:01:31 UTC"
 }
