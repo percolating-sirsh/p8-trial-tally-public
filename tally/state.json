@@ -35,26 +35,15 @@
    ]
   },
   {
-   "agent": "Bea",
-   "card": "store-073",
-   "claimed": 1797102446.881,
-   "last_sign_minutes_ago": 0.1,
-   "minutes_in_hand": 0.2,
-   "minutes_left": null,
-   "module": "store",
-   "note": null,
-   "of": null,
-   "reason": null,
-   "state": "working",
-   "step": null,
-   "surface": [
-    "store"
-   ]
-  },
-  {
    "agent": "Ada",
    "card": "contract-073",
    "minutes_ago": 0.4,
+   "state": "finished"
+  },
+  {
+   "agent": "Bea",
+   "card": "store-073",
+   "minutes_ago": 0.0,
    "state": "finished"
   },
   {
@@ -83,10 +72,9 @@
   "subject": "report: rule 76 is held"
  },
  "working": [
-  "Bea",
   "Dee",
   "Eve"
  ],
- "written": 1797102457.7,
- "written_at": "2026-12-12 19:07:37 UTC"
+ "written": 1797102458.3,
+ "written_at": "2026-12-12 19:07:38 UTC"
 }
