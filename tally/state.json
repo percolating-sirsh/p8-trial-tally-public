@@ -55,7 +55,7 @@
    "agent": "Bea",
    "card": "store-169",
    "claimed": 1797103064.756,
-   "last_sign_minutes_ago": 0.0,
+   "last_sign_minutes_ago": 0.1,
    "minutes_in_hand": 0.1,
    "minutes_left": null,
    "module": "store",
@@ -90,8 +90,8 @@
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "02d5c69efb4841328a91c947521983670b3d9b2e",
-  "subject": "categories: rule 170 is held"
+  "commit": "fd519de1253a5216e21ebf2ab3e791e08dcdcfad",
+  "subject": "budget: rule 171 is held"
  },
  "working": [
   "Bea",
@@ -99,6 +99,6 @@
   "Dee",
   "Eve"
  ],
- "written": 1797103072.4,
- "written_at": "2026-12-12 19:17:52 UTC"
+ "written": 1797103073.7,
+ "written_at": "2026-12-12 19:17:53 UTC"
 }
