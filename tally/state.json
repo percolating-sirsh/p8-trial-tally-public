@@ -52,23 +52,6 @@
    ]
   },
   {
-   "agent": "Eve",
-   "card": "build-report",
-   "claimed": 1797101832.355,
-   "last_sign_minutes_ago": 0.1,
-   "minutes_in_hand": 0.3,
-   "minutes_left": null,
-   "module": "report",
-   "note": null,
-   "of": null,
-   "reason": null,
-   "state": "working",
-   "step": null,
-   "surface": [
-    "report"
-   ]
-  },
-  {
    "agent": "Bea",
    "card": "build-store",
    "claimed": 1797101832.499,
@@ -89,8 +72,8 @@
    "agent": "Bob",
    "card": "join-budget-categories-report-store",
    "claimed": 1797101738.245,
-   "last_sign_minutes_ago": 1.8,
-   "minutes_in_hand": 1.8,
+   "last_sign_minutes_ago": 1.9,
+   "minutes_in_hand": 1.9,
    "minutes_left": null,
    "module": "app",
    "note": null,
@@ -105,6 +88,12 @@
   {
    "agent": "Cal",
    "card": "build-categories",
+   "minutes_ago": 0.0,
+   "state": "finished"
+  },
+  {
+   "agent": "Eve",
+   "card": "build-report",
    "minutes_ago": 0.0,
    "state": "finished"
   }
@@ -126,9 +115,8 @@
   "Bea",
   "Bob",
   "Dee",
-  "Eve",
   "Fin"
  ],
- "written": 1797101848.8,
- "written_at": "2026-12-12 18:57:28 UTC"
+ "written": 1797101849.3,
+ "written_at": "2026-12-12 18:57:29 UTC"
 }
