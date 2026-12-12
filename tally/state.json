@@ -5,7 +5,7 @@
    "card": "budget-191",
    "claimed": 1797103173.509,
    "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.1,
+   "minutes_in_hand": 0.2,
    "minutes_left": null,
    "module": "budget",
    "note": null,
@@ -22,7 +22,7 @@
    "card": "categories-190",
    "claimed": 1797103173.517,
    "last_sign_minutes_ago": 0.1,
-   "minutes_in_hand": 0.1,
+   "minutes_in_hand": 0.2,
    "minutes_left": null,
    "module": "categories",
    "note": null,
@@ -39,7 +39,7 @@
    "card": "report-192",
    "claimed": 1797103173.51,
    "last_sign_minutes_ago": 0.1,
-   "minutes_in_hand": 0.1,
+   "minutes_in_hand": 0.2,
    "minutes_left": null,
    "module": "report",
    "note": null,
@@ -54,7 +54,7 @@
   {
    "agent": "Ada",
    "card": "contract-169",
-   "minutes_ago": 2.1,
+   "minutes_ago": 2.2,
    "state": "finished"
   },
   {
@@ -66,7 +66,7 @@
   {
    "agent": "Bob",
    "card": "join-store-7",
-   "minutes_ago": 2.0,
+   "minutes_ago": 2.1,
    "state": "finished"
   }
  ],
@@ -79,14 +79,14 @@
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "1f97359b4f3c6e887278265f2fc396017475a9dd",
-  "subject": "budget: rule 191 is held"
+  "commit": "633b9d705f0eedea4e50f2f49a31c3d30ec987df",
+  "subject": "report: rule 192 is held"
  },
  "working": [
   "Cal",
   "Dee",
   "Eve"
  ],
- "written": 1797103182.1,
- "written_at": "2026-12-12 19:19:42 UTC"
+ "written": 1797103183.1,
+ "written_at": "2026-12-12 19:19:43 UTC"
 }
