@@ -21,7 +21,7 @@
    "agent": "Cal",
    "card": "categories-226",
    "claimed": 1797103409.456,
-   "last_sign_minutes_ago": 0.0,
+   "last_sign_minutes_ago": 0.1,
    "minutes_in_hand": 0.1,
    "minutes_left": null,
    "module": "categories",
@@ -55,7 +55,7 @@
    "agent": "Bea",
    "card": "store-225",
    "claimed": 1797103409.458,
-   "last_sign_minutes_ago": 0.1,
+   "last_sign_minutes_ago": 0.0,
    "minutes_in_hand": 0.1,
    "minutes_left": null,
    "module": "store",
@@ -90,8 +90,8 @@
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "45c0b3e193a40178301c8cde252d36ac7587fd7f",
-  "subject": "report: rule 228 is held"
+  "commit": "eef992035fff5599a22a29516d2dbdea2c6d2457",
+  "subject": "categories: rule 226 is held"
  },
  "working": [
   "Bea",
@@ -99,6 +99,6 @@
   "Dee",
   "Eve"
  ],
- "written": 1797103414.9,
- "written_at": "2026-12-12 19:23:34 UTC"
+ "written": 1797103415.4,
+ "written_at": "2026-12-12 19:23:35 UTC"
 }
