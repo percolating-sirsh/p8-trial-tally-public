@@ -4,7 +4,7 @@
    "agent": "Dee",
    "card": "budget-107",
    "claimed": 1797102641.776,
-   "last_sign_minutes_ago": 0.1,
+   "last_sign_minutes_ago": 0.2,
    "minutes_in_hand": 0.2,
    "minutes_left": null,
    "module": "budget",
@@ -68,13 +68,13 @@
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "168b7c3bb1c495db6f6d06be31ffad5f5fa18a37",
-  "subject": "store: rule 105 is held"
+  "commit": "2c623da1b73d03c49def4675ceca8e0ba481217a",
+  "subject": "budget: rule 107 is held"
  },
  "working": [
   "Bea",
   "Dee"
  ],
- "written": 1797102654.7,
- "written_at": "2026-12-12 19:10:54 UTC"
+ "written": 1797102655.9,
+ "written_at": "2026-12-12 19:10:55 UTC"
 }
