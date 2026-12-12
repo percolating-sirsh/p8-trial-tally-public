@@ -889,6 +889,14 @@
       "surface": [
         "store"
       ]
+    },
+    {
+      "id": "categories-066",
+      "module": "categories",
+      "title": "Hold rule 66",
+      "surface": [
+        "categories"
+      ]
     }
   ]
 }
