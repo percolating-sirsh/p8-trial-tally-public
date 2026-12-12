@@ -38,7 +38,7 @@
    "agent": "Eve",
    "card": "report-216",
    "claimed": 1797103326.074,
-   "last_sign_minutes_ago": 0.0,
+   "last_sign_minutes_ago": 0.1,
    "minutes_in_hand": 0.1,
    "minutes_left": null,
    "module": "report",
@@ -90,8 +90,8 @@
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "841d72a2f4b55a0848d54b2b3e8722d46f53d88d",
-  "subject": "budget: rule 215 is held"
+  "commit": "409c03b0530720f8f97870a6a0a1561175996aac",
+  "subject": "categories: rule 214 is held"
  },
  "working": [
   "Bea",
@@ -99,6 +99,6 @@
   "Dee",
   "Eve"
  ],
- "written": 1797103333.2,
- "written_at": "2026-12-12 19:22:13 UTC"
+ "written": 1797103334.2,
+ "written_at": "2026-12-12 19:22:14 UTC"
 }
