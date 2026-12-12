@@ -2857,6 +2857,14 @@
       "surface": [
         "store"
       ]
+    },
+    {
+      "id": "next-1",
+      "module": "store",
+      "title": "Next",
+      "surface": [
+        "store"
+      ]
     }
   ]
 }
