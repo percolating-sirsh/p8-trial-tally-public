@@ -4,8 +4,8 @@
    "agent": "Ada",
    "card": "7-first-cards",
    "claimed": 1797101781.782,
-   "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.0,
+   "last_sign_minutes_ago": 0.1,
+   "minutes_in_hand": 0.1,
    "minutes_left": null,
    "module": "project",
    "note": null,
@@ -21,8 +21,8 @@
    "agent": "Bob",
    "card": "join-budget-categories-report-store",
    "claimed": 1797101738.245,
-   "last_sign_minutes_ago": 0.7,
-   "minutes_in_hand": 0.7,
+   "last_sign_minutes_ago": 0.8,
+   "minutes_in_hand": 0.8,
    "minutes_left": null,
    "module": "app",
    "note": null,
@@ -35,22 +35,26 @@
    ]
   }
  ],
- "faults": [],
+ "faults": [
+  "fault line: the card build-store is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
+ ],
  "needs_unclaimed": {
   "count": 0,
   "oldest_minutes": null
  },
- "open_unheld": [],
+ "open_unheld": [
+  "build-store"
+ ],
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "d8ba38fd3627c7abe7e133d6cdfe1f25d62511e1",
-  "subject": "project: the trial user accepts the founding"
+  "commit": "cece35b3f1be396ef7441e312149a7fdb128936d",
+  "subject": "card: Build store"
  },
  "working": [
   "Ada",
   "Bob"
  ],
- "written": 1797101781.9,
- "written_at": "2026-12-12 18:56:21 UTC"
+ "written": 1797101785.4,
+ "written_at": "2026-12-12 18:56:25 UTC"
 }
