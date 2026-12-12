@@ -1433,6 +1433,14 @@
       "surface": [
         "categories"
       ]
+    },
+    {
+      "id": "budget-131",
+      "module": "budget",
+      "title": "Hold rule 131",
+      "surface": [
+        "budget"
+      ]
     }
   ]
 }
