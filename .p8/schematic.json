@@ -1065,6 +1065,14 @@
       "surface": [
         "categories"
       ]
+    },
+    {
+      "id": "budget-087",
+      "module": "budget",
+      "title": "Hold rule 87",
+      "surface": [
+        "budget"
+      ]
     }
   ]
 }
