@@ -1,23 +1,6 @@
 {
  "agents": [
   {
-   "agent": "Eve",
-   "card": "report-268",
-   "claimed": 1797103660.86,
-   "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.3,
-   "minutes_left": null,
-   "module": "report",
-   "note": null,
-   "of": null,
-   "reason": null,
-   "state": "working",
-   "step": null,
-   "surface": [
-    "report"
-   ]
-  },
-  {
    "agent": "Ada",
    "card": "contract-265",
    "minutes_ago": 0.5,
@@ -26,7 +9,7 @@
   {
    "agent": "Bea",
    "card": "store-265",
-   "minutes_ago": 0.1,
+   "minutes_ago": 0.2,
    "state": "finished"
   },
   {
@@ -44,6 +27,12 @@
   {
    "agent": "Dee",
    "card": "budget-267",
+   "minutes_ago": 0.1,
+   "state": "finished"
+  },
+  {
+   "agent": "Eve",
+   "card": "report-268",
    "minutes_ago": 0.0,
    "state": "finished"
   }
@@ -60,9 +49,7 @@
   "commit": "81935279f518b43fc6925395bdb11c07153eee64",
   "subject": "report: rule 268 is held"
  },
- "working": [
-  "Eve"
- ],
- "written": 1797103678.0,
- "written_at": "2026-12-12 19:27:57 UTC"
+ "working": [],
+ "written": 1797103678.6,
+ "written_at": "2026-12-12 19:27:58 UTC"
 }
