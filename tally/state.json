@@ -1,23 +1,6 @@
 {
  "agents": [
   {
-   "agent": "Cal",
-   "card": "categories-126",
-   "claimed": 1797102777.458,
-   "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.3,
-   "minutes_left": null,
-   "module": "categories",
-   "note": null,
-   "of": null,
-   "reason": null,
-   "state": "working",
-   "step": null,
-   "surface": [
-    "categories"
-   ]
-  },
-  {
    "agent": "Ada",
    "card": "contract-121",
    "minutes_ago": 1.1,
@@ -26,13 +9,19 @@
   {
    "agent": "Bea",
    "card": "store-125",
-   "minutes_ago": 0.0,
+   "minutes_ago": 0.1,
    "state": "finished"
   },
   {
    "agent": "Bob",
    "card": "join-store-5",
    "minutes_ago": 1.0,
+   "state": "finished"
+  },
+  {
+   "agent": "Cal",
+   "card": "categories-126",
+   "minutes_ago": 0.0,
    "state": "finished"
   },
   {
@@ -60,9 +49,7 @@
   "commit": "188743150a6bd8d0b9ac8e10a87fe8d8d2355613",
   "subject": "categories: rule 126 is held"
  },
- "working": [
-  "Cal"
- ],
- "written": 1797102796.4,
+ "working": [],
+ "written": 1797102796.9,
  "written_at": "2026-12-12 19:13:16 UTC"
 }
