@@ -1881,6 +1881,14 @@
       "surface": [
         "report"
       ]
+    },
+    {
+      "id": "store-185",
+      "module": "store",
+      "title": "Hold rule 185",
+      "surface": [
+        "store"
+      ]
     }
   ]
 }
