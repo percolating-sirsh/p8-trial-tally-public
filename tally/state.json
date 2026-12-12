@@ -5,7 +5,7 @@
    "card": "categories-090",
    "claimed": 1797102539.451,
    "last_sign_minutes_ago": 0.2,
-   "minutes_in_hand": 0.2,
+   "minutes_in_hand": 0.3,
    "minutes_left": null,
    "module": "categories",
    "note": null,
@@ -22,7 +22,7 @@
    "card": "report-092",
    "claimed": 1797102539.475,
    "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.2,
+   "minutes_in_hand": 0.3,
    "minutes_left": null,
    "module": "report",
    "note": null,
@@ -68,13 +68,13 @@
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "1ffb352765aca6d5e08e1085acc0e8282ab9ca4e",
-  "subject": "report: rule 92 is held"
+  "commit": "afb0d3d8ea9b294b316365ba9647e3d4c0056cb6",
+  "subject": "categories: rule 90 is held"
  },
  "working": [
   "Cal",
   "Eve"
  ],
- "written": 1797102553.8,
- "written_at": "2026-12-12 19:09:13 UTC"
+ "written": 1797102554.8,
+ "written_at": "2026-12-12 19:09:14 UTC"
 }
