@@ -18,6 +18,23 @@
    ]
   },
   {
+   "agent": "Eve",
+   "card": "report-220",
+   "claimed": 1797103359.521,
+   "last_sign_minutes_ago": 0.0,
+   "minutes_in_hand": 0.0,
+   "minutes_left": null,
+   "module": "report",
+   "note": null,
+   "of": null,
+   "reason": null,
+   "state": "working",
+   "step": null,
+   "surface": [
+    "report"
+   ]
+  },
+  {
    "agent": "Ada",
    "card": "contract-217",
    "minutes_ago": 0.2,
@@ -40,17 +57,10 @@
    "card": "budget-215",
    "minutes_ago": 0.4,
    "state": "finished"
-  },
-  {
-   "agent": "Eve",
-   "card": "report-216",
-   "minutes_ago": 0.3,
-   "state": "finished"
   }
  ],
  "faults": [
   "fault line: the card budget-219 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
-  "fault line: the card report-220 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card store-217 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
  ],
  "needs_unclaimed": {
@@ -59,7 +69,6 @@
  },
  "open_unheld": [
   "budget-219",
-  "report-220",
   "store-217"
  ],
  "project": "tally",
@@ -69,8 +78,9 @@
   "subject": "card: Hold rule 220"
  },
  "working": [
-  "Cal"
+  "Cal",
+  "Eve"
  ],
- "written": 1797103359.7,
- "written_at": "2026-12-12 19:22:39 UTC"
+ "written": 1797103360.3,
+ "written_at": "2026-12-12 19:22:40 UTC"
 }
