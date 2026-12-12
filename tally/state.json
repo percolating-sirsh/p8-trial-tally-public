@@ -69,6 +69,23 @@
    ]
   },
   {
+   "agent": "Eve",
+   "card": "build-report",
+   "claimed": 1797101832.355,
+   "last_sign_minutes_ago": 0.0,
+   "minutes_in_hand": 0.0,
+   "minutes_left": null,
+   "module": "report",
+   "note": null,
+   "of": null,
+   "reason": null,
+   "state": "working",
+   "step": null,
+   "surface": [
+    "report"
+   ]
+  },
+  {
    "agent": "Bob",
    "card": "join-budget-categories-report-store",
    "claimed": 1797101738.245,
@@ -87,7 +104,6 @@
   }
  ],
  "faults": [
-  "fault line: the card build-report is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card build-store is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
  ],
  "needs_unclaimed": {
@@ -95,7 +111,6 @@
   "oldest_minutes": null
  },
  "open_unheld": [
-  "build-report",
   "build-store"
  ],
  "project": "tally",
@@ -109,8 +124,9 @@
   "Bob",
   "Cal",
   "Dee",
+  "Eve",
   "Fin"
  ],
- "written": 1797101833.8,
- "written_at": "2026-12-12 18:57:13 UTC"
+ "written": 1797101834.4,
+ "written_at": "2026-12-12 18:57:14 UTC"
 }
