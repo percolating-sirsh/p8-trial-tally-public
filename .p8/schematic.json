@@ -2713,6 +2713,14 @@
       "surface": [
         "report"
       ]
+    },
+    {
+      "id": "store-285",
+      "module": "store",
+      "title": "Hold rule 285",
+      "surface": [
+        "store"
+      ]
     }
   ]
 }
