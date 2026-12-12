@@ -1,6 +1,23 @@
 {
  "agents": [
   {
+   "agent": "Dee",
+   "card": "budget-239",
+   "claimed": 1797103468.963,
+   "last_sign_minutes_ago": 0.0,
+   "minutes_in_hand": 0.0,
+   "minutes_left": null,
+   "module": "budget",
+   "note": null,
+   "of": null,
+   "reason": null,
+   "state": "working",
+   "step": null,
+   "surface": [
+    "budget"
+   ]
+  },
+  {
    "agent": "Eve",
    "card": "report-240",
    "claimed": 1797103468.963,
@@ -40,16 +57,9 @@
    "card": "categories-234",
    "minutes_ago": 0.2,
    "state": "finished"
-  },
-  {
-   "agent": "Dee",
-   "card": "budget-235",
-   "minutes_ago": 0.2,
-   "state": "finished"
   }
  ],
  "faults": [
-  "fault line: the card budget-239 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card categories-238 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card store-237 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
  ],
@@ -58,7 +68,6 @@
   "oldest_minutes": null
  },
  "open_unheld": [
-  "budget-239",
   "categories-238",
   "store-237"
  ],
@@ -69,8 +78,9 @@
   "subject": "card: Hold rule 240"
  },
  "working": [
+  "Dee",
   "Eve"
  ],
- "written": 1797103469.1,
+ "written": 1797103469.9,
  "written_at": "2026-12-12 19:24:29 UTC"
 }
