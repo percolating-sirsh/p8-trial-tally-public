@@ -4,7 +4,7 @@
    "agent": "Dee",
    "card": "budget-043",
    "claimed": 1797102229.098,
-   "last_sign_minutes_ago": 0.1,
+   "last_sign_minutes_ago": 0.2,
    "minutes_in_hand": 0.2,
    "minutes_left": null,
    "module": "budget",
@@ -49,7 +49,7 @@
   {
    "agent": "Bob",
    "card": "join-store",
-   "minutes_ago": 2.0,
+   "minutes_ago": 2.1,
    "state": "finished"
   },
   {
@@ -61,7 +61,7 @@
   {
    "agent": "Fin",
    "card": "build-cli",
-   "minutes_ago": 6.4,
+   "minutes_ago": 6.5,
    "state": "finished"
   }
  ],
@@ -74,13 +74,13 @@
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "bbaf0cfb1c2076f49d017df184e073789fa3babd",
-  "subject": "categories: rule 42 is held"
+  "commit": "af5e5151a6bd23a6d5f751cbc334e3f98d9ae71b",
+  "subject": "budget: rule 43 is held"
  },
  "working": [
   "Cal",
   "Dee"
  ],
- "written": 1797102240.7,
- "written_at": "2026-12-12 19:04:00 UTC"
+ "written": 1797102241.8,
+ "written_at": "2026-12-12 19:04:01 UTC"
 }
