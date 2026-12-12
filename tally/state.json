@@ -37,19 +37,23 @@
    "state": "finished"
   }
  ],
- "faults": [],
+ "faults": [
+  "fault line: the card store-269 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
+ ],
  "needs_unclaimed": {
   "count": 0,
   "oldest_minutes": null
  },
- "open_unheld": [],
+ "open_unheld": [
+  "store-269"
+ ],
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "81935279f518b43fc6925395bdb11c07153eee64",
-  "subject": "report: rule 268 is held"
+  "commit": "e5b7a6043d8a01796951405b0c3116de32bd23db",
+  "subject": "card: Hold rule 269"
  },
  "working": [],
- "written": 1797103678.6,
- "written_at": "2026-12-12 19:27:58 UTC"
+ "written": 1797103679.9,
+ "written_at": "2026-12-12 19:27:59 UTC"
 }
