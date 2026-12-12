@@ -2353,6 +2353,14 @@
       "surface": [
         "contracts"
       ]
+    },
+    {
+      "id": "store-241",
+      "module": "store",
+      "title": "Hold rule 241",
+      "surface": [
+        "store"
+      ]
     }
   ]
 }
