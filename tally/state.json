@@ -68,13 +68,13 @@
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "3030b58f84e4d8ba1f3495329f6ef10132573147",
-  "subject": "report: rule 248 is held"
+  "commit": "5a44d5a7b90579d1a05508d42be96c35688ace7b",
+  "subject": "categories: rule 246 is held"
  },
  "working": [
   "Cal",
   "Eve"
  ],
- "written": 1797103550.9,
- "written_at": "2026-12-12 19:25:50 UTC"
+ "written": 1797103551.9,
+ "written_at": "2026-12-12 19:25:51 UTC"
 }
