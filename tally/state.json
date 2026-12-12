@@ -9,7 +9,7 @@
   {
    "agent": "Bea",
    "card": "store-237",
-   "minutes_ago": 0.0,
+   "minutes_ago": 0.1,
    "state": "finished"
   },
   {
@@ -37,19 +37,23 @@
    "state": "finished"
   }
  ],
- "faults": [],
+ "faults": [
+  "fault line: the card contract-241 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
+ ],
  "needs_unclaimed": {
   "count": 0,
   "oldest_minutes": null
  },
- "open_unheld": [],
+ "open_unheld": [
+  "contract-241"
+ ],
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "12005e459ff8d6dc6551719222bf3d68cc55269b",
-  "subject": "categories: rule 238 is held"
+  "commit": "1466ea45f1012df814f41e552178c538d9e987d3",
+  "subject": "card: Say more in the store contract"
  },
  "working": [],
- "written": 1797103483.9,
- "written_at": "2026-12-12 19:24:43 UTC"
+ "written": 1797103485.0,
+ "written_at": "2026-12-12 19:24:44 UTC"
 }
