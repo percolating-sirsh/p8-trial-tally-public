@@ -27,7 +27,7 @@
   {
    "agent": "Dee",
    "card": "budget-211",
-   "minutes_ago": 0.0,
+   "minutes_ago": 0.1,
    "state": "finished"
   },
   {
@@ -37,19 +37,23 @@
    "state": "finished"
   }
  ],
- "faults": [],
+ "faults": [
+  "fault line: the card store-213 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
+ ],
  "needs_unclaimed": {
   "count": 0,
   "oldest_minutes": null
  },
- "open_unheld": [],
+ "open_unheld": [
+  "store-213"
+ ],
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "74bf5e09eb68a5ece2fd655899a3841d842bc365",
-  "subject": "report: rule 212 is held"
+  "commit": "d5ac7f5b350492a665eae6095a0470b384b8b985",
+  "subject": "card: Hold rule 213"
  },
  "working": [],
- "written": 1797103319.9,
- "written_at": "2026-12-12 19:21:59 UTC"
+ "written": 1797103321.1,
+ "written_at": "2026-12-12 19:22:01 UTC"
 }
