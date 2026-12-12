@@ -20,7 +20,7 @@
   {
    "agent": "Ada",
    "card": "contract-265",
-   "minutes_ago": 0.8,
+   "minutes_ago": 0.9,
    "state": "finished"
   },
   {
@@ -38,7 +38,7 @@
   {
    "agent": "Dee",
    "card": "budget-271",
-   "minutes_ago": 0.0,
+   "minutes_ago": 0.1,
    "state": "finished"
   },
   {
@@ -63,6 +63,6 @@
  "working": [
   "Cal"
  ],
- "written": 1797103699.6,
- "written_at": "2026-12-12 19:28:19 UTC"
+ "written": 1797103700.2,
+ "written_at": "2026-12-12 19:28:20 UTC"
 }
