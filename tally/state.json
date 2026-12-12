@@ -35,26 +35,15 @@
    ]
   },
   {
-   "agent": "Bea",
-   "card": "store-117",
-   "claimed": 1797102702.331,
-   "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.2,
-   "minutes_left": null,
-   "module": "store",
-   "note": null,
-   "of": null,
-   "reason": null,
-   "state": "working",
-   "step": null,
-   "surface": [
-    "store"
-   ]
-  },
-  {
    "agent": "Ada",
    "card": "contract-097",
    "minutes_ago": 2.1,
+   "state": "finished"
+  },
+  {
+   "agent": "Bea",
+   "card": "store-117",
+   "minutes_ago": 0.0,
    "state": "finished"
   },
   {
@@ -83,10 +72,9 @@
   "subject": "categories: rule 118 is held"
  },
  "working": [
-  "Bea",
   "Cal",
   "Dee"
  ],
- "written": 1797102713.9,
- "written_at": "2026-12-12 19:11:53 UTC"
+ "written": 1797102714.5,
+ "written_at": "2026-12-12 19:11:54 UTC"
 }
