@@ -35,26 +35,15 @@
    ]
   },
   {
-   "agent": "Bea",
-   "card": "store-101",
-   "claimed": 1797102622.225,
-   "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.2,
-   "minutes_left": null,
-   "module": "store",
-   "note": null,
-   "of": null,
-   "reason": null,
-   "state": "working",
-   "step": null,
-   "surface": [
-    "store"
-   ]
-  },
-  {
    "agent": "Ada",
    "card": "contract-097",
    "minutes_ago": 0.7,
+   "state": "finished"
+  },
+  {
+   "agent": "Bea",
+   "card": "store-101",
+   "minutes_ago": 0.0,
    "state": "finished"
   },
   {
@@ -83,10 +72,9 @@
   "subject": "budget: rule 103 is held"
  },
  "working": [
-  "Bea",
   "Dee",
   "Eve"
  ],
- "written": 1797102631.9,
- "written_at": "2026-12-12 19:10:31 UTC"
+ "written": 1797102632.4,
+ "written_at": "2026-12-12 19:10:32 UTC"
 }
