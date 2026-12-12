@@ -2305,6 +2305,14 @@
       "surface": [
         "budget"
       ]
+    },
+    {
+      "id": "report-236",
+      "module": "report",
+      "title": "Hold rule 236",
+      "surface": [
+        "report"
+      ]
     }
   ]
 }
