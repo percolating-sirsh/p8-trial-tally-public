@@ -39,13 +39,14 @@
   {
    "agent": "Fin",
    "card": "build-cli",
-   "minutes_ago": 9.8,
+   "minutes_ago": 9.9,
    "state": "finished"
   }
  ],
  "faults": [
   "fault line: the card budget-075 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card categories-074 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
+  "fault line: the card report-076 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card store-073 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
  ],
  "needs_unclaimed": {
@@ -55,15 +56,16 @@
  "open_unheld": [
   "budget-075",
   "categories-074",
+  "report-076",
   "store-073"
  ],
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "747de81b7de568e91781fbe5047a639edc787119",
-  "subject": "card: Hold rule 75"
+  "commit": "6f56372f31a3364c33fae96387fa5787ace976d1",
+  "subject": "card: Hold rule 76"
  },
  "working": [],
- "written": 1797102444.7,
- "written_at": "2026-12-12 19:07:24 UTC"
+ "written": 1797102445.8,
+ "written_at": "2026-12-12 19:07:25 UTC"
 }
