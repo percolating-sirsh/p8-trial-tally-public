@@ -38,7 +38,7 @@
    "agent": "Eve",
    "card": "report-020",
    "claimed": 1797102044.647,
-   "last_sign_minutes_ago": 0.0,
+   "last_sign_minutes_ago": 0.1,
    "minutes_in_hand": 0.1,
    "minutes_left": null,
    "module": "report",
@@ -55,7 +55,7 @@
    "agent": "Bea",
    "card": "store-017",
    "claimed": 1797102044.657,
-   "last_sign_minutes_ago": 0.1,
+   "last_sign_minutes_ago": 0.0,
    "minutes_in_hand": 0.1,
    "minutes_left": null,
    "module": "store",
@@ -96,8 +96,8 @@
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "4c0f0dea24b592d1ebaef5ac0bcdc2b5f6de4845",
-  "subject": "card: Hold rule 20"
+  "commit": "f21e56e5860378d88290b67082702f8157c35fb6",
+  "subject": "report: rule 20 is held"
  },
  "working": [
   "Bea",
@@ -105,6 +105,6 @@
   "Dee",
   "Eve"
  ],
- "written": 1797102049.7,
- "written_at": "2026-12-12 19:00:49 UTC"
+ "written": 1797102050.4,
+ "written_at": "2026-12-12 19:00:50 UTC"
 }
