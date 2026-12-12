@@ -1,23 +1,6 @@
 {
  "agents": [
   {
-   "agent": "Dee",
-   "card": "budget-103",
-   "claimed": 1797102622.224,
-   "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.2,
-   "minutes_left": null,
-   "module": "budget",
-   "note": null,
-   "of": null,
-   "reason": null,
-   "state": "working",
-   "step": null,
-   "surface": [
-    "budget"
-   ]
-  },
-  {
    "agent": "Eve",
    "card": "report-104",
    "claimed": 1797102622.231,
@@ -57,6 +40,12 @@
    "card": "categories-102",
    "minutes_ago": 0.1,
    "state": "finished"
+  },
+  {
+   "agent": "Dee",
+   "card": "budget-103",
+   "minutes_ago": 0.0,
+   "state": "finished"
   }
  ],
  "faults": [],
@@ -72,9 +61,8 @@
   "subject": "report: rule 104 is held"
  },
  "working": [
-  "Dee",
   "Eve"
  ],
- "written": 1797102634.1,
+ "written": 1797102634.6,
  "written_at": "2026-12-12 19:10:34 UTC"
 }
