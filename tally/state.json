@@ -21,7 +21,7 @@
   {
    "agent": "Cal",
    "card": "categories-198",
-   "minutes_ago": 0.0,
+   "minutes_ago": 0.1,
    "state": "finished"
   },
   {
@@ -50,6 +50,6 @@
   "subject": "budget: rule 199 is held"
  },
  "working": [],
- "written": 1797103237.7,
- "written_at": "2026-12-12 19:20:37 UTC"
+ "written": 1797103238.8,
+ "written_at": "2026-12-12 19:20:38 UTC"
 }
