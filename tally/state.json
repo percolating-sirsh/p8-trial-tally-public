@@ -54,7 +54,7 @@
   {
    "agent": "Ada",
    "card": "contract-121",
-   "minutes_ago": 0.5,
+   "minutes_ago": 0.6,
    "state": "finished"
   },
   {
@@ -87,6 +87,6 @@
   "Dee",
   "Eve"
  ],
- "written": 1797102760.6,
- "written_at": "2026-12-12 19:12:40 UTC"
+ "written": 1797102761.4,
+ "written_at": "2026-12-12 19:12:41 UTC"
 }
