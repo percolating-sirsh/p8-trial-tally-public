@@ -37,7 +37,7 @@
   {
    "agent": "Ada",
    "card": "contract-193",
-   "minutes_ago": 0.3,
+   "minutes_ago": 0.4,
    "state": "finished"
   },
   {
@@ -49,7 +49,7 @@
   {
    "agent": "Bob",
    "card": "join-store-8",
-   "minutes_ago": 0.2,
+   "minutes_ago": 0.3,
    "state": "finished"
   },
   {
@@ -68,13 +68,13 @@
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "4f3823ab0bf8473893883f571618becbcb0606ec",
-  "subject": "budget: rule 195 is held"
+  "commit": "d041eb7927c0911670ff64a8dd980042b4d73d1d",
+  "subject": "categories: rule 194 is held"
  },
  "working": [
   "Cal",
   "Dee"
  ],
- "written": 1797103215.1,
- "written_at": "2026-12-12 19:20:15 UTC"
+ "written": 1797103216.0,
+ "written_at": "2026-12-12 19:20:16 UTC"
 }
