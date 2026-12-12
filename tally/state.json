@@ -4,8 +4,8 @@
    "agent": "Ada",
    "card": "7-first-cards",
    "claimed": 1797101781.782,
-   "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 1.9,
+   "last_sign_minutes_ago": 0.1,
+   "minutes_in_hand": 2.0,
    "minutes_left": null,
    "module": "project",
    "note": null,
@@ -20,19 +20,19 @@
   {
    "agent": "Bea",
    "card": "build-store",
-   "minutes_ago": 0.7,
+   "minutes_ago": 0.8,
    "state": "finished"
   },
   {
    "agent": "Bob",
    "card": "join-budget-categories-report-store",
-   "minutes_ago": 0.1,
+   "minutes_ago": 0.2,
    "state": "finished"
   },
   {
    "agent": "Cal",
    "card": "build-categories",
-   "minutes_ago": 0.8,
+   "minutes_ago": 0.9,
    "state": "finished"
   },
   {
@@ -44,13 +44,13 @@
   {
    "agent": "Eve",
    "card": "build-report",
-   "minutes_ago": 0.8,
+   "minutes_ago": 0.9,
    "state": "finished"
   },
   {
    "agent": "Fin",
    "card": "build-cli",
-   "minutes_ago": 0.7,
+   "minutes_ago": 0.8,
    "state": "finished"
   }
  ],
@@ -69,6 +69,6 @@
  "working": [
   "Ada"
  ],
- "written": 1797101898.1,
- "written_at": "2026-12-12 18:58:18 UTC"
+ "written": 1797101901.8,
+ "written_at": "2026-12-12 18:58:21 UTC"
 }
