@@ -2585,6 +2585,14 @@
       "surface": [
         "report"
       ]
+    },
+    {
+      "id": "store-269",
+      "module": "store",
+      "title": "Hold rule 269",
+      "surface": [
+        "store"
+      ]
     }
   ]
 }
