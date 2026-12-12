@@ -2,7 +2,7 @@
  "id": "contract-241",
  "module": "contracts",
  "owner": "Ada",
- "status": "doing",
+ "status": "done",
  "surface": [
   "contracts"
  ],
