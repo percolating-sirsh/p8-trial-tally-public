@@ -43,7 +43,7 @@
   {
    "agent": "Bob",
    "card": "join-store-10",
-   "minutes_ago": 1.5,
+   "minutes_ago": 1.6,
    "state": "finished"
   },
   {
@@ -68,13 +68,13 @@
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "396c490a3f13a3ecdb756975cee8a1bb7391ffb1",
-  "subject": "store: rule 253 is held"
+  "commit": "1d9ee1561bb9794e6fe70529326ae37244e35bb8",
+  "subject": "budget: rule 255 is held"
  },
  "working": [
   "Bea",
   "Dee"
  ],
- "written": 1797103590.1,
- "written_at": "2026-12-12 19:26:30 UTC"
+ "written": 1797103591.0,
+ "written_at": "2026-12-12 19:26:31 UTC"
 }
