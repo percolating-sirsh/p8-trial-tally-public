@@ -35,26 +35,15 @@
    ]
   },
   {
-   "agent": "Bea",
-   "card": "store-001",
-   "claimed": 1797101944.446,
-   "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.2,
-   "minutes_left": null,
-   "module": "store",
-   "note": null,
-   "of": null,
-   "reason": null,
-   "state": "working",
-   "step": null,
-   "surface": [
-    "store"
-   ]
-  },
-  {
    "agent": "Ada",
    "card": "7-first-cards",
    "minutes_ago": 0.9,
+   "state": "finished"
+  },
+  {
+   "agent": "Bea",
+   "card": "store-001",
+   "minutes_ago": 0.0,
    "state": "finished"
   },
   {
@@ -66,7 +55,7 @@
   {
    "agent": "Eve",
    "card": "report-004",
-   "minutes_ago": 0.0,
+   "minutes_ago": 0.1,
    "state": "finished"
   },
   {
@@ -89,10 +78,9 @@
   "subject": "budget: rule 3 is held"
  },
  "working": [
-  "Bea",
   "Cal",
   "Dee"
  ],
- "written": 1797101956.7,
- "written_at": "2026-12-12 18:59:16 UTC"
+ "written": 1797101957.3,
+ "written_at": "2026-12-12 18:59:17 UTC"
 }
