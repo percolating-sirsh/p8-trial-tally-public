@@ -9,7 +9,7 @@
   {
    "agent": "Bea",
    "card": "store-217",
-   "minutes_ago": 0.1,
+   "minutes_ago": 0.2,
    "state": "finished"
   },
   {
@@ -21,7 +21,7 @@
   {
    "agent": "Cal",
    "card": "categories-218",
-   "minutes_ago": 0.2,
+   "minutes_ago": 0.3,
    "state": "finished"
   },
   {
@@ -38,6 +38,7 @@
   }
  ],
  "faults": [
+  "fault line: the card categories-222 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card store-221 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
  ],
  "needs_unclaimed": {
@@ -45,15 +46,16 @@
   "oldest_minutes": null
  },
  "open_unheld": [
+  "categories-222",
   "store-221"
  ],
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "4132d86507906eb4d45dd322f43ba92cb984a71b",
-  "subject": "card: Hold rule 221"
+  "commit": "22a579c1f4d7c66f10d02aa0ce36572763a283bd",
+  "subject": "card: Hold rule 222"
  },
  "working": [],
- "written": 1797103382.2,
- "written_at": "2026-12-12 19:23:02 UTC"
+ "written": 1797103383.5,
+ "written_at": "2026-12-12 19:23:03 UTC"
 }
