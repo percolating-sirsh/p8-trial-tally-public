@@ -3,19 +3,8 @@
   {
    "agent": "Ada",
    "card": "contract-217",
-   "claimed": 1797103343.6,
-   "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.1,
-   "minutes_left": null,
-   "module": "contracts",
-   "note": null,
-   "of": null,
-   "reason": null,
-   "state": "working",
-   "step": null,
-   "surface": [
-    "contracts"
-   ]
+   "minutes_ago": 0.0,
+   "state": "finished"
   },
   {
    "agent": "Bea",
@@ -44,7 +33,7 @@
   {
    "agent": "Eve",
    "card": "report-216",
-   "minutes_ago": 0.1,
+   "minutes_ago": 0.2,
    "state": "finished"
   }
  ],
@@ -64,9 +53,7 @@
   "commit": "2f854e51101a11977bf47ac5003c5b416429d400",
   "subject": "contracts: the store contract is at revision 54"
  },
- "working": [
-  "Ada"
- ],
- "written": 1797103348.2,
+ "working": [],
+ "written": 1797103348.7,
  "written_at": "2026-12-12 19:22:28 UTC"
 }
