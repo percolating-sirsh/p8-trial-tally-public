@@ -4,7 +4,7 @@
    "agent": "Dee",
    "card": "budget-075",
    "claimed": 1797102446.881,
-   "last_sign_minutes_ago": 0.1,
+   "last_sign_minutes_ago": 0.0,
    "minutes_in_hand": 0.1,
    "minutes_left": null,
    "module": "budget",
@@ -54,13 +54,13 @@
   {
    "agent": "Ada",
    "card": "contract-073",
-   "minutes_ago": 0.2,
+   "minutes_ago": 0.3,
    "state": "finished"
   },
   {
    "agent": "Bob",
    "card": "join-store-3",
-   "minutes_ago": 0.1,
+   "minutes_ago": 0.2,
    "state": "finished"
   },
   {
@@ -89,14 +89,14 @@
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "6f56372f31a3364c33fae96387fa5787ace976d1",
-  "subject": "card: Hold rule 76"
+  "commit": "a44cfca07a9f61f6dd5c1c94b04d5e377b62f7cd",
+  "subject": "categories: rule 74 is held"
  },
  "working": [
   "Bea",
   "Cal",
   "Dee"
  ],
- "written": 1797102450.0,
- "written_at": "2026-12-12 19:07:29 UTC"
+ "written": 1797102450.7,
+ "written_at": "2026-12-12 19:07:30 UTC"
 }
