@@ -3,7 +3,7 @@
   {
    "agent": "Ada",
    "card": "contract-169",
-   "minutes_ago": 1.2,
+   "minutes_ago": 1.3,
    "state": "finished"
   },
   {
@@ -15,7 +15,7 @@
   {
    "agent": "Bob",
    "card": "join-store-7",
-   "minutes_ago": 1.1,
+   "minutes_ago": 1.2,
    "state": "finished"
   },
   {
@@ -33,7 +33,7 @@
   {
    "agent": "Eve",
    "card": "report-180",
-   "minutes_ago": 0.1,
+   "minutes_ago": 0.2,
    "state": "finished"
   }
  ],
@@ -50,6 +50,6 @@
   "subject": "budget: rule 179 is held"
  },
  "working": [],
- "written": 1797103127.7,
- "written_at": "2026-12-12 19:18:47 UTC"
+ "written": 1797103128.7,
+ "written_at": "2026-12-12 19:18:48 UTC"
 }
