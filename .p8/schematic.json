@@ -409,6 +409,14 @@
       "surface": [
         "budget"
       ]
+    },
+    {
+      "id": "report-008",
+      "module": "report",
+      "title": "Hold rule 8",
+      "surface": [
+        "report"
+      ]
     }
   ]
 }
