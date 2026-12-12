@@ -18,6 +18,23 @@
    ]
   },
   {
+   "agent": "Cal",
+   "card": "categories-050",
+   "claimed": 1797102286.19,
+   "last_sign_minutes_ago": 0.0,
+   "minutes_in_hand": 0.0,
+   "minutes_left": null,
+   "module": "categories",
+   "note": null,
+   "of": null,
+   "reason": null,
+   "state": "working",
+   "step": null,
+   "surface": [
+    "categories"
+   ]
+  },
+  {
    "agent": "Ada",
    "card": "contract-049",
    "minutes_ago": 0.2,
@@ -26,19 +43,13 @@
   {
    "agent": "Bea",
    "card": "store-045",
-   "minutes_ago": 0.3,
+   "minutes_ago": 0.4,
    "state": "finished"
   },
   {
    "agent": "Bob",
    "card": "join-store-2",
    "minutes_ago": 0.1,
-   "state": "finished"
-  },
-  {
-   "agent": "Cal",
-   "card": "categories-046",
-   "minutes_ago": 0.4,
    "state": "finished"
   },
   {
@@ -55,7 +66,6 @@
   }
  ],
  "faults": [
-  "fault line: the card categories-050 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card report-052 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card store-049 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
  ],
@@ -64,7 +74,6 @@
   "oldest_minutes": null
  },
  "open_unheld": [
-  "categories-050",
   "report-052",
   "store-049"
  ],
@@ -75,8 +84,9 @@
   "subject": "card: Hold rule 52"
  },
  "working": [
+  "Cal",
   "Dee"
  ],
- "written": 1797102286.4,
- "written_at": "2026-12-12 19:04:46 UTC"
+ "written": 1797102287.3,
+ "written_at": "2026-12-12 19:04:47 UTC"
 }
