@@ -737,6 +737,14 @@
       "surface": [
         "budget"
       ]
+    },
+    {
+      "id": "report-048",
+      "module": "report",
+      "title": "Hold rule 48",
+      "surface": [
+        "report"
+      ]
     }
   ]
 }
