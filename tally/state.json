@@ -9,7 +9,7 @@
   {
    "agent": "Bea",
    "card": "store-297",
-   "minutes_ago": 0.1,
+   "minutes_ago": 0.2,
    "state": "finished"
   },
   {
@@ -27,7 +27,7 @@
   {
    "agent": "Dee",
    "card": "budget-299",
-   "minutes_ago": 0.0,
+   "minutes_ago": 0.1,
    "state": "finished"
   },
   {
@@ -46,10 +46,10 @@
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "6f6a62fdf6fd5bf46a2f129ef745daf9b655384a",
+  "commit": "3de03d63f3fe6da1d633712d3e2e759e2c2c5ac7",
   "subject": "budget: rule 299 is held"
  },
  "working": [],
- "written": 1797103884.7,
- "written_at": "2026-12-12 19:31:24 UTC"
+ "written": 1797103886.0,
+ "written_at": "2026-12-12 19:31:26 UTC"
 }
