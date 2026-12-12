@@ -4,7 +4,7 @@
    "agent": "Dee",
    "card": "budget-263",
    "claimed": 1797103625.692,
-   "last_sign_minutes_ago": 0.0,
+   "last_sign_minutes_ago": 0.1,
    "minutes_in_hand": 0.1,
    "minutes_left": null,
    "module": "budget",
@@ -90,8 +90,8 @@
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "4d1eab1e0f4023ad79d54c7f591c3fca6ad55d7b",
-  "subject": "store: rule 261 is held"
+  "commit": "5d29df19f5502ae73858863d2a3ac88e08074339",
+  "subject": "categories: rule 262 is held"
  },
  "working": [
   "Bea",
@@ -99,6 +99,6 @@
   "Dee",
   "Eve"
  ],
- "written": 1797103632.7,
- "written_at": "2026-12-12 19:27:12 UTC"
+ "written": 1797103633.9,
+ "written_at": "2026-12-12 19:27:13 UTC"
 }
