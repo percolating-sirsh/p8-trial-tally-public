@@ -33,7 +33,7 @@
   {
    "agent": "Eve",
    "card": "report-100",
-   "minutes_ago": 0.0,
+   "minutes_ago": 0.1,
    "state": "finished"
   }
  ],
@@ -46,10 +46,10 @@
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "a8c071cf77a4200089fce718ef9bf28ed4bbe797",
+  "commit": "08b8f5e96d51da4309b0b694ea878e31cd3599bb",
   "subject": "report: rule 100 is held"
  },
  "working": [],
- "written": 1797102615.4,
- "written_at": "2026-12-12 19:10:15 UTC"
+ "written": 1797102616.5,
+ "written_at": "2026-12-12 19:10:16 UTC"
 }
