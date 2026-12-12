@@ -37,7 +37,7 @@
   {
    "agent": "Ada",
    "card": "7-first-cards",
-   "minutes_ago": 1.8,
+   "minutes_ago": 1.9,
    "state": "finished"
   },
   {
@@ -61,7 +61,7 @@
   {
    "agent": "Fin",
    "card": "build-cli",
-   "minutes_ago": 2.6,
+   "minutes_ago": 2.7,
    "state": "finished"
   }
  ],
@@ -74,13 +74,13 @@
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "34261f105768b7522982ad2727d6706b6b59f0fc",
-  "subject": "categories: rule 10 is held"
+  "commit": "80e490d37d084c014799a686d7e18e2c03cb85ec",
+  "subject": "store: rule 9 is held"
  },
  "working": [
   "Bea",
   "Cal"
  ],
- "written": 1797102012.8,
- "written_at": "2026-12-12 19:00:12 UTC"
+ "written": 1797102013.9,
+ "written_at": "2026-12-12 19:00:13 UTC"
 }
