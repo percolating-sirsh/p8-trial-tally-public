@@ -35,23 +35,6 @@
    ]
   },
   {
-   "agent": "Cal",
-   "card": "build-categories",
-   "claimed": 1797101832.355,
-   "last_sign_minutes_ago": 0.1,
-   "minutes_in_hand": 0.3,
-   "minutes_left": null,
-   "module": "categories",
-   "note": null,
-   "of": null,
-   "reason": null,
-   "state": "working",
-   "step": null,
-   "surface": [
-    "categories"
-   ]
-  },
-  {
    "agent": "Fin",
    "card": "build-cli",
    "claimed": 1797101832.333,
@@ -72,7 +55,7 @@
    "agent": "Eve",
    "card": "build-report",
    "claimed": 1797101832.355,
-   "last_sign_minutes_ago": 0.0,
+   "last_sign_minutes_ago": 0.1,
    "minutes_in_hand": 0.3,
    "minutes_left": null,
    "module": "report",
@@ -118,6 +101,12 @@
    "surface": [
     "app"
    ]
+  },
+  {
+   "agent": "Cal",
+   "card": "build-categories",
+   "minutes_ago": 0.0,
+   "state": "finished"
   }
  ],
  "faults": [],
@@ -136,11 +125,10 @@
   "Ada",
   "Bea",
   "Bob",
-  "Cal",
   "Dee",
   "Eve",
   "Fin"
  ],
- "written": 1797101847.8,
- "written_at": "2026-12-12 18:57:27 UTC"
+ "written": 1797101848.2,
+ "written_at": "2026-12-12 18:57:28 UTC"
 }
