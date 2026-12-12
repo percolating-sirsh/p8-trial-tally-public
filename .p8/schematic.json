@@ -5,6 +5,71 @@
   "status": "draft, not signed off",
   "modules": [
     {
+      "id": "store",
+      "name": "Store",
+      "layer": "domain",
+      "tier": null,
+      "prefix": "STO",
+      "table": null,
+      "homes": [
+        "tally/store/_impl",
+        "tests/store"
+      ],
+      "files": []
+    },
+    {
+      "id": "categories",
+      "name": "Categories",
+      "layer": "domain",
+      "tier": null,
+      "prefix": "CAT",
+      "table": null,
+      "homes": [
+        "tally/categories/_impl",
+        "tests/categories"
+      ],
+      "files": []
+    },
+    {
+      "id": "budget",
+      "name": "Budget",
+      "layer": "domain",
+      "tier": null,
+      "prefix": "BUD",
+      "table": null,
+      "homes": [
+        "tally/budget/_impl",
+        "tests/budget"
+      ],
+      "files": []
+    },
+    {
+      "id": "report",
+      "name": "Report",
+      "layer": "domain",
+      "tier": null,
+      "prefix": "REP",
+      "table": null,
+      "homes": [
+        "tally/report/_impl",
+        "tests/report"
+      ],
+      "files": []
+    },
+    {
+      "id": "cli",
+      "name": "Cli",
+      "layer": "domain",
+      "tier": null,
+      "prefix": "CLI",
+      "table": null,
+      "homes": [
+        "tally/cli/_impl",
+        "tests/cli"
+      ],
+      "files": []
+    },
+    {
       "id": "contracts",
       "name": "Contracts",
       "layer": "group",
@@ -15,6 +80,21 @@
         "fakes"
       ],
       "files": [
+        "tally/store/__init__.py",
+        "tally/store/interface.py",
+        "tally/categories/__init__.py",
+        "tally/categories/interface.py",
+        "tally/budget/__init__.py",
+        "tally/budget/interface.py",
+        "tally/report/__init__.py",
+        "tally/report/interface.py",
+        "tally/cli/__init__.py",
+        "tally/cli/interface.py",
+        "tests/store/test_contract.py",
+        "tests/categories/test_contract.py",
+        "tests/budget/test_contract.py",
+        "tests/report/test_contract.py",
+        "tests/cli/test_contract.py",
         "tests/__init__.py",
         "tests/util.py"
       ]
@@ -51,7 +131,40 @@
       ]
     }
   ],
-  "arrows": [],
+  "arrows": [
+    [
+      "budget",
+      "store"
+    ],
+    [
+      "report",
+      "store"
+    ],
+    [
+      "report",
+      "categories"
+    ],
+    [
+      "report",
+      "budget"
+    ],
+    [
+      "cli",
+      "store"
+    ],
+    [
+      "cli",
+      "categories"
+    ],
+    [
+      "cli",
+      "budget"
+    ],
+    [
+      "cli",
+      "report"
+    ]
+  ],
   "cards": [
     {
       "id": "1-brief",
@@ -138,7 +251,12 @@
       "module": "project",
       "title": "Write the hard contracts: an interface, a fake and a contract test for each module",
       "surface": [
-        "contracts"
+        "contracts",
+        "store",
+        "categories",
+        "budget",
+        "report",
+        "cli"
       ],
       "do": [
         "p8 claim 5-interfaces --agent <you>",
