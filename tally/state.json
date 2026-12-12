@@ -52,26 +52,15 @@
    ]
   },
   {
-   "agent": "Bea",
-   "card": "store-293",
-   "claimed": 1797103843.62,
-   "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.1,
-   "minutes_left": null,
-   "module": "store",
-   "note": null,
-   "of": null,
-   "reason": null,
-   "state": "working",
-   "step": null,
-   "surface": [
-    "store"
-   ]
-  },
-  {
    "agent": "Ada",
    "card": "contract-289",
    "minutes_ago": 0.7,
+   "state": "finished"
+  },
+  {
+   "agent": "Bea",
+   "card": "store-293",
+   "minutes_ago": 0.0,
    "state": "finished"
   },
   {
@@ -94,11 +83,10 @@
   "subject": "report: rule 296 is held"
  },
  "working": [
-  "Bea",
   "Cal",
   "Dee",
   "Eve"
  ],
- "written": 1797103851.9,
- "written_at": "2026-12-12 19:30:51 UTC"
+ "written": 1797103852.6,
+ "written_at": "2026-12-12 19:30:52 UTC"
 }
