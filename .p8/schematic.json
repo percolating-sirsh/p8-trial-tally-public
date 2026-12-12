@@ -353,6 +353,14 @@
       "surface": [
         "cli"
       ]
+    },
+    {
+      "id": "store-001",
+      "module": "store",
+      "title": "Hold rule 1",
+      "surface": [
+        "store"
+      ]
     }
   ]
 }
