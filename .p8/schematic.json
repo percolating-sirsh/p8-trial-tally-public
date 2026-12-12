@@ -753,6 +753,14 @@
       "surface": [
         "contracts"
       ]
+    },
+    {
+      "id": "store-049",
+      "module": "store",
+      "title": "Hold rule 49",
+      "surface": [
+        "store"
+      ]
     }
   ]
 }
