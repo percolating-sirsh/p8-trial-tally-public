@@ -40,6 +40,7 @@
  "faults": [
   "fault line: the card budget-159 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card categories-158 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
+  "fault line: the card report-160 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card store-157 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
  ],
  "needs_unclaimed": {
@@ -49,15 +50,16 @@
  "open_unheld": [
   "budget-159",
   "categories-158",
+  "report-160",
   "store-157"
  ],
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "58fe17186bb575c824231fbb89c3c95bb682af80",
-  "subject": "card: Hold rule 159"
+  "commit": "a8611908424f5915f87d43f9ed40fc735f6fb38e",
+  "subject": "card: Hold rule 160"
  },
  "working": [],
- "written": 1797102972.3,
- "written_at": "2026-12-12 19:16:12 UTC"
+ "written": 1797102973.5,
+ "written_at": "2026-12-12 19:16:13 UTC"
 }
