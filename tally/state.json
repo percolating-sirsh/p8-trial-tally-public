@@ -55,7 +55,7 @@
    "agent": "Bea",
    "card": "store-177",
    "claimed": 1797103111.767,
-   "last_sign_minutes_ago": 0.1,
+   "last_sign_minutes_ago": 0.0,
    "minutes_in_hand": 0.1,
    "minutes_left": null,
    "module": "store",
@@ -71,13 +71,13 @@
   {
    "agent": "Ada",
    "card": "contract-169",
-   "minutes_ago": 1.0,
+   "minutes_ago": 1.1,
    "state": "finished"
   },
   {
    "agent": "Bob",
    "card": "join-store-7",
-   "minutes_ago": 0.9,
+   "minutes_ago": 1.0,
    "state": "finished"
   }
  ],
@@ -90,8 +90,8 @@
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "3cab9e93613c4a46a84e9e5b17ed5ff24467cfe9",
-  "subject": "card: Hold rule 180"
+  "commit": "0a539fd5ad856181ad618fdb26d05be299957dc0",
+  "subject": "report: rule 180 is held"
  },
  "working": [
   "Bea",
@@ -99,6 +99,6 @@
   "Dee",
   "Eve"
  ],
- "written": 1797103115.7,
- "written_at": "2026-12-12 19:18:35 UTC"
+ "written": 1797103116.6,
+ "written_at": "2026-12-12 19:18:36 UTC"
 }
