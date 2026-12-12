@@ -21,7 +21,7 @@
   {
    "agent": "Cal",
    "card": "categories-238",
-   "minutes_ago": 0.2,
+   "minutes_ago": 0.3,
    "state": "finished"
   },
   {
@@ -50,6 +50,6 @@
   "subject": "app: joined after contract revision 60"
  },
  "working": [],
- "written": 1797103498.4,
- "written_at": "2026-12-12 19:24:58 UTC"
+ "written": 1797103499.5,
+ "written_at": "2026-12-12 19:24:59 UTC"
 }
