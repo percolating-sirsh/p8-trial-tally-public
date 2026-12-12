@@ -27,7 +27,7 @@
   {
    "agent": "Dee",
    "card": "budget-183",
-   "minutes_ago": 0.0,
+   "minutes_ago": 0.1,
    "state": "finished"
   },
   {
@@ -37,19 +37,23 @@
    "state": "finished"
   }
  ],
- "faults": [],
+ "faults": [
+  "fault line: the card store-185 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
+ ],
  "needs_unclaimed": {
   "count": 0,
   "oldest_minutes": null
  },
- "open_unheld": [],
+ "open_unheld": [
+  "store-185"
+ ],
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "44058834c02d00683d14340aded1510e979059cf",
-  "subject": "report: rule 184 is held"
+  "commit": "792a68941035adf4cbdc37b08c11a3cb2c06a1fc",
+  "subject": "card: Hold rule 185"
  },
  "working": [],
- "written": 1797103150.1,
- "written_at": "2026-12-12 19:19:10 UTC"
+ "written": 1797103151.1,
+ "written_at": "2026-12-12 19:19:11 UTC"
 }
