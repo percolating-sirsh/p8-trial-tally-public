@@ -329,6 +329,14 @@
       "surface": [
         "categories"
       ]
+    },
+    {
+      "id": "build-budget",
+      "module": "budget",
+      "title": "Build budget",
+      "surface": [
+        "budget"
+      ]
     }
   ]
 }
