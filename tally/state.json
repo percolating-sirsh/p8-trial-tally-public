@@ -5,7 +5,7 @@
    "card": "categories-214",
    "claimed": 1797103326.051,
    "last_sign_minutes_ago": 0.1,
-   "minutes_in_hand": 0.1,
+   "minutes_in_hand": 0.2,
    "minutes_left": null,
    "module": "categories",
    "note": null,
@@ -22,7 +22,7 @@
    "card": "report-216",
    "claimed": 1797103326.074,
    "last_sign_minutes_ago": 0.1,
-   "minutes_in_hand": 0.1,
+   "minutes_in_hand": 0.2,
    "minutes_left": null,
    "module": "report",
    "note": null,
@@ -39,7 +39,7 @@
    "card": "store-213",
    "claimed": 1797103326.07,
    "last_sign_minutes_ago": 0.1,
-   "minutes_in_hand": 0.1,
+   "minutes_in_hand": 0.2,
    "minutes_left": null,
    "module": "store",
    "note": null,
@@ -87,6 +87,6 @@
   "Cal",
   "Eve"
  ],
- "written": 1797103334.7,
- "written_at": "2026-12-12 19:22:14 UTC"
+ "written": 1797103335.2,
+ "written_at": "2026-12-12 19:22:15 UTC"
 }
