@@ -1,32 +1,21 @@
 {
  "agents": [
   {
-   "agent": "Bea",
-   "card": "store-225",
-   "claimed": 1797103409.458,
-   "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.2,
-   "minutes_left": null,
-   "module": "store",
-   "note": null,
-   "of": null,
-   "reason": null,
-   "state": "working",
-   "step": null,
-   "surface": [
-    "store"
-   ]
-  },
-  {
    "agent": "Ada",
    "card": "contract-217",
-   "minutes_ago": 1.2,
+   "minutes_ago": 1.3,
+   "state": "finished"
+  },
+  {
+   "agent": "Bea",
+   "card": "store-225",
+   "minutes_ago": 0.0,
    "state": "finished"
   },
   {
    "agent": "Bob",
    "card": "join-store-9",
-   "minutes_ago": 1.1,
+   "minutes_ago": 1.2,
    "state": "finished"
   },
   {
@@ -60,9 +49,7 @@
   "commit": "b32e44b595e6b4411223cad5e07c43a213406953",
   "subject": "store: rule 225 is held"
  },
- "working": [
-  "Bea"
- ],
- "written": 1797103423.4,
+ "working": [],
+ "written": 1797103423.8,
  "written_at": "2026-12-12 19:23:43 UTC"
 }
