@@ -401,6 +401,14 @@
       "surface": [
         "categories"
       ]
+    },
+    {
+      "id": "budget-007",
+      "module": "budget",
+      "title": "Hold rule 7",
+      "surface": [
+        "budget"
+      ]
     }
   ]
 }
