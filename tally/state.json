@@ -4,7 +4,7 @@
    "agent": "Cal",
    "card": "categories-246",
    "claimed": 1797103539.746,
-   "last_sign_minutes_ago": 0.1,
+   "last_sign_minutes_ago": 0.2,
    "minutes_in_hand": 0.2,
    "minutes_left": null,
    "module": "categories",
@@ -15,23 +15,6 @@
    "step": null,
    "surface": [
     "categories"
-   ]
-  },
-  {
-   "agent": "Eve",
-   "card": "report-248",
-   "claimed": 1797103539.763,
-   "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.2,
-   "minutes_left": null,
-   "module": "report",
-   "note": null,
-   "of": null,
-   "reason": null,
-   "state": "working",
-   "step": null,
-   "surface": [
-    "report"
    ]
   },
   {
@@ -57,6 +40,12 @@
    "card": "budget-247",
    "minutes_ago": 0.1,
    "state": "finished"
+  },
+  {
+   "agent": "Eve",
+   "card": "report-248",
+   "minutes_ago": 0.0,
+   "state": "finished"
   }
  ],
  "faults": [],
@@ -72,9 +61,8 @@
   "subject": "categories: rule 246 is held"
  },
  "working": [
-  "Cal",
-  "Eve"
+  "Cal"
  ],
- "written": 1797103551.9,
- "written_at": "2026-12-12 19:25:51 UTC"
+ "written": 1797103552.3,
+ "written_at": "2026-12-12 19:25:52 UTC"
 }
