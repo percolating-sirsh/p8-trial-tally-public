@@ -1,23 +1,6 @@
 {
  "agents": [
   {
-   "agent": "Eve",
-   "card": "report-060",
-   "claimed": 1797102331.155,
-   "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.2,
-   "minutes_left": null,
-   "module": "report",
-   "note": null,
-   "of": null,
-   "reason": null,
-   "state": "working",
-   "step": null,
-   "surface": [
-    "report"
-   ]
-  },
-  {
    "agent": "Bea",
    "card": "store-057",
    "claimed": 1797102331.182,
@@ -55,6 +38,12 @@
   {
    "agent": "Dee",
    "card": "budget-059",
+   "minutes_ago": 0.1,
+   "state": "finished"
+  },
+  {
+   "agent": "Eve",
+   "card": "report-060",
    "minutes_ago": 0.0,
    "state": "finished"
   },
@@ -78,9 +67,8 @@
   "subject": "store: rule 57 is held"
  },
  "working": [
-  "Bea",
-  "Eve"
+  "Bea"
  ],
- "written": 1797102345.3,
- "written_at": "2026-12-12 19:05:45 UTC"
+ "written": 1797102346.1,
+ "written_at": "2026-12-12 19:05:46 UTC"
 }
