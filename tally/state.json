@@ -4,7 +4,7 @@
    "agent": "Dee",
    "card": "budget-255",
    "claimed": 1797103578.822,
-   "last_sign_minutes_ago": 0.1,
+   "last_sign_minutes_ago": 0.0,
    "minutes_in_hand": 0.1,
    "minutes_left": null,
    "module": "budget",
@@ -90,8 +90,8 @@
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "6a427c2b0ba5cba0147c3a45f8ee69a0dd738584",
-  "subject": "categories: rule 254 is held"
+  "commit": "d106a8b7b4aa68994bc7a5290b4fee1fe7f75d09",
+  "subject": "report: rule 256 is held"
  },
  "working": [
   "Bea",
@@ -99,6 +99,6 @@
   "Dee",
   "Eve"
  ],
- "written": 1797103584.5,
- "written_at": "2026-12-12 19:26:24 UTC"
+ "written": 1797103585.0,
+ "written_at": "2026-12-12 19:26:25 UTC"
 }
