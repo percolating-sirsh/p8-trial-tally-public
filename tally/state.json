@@ -18,6 +18,23 @@
    ]
   },
   {
+   "agent": "Cal",
+   "card": "categories-022",
+   "claimed": 1797102076.841,
+   "last_sign_minutes_ago": 0.0,
+   "minutes_in_hand": 0.0,
+   "minutes_left": null,
+   "module": "categories",
+   "note": null,
+   "of": null,
+   "reason": null,
+   "state": "working",
+   "step": null,
+   "surface": [
+    "categories"
+   ]
+  },
+  {
    "agent": "Eve",
    "card": "report-024",
    "claimed": 1797102076.841,
@@ -49,24 +66,17 @@
   {
    "agent": "Bob",
    "card": "join-budget-categories-report-store",
-   "minutes_ago": 3.1,
-   "state": "finished"
-  },
-  {
-   "agent": "Cal",
-   "card": "categories-018",
-   "minutes_ago": 0.3,
+   "minutes_ago": 3.2,
    "state": "finished"
   },
   {
    "agent": "Fin",
    "card": "build-cli",
-   "minutes_ago": 3.7,
+   "minutes_ago": 3.8,
    "state": "finished"
   }
  ],
  "faults": [
-  "fault line: the card categories-022 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card store-021 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
  ],
  "needs_unclaimed": {
@@ -74,7 +84,6 @@
   "oldest_minutes": null
  },
  "open_unheld": [
-  "categories-022",
   "store-021"
  ],
  "project": "tally",
@@ -84,9 +93,10 @@
   "subject": "card: Hold rule 24"
  },
  "working": [
+  "Cal",
   "Dee",
   "Eve"
  ],
- "written": 1797102078.1,
- "written_at": "2026-12-12 19:01:18 UTC"
+ "written": 1797102079.0,
+ "written_at": "2026-12-12 19:01:19 UTC"
 }
