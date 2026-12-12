@@ -5,7 +5,7 @@
    "card": "budget-179",
    "claimed": 1797103111.792,
    "last_sign_minutes_ago": 0.1,
-   "minutes_in_hand": 0.1,
+   "minutes_in_hand": 0.2,
    "minutes_left": null,
    "module": "budget",
    "note": null,
@@ -22,7 +22,7 @@
    "card": "categories-178",
    "claimed": 1797103111.769,
    "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.1,
+   "minutes_in_hand": 0.2,
    "minutes_left": null,
    "module": "categories",
    "note": null,
@@ -39,7 +39,7 @@
    "card": "store-177",
    "claimed": 1797103111.767,
    "last_sign_minutes_ago": 0.1,
-   "minutes_in_hand": 0.1,
+   "minutes_in_hand": 0.2,
    "minutes_left": null,
    "module": "store",
    "note": null,
@@ -79,14 +79,14 @@
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "f7d3ab62e413c7819e28fedd049536281c78a5af",
-  "subject": "categories: rule 178 is held"
+  "commit": "51fbf8c43e7420ce7545e6fabd1ed1589618425c",
+  "subject": "store: rule 177 is held"
  },
  "working": [
   "Bea",
   "Cal",
   "Dee"
  ],
- "written": 1797103120.4,
- "written_at": "2026-12-12 19:18:40 UTC"
+ "written": 1797103121.4,
+ "written_at": "2026-12-12 19:18:41 UTC"
 }
