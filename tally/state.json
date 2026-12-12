@@ -35,26 +35,15 @@
    ]
   },
   {
-   "agent": "Bea",
-   "card": "store-141",
-   "claimed": 1797102868.637,
-   "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.2,
-   "minutes_left": null,
-   "module": "store",
-   "note": null,
-   "of": null,
-   "reason": null,
-   "state": "working",
-   "step": null,
-   "surface": [
-    "store"
-   ]
-  },
-  {
    "agent": "Ada",
    "card": "contract-121",
    "minutes_ago": 2.5,
+   "state": "finished"
+  },
+  {
+   "agent": "Bea",
+   "card": "store-141",
+   "minutes_ago": 0.0,
    "state": "finished"
   },
   {
@@ -83,10 +72,9 @@
   "subject": "categories: rule 142 is held"
  },
  "working": [
-  "Bea",
   "Cal",
   "Dee"
  ],
- "written": 1797102879.6,
- "written_at": "2026-12-12 19:14:39 UTC"
+ "written": 1797102880.2,
+ "written_at": "2026-12-12 19:14:40 UTC"
 }
