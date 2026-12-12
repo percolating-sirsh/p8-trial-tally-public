@@ -21,7 +21,7 @@
    "agent": "Cal",
    "card": "categories-078",
    "claimed": 1797102468.373,
-   "last_sign_minutes_ago": 0.1,
+   "last_sign_minutes_ago": 0.0,
    "minutes_in_hand": 0.1,
    "minutes_left": null,
    "module": "categories",
@@ -83,14 +83,14 @@
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "d0c649ffab2fcf60adb5b01472384f46a0c52def",
-  "subject": "card: Hold rule 80"
+  "commit": "c59c0b536dd3037be5d2bd14f62f3b7291730155",
+  "subject": "budget: rule 79 is held"
  },
  "working": [
   "Bea",
   "Cal",
   "Dee"
  ],
- "written": 1797102471.6,
- "written_at": "2026-12-12 19:07:51 UTC"
+ "written": 1797102472.4,
+ "written_at": "2026-12-12 19:07:52 UTC"
 }
