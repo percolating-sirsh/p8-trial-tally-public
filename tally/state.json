@@ -21,13 +21,13 @@
   {
    "agent": "Cal",
    "card": "categories-206",
-   "minutes_ago": 0.0,
+   "minutes_ago": 0.1,
    "state": "finished"
   },
   {
    "agent": "Dee",
    "card": "budget-207",
-   "minutes_ago": 0.1,
+   "minutes_ago": 0.2,
    "state": "finished"
   },
   {
@@ -37,19 +37,23 @@
    "state": "finished"
   }
  ],
- "faults": [],
+ "faults": [
+  "fault line: the card store-209 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
+ ],
  "needs_unclaimed": {
   "count": 0,
   "oldest_minutes": null
  },
- "open_unheld": [],
+ "open_unheld": [
+  "store-209"
+ ],
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "e59e4a4f31b93cc29ffcada1b1a545982a450347",
-  "subject": "store: rule 205 is held"
+  "commit": "e478f54b96d4343b00a9f2ff05fce24a67c673d7",
+  "subject": "card: Hold rule 209"
  },
  "working": [],
- "written": 1797103295.5,
- "written_at": "2026-12-12 19:21:35 UTC"
+ "written": 1797103296.7,
+ "written_at": "2026-12-12 19:21:36 UTC"
 }
