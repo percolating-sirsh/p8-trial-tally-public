@@ -4,7 +4,7 @@
    "agent": "Eve",
    "card": "report-212",
    "claimed": 1797103301.05,
-   "last_sign_minutes_ago": 0.2,
+   "last_sign_minutes_ago": 0.0,
    "minutes_in_hand": 0.3,
    "minutes_left": null,
    "module": "report",
@@ -63,6 +63,6 @@
  "working": [
   "Eve"
  ],
- "written": 1797103317.8,
- "written_at": "2026-12-12 19:21:57 UTC"
+ "written": 1797103318.3,
+ "written_at": "2026-12-12 19:21:58 UTC"
 }
