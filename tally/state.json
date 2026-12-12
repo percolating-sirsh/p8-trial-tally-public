@@ -4,7 +4,7 @@
    "agent": "Ada",
    "card": "3-soft-contracts",
    "claimed": 1797101628.153,
-   "last_sign_minutes_ago": 0.1,
+   "last_sign_minutes_ago": 0.0,
    "minutes_in_hand": 0.2,
    "minutes_left": null,
    "module": "project",
@@ -40,6 +40,6 @@
  "working": [
   "Ada"
  ],
- "written": 1797101637.2,
+ "written": 1797101637.9,
  "written_at": "2026-12-12 18:53:57 UTC"
 }
