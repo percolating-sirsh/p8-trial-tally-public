@@ -769,6 +769,14 @@
       "surface": [
         "categories"
       ]
+    },
+    {
+      "id": "budget-051",
+      "module": "budget",
+      "title": "Hold rule 51",
+      "surface": [
+        "budget"
+      ]
     }
   ]
 }
