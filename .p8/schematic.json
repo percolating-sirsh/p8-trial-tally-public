@@ -2009,6 +2009,14 @@
       "surface": [
         "budget"
       ]
+    },
+    {
+      "id": "report-200",
+      "module": "report",
+      "title": "Hold rule 200",
+      "surface": [
+        "report"
+      ]
     }
   ]
 }
