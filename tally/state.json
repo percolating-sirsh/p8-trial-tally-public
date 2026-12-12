@@ -1,26 +1,15 @@
 {
  "agents": [
   {
-   "agent": "Bea",
-   "card": "store-033",
-   "claimed": 1797102173.474,
-   "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.3,
-   "minutes_left": null,
-   "module": "store",
-   "note": null,
-   "of": null,
-   "reason": null,
-   "state": "working",
-   "step": null,
-   "surface": [
-    "store"
-   ]
-  },
-  {
    "agent": "Ada",
    "card": "contract-025",
    "minutes_ago": 1.4,
+   "state": "finished"
+  },
+  {
+   "agent": "Bea",
+   "card": "store-033",
+   "minutes_ago": 0.0,
    "state": "finished"
   },
   {
@@ -32,7 +21,7 @@
   {
    "agent": "Cal",
    "card": "categories-034",
-   "minutes_ago": 0.1,
+   "minutes_ago": 0.2,
    "state": "finished"
   },
   {
@@ -44,7 +33,7 @@
   {
    "agent": "Eve",
    "card": "report-036",
-   "minutes_ago": 0.0,
+   "minutes_ago": 0.1,
    "state": "finished"
   },
   {
@@ -66,9 +55,7 @@
   "commit": "f6fa9fc6841640c52a1fe280274c6b140f46ac05",
   "subject": "store: rule 33 is held"
  },
- "working": [
-  "Bea"
- ],
- "written": 1797102192.1,
+ "working": [],
+ "written": 1797102192.6,
  "written_at": "2026-12-12 19:03:12 UTC"
 }
