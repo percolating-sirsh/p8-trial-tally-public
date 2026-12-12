@@ -21,7 +21,7 @@
    "agent": "Bea",
    "card": "build-store",
    "claimed": 1797101832.499,
-   "last_sign_minutes_ago": 0.0,
+   "last_sign_minutes_ago": 0.1,
    "minutes_in_hand": 0.4,
    "minutes_left": null,
    "module": "store",
@@ -38,8 +38,8 @@
    "agent": "Bob",
    "card": "join-budget-categories-report-store",
    "claimed": 1797101738.245,
-   "last_sign_minutes_ago": 1.9,
-   "minutes_in_hand": 1.9,
+   "last_sign_minutes_ago": 2.0,
+   "minutes_in_hand": 2.0,
    "minutes_left": null,
    "module": "app",
    "note": null,
@@ -60,7 +60,7 @@
   {
    "agent": "Dee",
    "card": "build-budget",
-   "minutes_ago": 0.0,
+   "minutes_ago": 0.1,
    "state": "finished"
   },
   {
@@ -93,6 +93,6 @@
   "Bea",
   "Bob"
  ],
- "written": 1797101854.1,
- "written_at": "2026-12-12 18:57:34 UTC"
+ "written": 1797101855.7,
+ "written_at": "2026-12-12 18:57:35 UTC"
 }
