@@ -3,7 +3,7 @@
   {
    "agent": "Ada",
    "card": "contract-289",
-   "minutes_ago": 0.4,
+   "minutes_ago": 0.5,
    "state": "finished"
   },
   {
@@ -15,7 +15,7 @@
   {
    "agent": "Bob",
    "card": "join-store-12",
-   "minutes_ago": 0.3,
+   "minutes_ago": 0.4,
    "state": "finished"
   },
   {
@@ -33,11 +33,12 @@
   {
    "agent": "Eve",
    "card": "report-292",
-   "minutes_ago": 0.1,
+   "minutes_ago": 0.2,
    "state": "finished"
   }
  ],
  "faults": [
+  "fault line: the card categories-294 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card store-293 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
  ],
  "needs_unclaimed": {
@@ -45,15 +46,16 @@
   "oldest_minutes": null
  },
  "open_unheld": [
+  "categories-294",
   "store-293"
  ],
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "f52c746e6ad0cff52c7bd5dbc40ae2f91b24a0b1",
-  "subject": "card: Hold rule 293"
+  "commit": "f23d910246388a78a15620e6f65f90a4f682072c",
+  "subject": "card: Hold rule 294"
  },
  "working": [],
- "written": 1797103838.2,
- "written_at": "2026-12-12 19:30:38 UTC"
+ "written": 1797103839.2,
+ "written_at": "2026-12-12 19:30:39 UTC"
 }
