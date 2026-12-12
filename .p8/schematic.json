@@ -2489,6 +2489,14 @@
       "surface": [
         "store"
       ]
+    },
+    {
+      "id": "categories-258",
+      "module": "categories",
+      "title": "Hold rule 258",
+      "surface": [
+        "categories"
+      ]
     }
   ]
 }
