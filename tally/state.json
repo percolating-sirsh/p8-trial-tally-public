@@ -37,13 +37,13 @@
   {
    "agent": "Ada",
    "card": "7-first-cards",
-   "minutes_ago": 2.6,
+   "minutes_ago": 2.7,
    "state": "finished"
   },
   {
    "agent": "Bob",
    "card": "join-budget-categories-report-store",
-   "minutes_ago": 2.8,
+   "minutes_ago": 2.9,
    "state": "finished"
   },
   {
@@ -61,7 +61,7 @@
   {
    "agent": "Fin",
    "card": "build-cli",
-   "minutes_ago": 3.4,
+   "minutes_ago": 3.5,
    "state": "finished"
   }
  ],
@@ -74,13 +74,13 @@
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "2e9789c88517efa39b6a637d4ce409944a0800fe",
-  "subject": "store: rule 17 is held"
+  "commit": "45c783567998ca6a6cf6eeb9116187dbf75124ed",
+  "subject": "budget: rule 19 is held"
  },
  "working": [
   "Bea",
   "Dee"
  ],
- "written": 1797102060.0,
- "written_at": "2026-12-12 19:00:59 UTC"
+ "written": 1797102061.3,
+ "written_at": "2026-12-12 19:01:01 UTC"
 }
