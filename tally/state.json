@@ -27,13 +27,13 @@
   {
    "agent": "Dee",
    "card": "budget-139",
-   "minutes_ago": 0.1,
+   "minutes_ago": 0.2,
    "state": "finished"
   },
   {
    "agent": "Eve",
    "card": "report-140",
-   "minutes_ago": 0.0,
+   "minutes_ago": 0.1,
    "state": "finished"
   }
  ],
@@ -50,6 +50,6 @@
   "subject": "store: rule 137 is held"
  },
  "working": [],
- "written": 1797102858.3,
- "written_at": "2026-12-12 19:14:18 UTC"
+ "written": 1797102859.7,
+ "written_at": "2026-12-12 19:14:19 UTC"
 }
