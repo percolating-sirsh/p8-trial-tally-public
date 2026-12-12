@@ -38,7 +38,7 @@
   {
    "agent": "Cal",
    "card": "categories-182",
-   "minutes_ago": 0.0,
+   "minutes_ago": 0.1,
    "state": "finished"
   },
   {
@@ -63,6 +63,6 @@
  "working": [
   "Eve"
  ],
- "written": 1797103147.9,
- "written_at": "2026-12-12 19:19:07 UTC"
+ "written": 1797103148.4,
+ "written_at": "2026-12-12 19:19:08 UTC"
 }
