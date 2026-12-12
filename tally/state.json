@@ -3,7 +3,7 @@
   {
    "agent": "Ada",
    "card": "contract-169",
-   "minutes_ago": 2.2,
+   "minutes_ago": 2.3,
    "state": "finished"
   },
   {
@@ -33,23 +33,27 @@
   {
    "agent": "Eve",
    "card": "report-192",
-   "minutes_ago": 0.0,
+   "minutes_ago": 0.1,
    "state": "finished"
   }
  ],
- "faults": [],
+ "faults": [
+  "fault line: the card contract-193 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
+ ],
  "needs_unclaimed": {
   "count": 0,
   "oldest_minutes": null
  },
- "open_unheld": [],
+ "open_unheld": [
+  "contract-193"
+ ],
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "f79da4721f3299dcbdaa05fcc6c61cb75fda0ce5",
-  "subject": "categories: rule 190 is held"
+  "commit": "7d87df246e5315598a7e81c09a5d33e07188e3bf",
+  "subject": "card: Say more in the store contract"
  },
  "working": [],
- "written": 1797103188.2,
- "written_at": "2026-12-12 19:19:48 UTC"
+ "written": 1797103189.1,
+ "written_at": "2026-12-12 19:19:49 UTC"
 }
