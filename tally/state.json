@@ -52,26 +52,15 @@
    ]
   },
   {
-   "agent": "Bea",
-   "card": "store-037",
-   "claimed": 1797102200.161,
-   "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.1,
-   "minutes_left": null,
-   "module": "store",
-   "note": null,
-   "of": null,
-   "reason": null,
-   "state": "working",
-   "step": null,
-   "surface": [
-    "store"
-   ]
-  },
-  {
    "agent": "Ada",
    "card": "contract-025",
-   "minutes_ago": 1.6,
+   "minutes_ago": 1.7,
+   "state": "finished"
+  },
+  {
+   "agent": "Bea",
+   "card": "store-037",
+   "minutes_ago": 0.0,
    "state": "finished"
   },
   {
@@ -100,11 +89,10 @@
   "subject": "report: rule 40 is held"
  },
  "working": [
-  "Bea",
   "Cal",
   "Dee",
   "Eve"
  ],
- "written": 1797102208.1,
+ "written": 1797102208.6,
  "written_at": "2026-12-12 19:03:28 UTC"
 }
