@@ -18,15 +18,26 @@
    ]
   },
   {
+   "agent": "Bea",
+   "card": "store-001",
+   "claimed": 1797101944.446,
+   "last_sign_minutes_ago": 0.0,
+   "minutes_in_hand": 0.0,
+   "minutes_left": null,
+   "module": "store",
+   "note": null,
+   "of": null,
+   "reason": null,
+   "state": "working",
+   "step": null,
+   "surface": [
+    "store"
+   ]
+  },
+  {
    "agent": "Ada",
    "card": "7-first-cards",
    "minutes_ago": 0.7,
-   "state": "finished"
-  },
-  {
-   "agent": "Bea",
-   "card": "build-store",
-   "minutes_ago": 1.5,
    "state": "finished"
   },
   {
@@ -56,8 +67,7 @@
  ],
  "faults": [
   "fault line: the card budget-003 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
-  "fault line: the card categories-002 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
-  "fault line: the card store-001 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
+  "fault line: the card categories-002 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
  ],
  "needs_unclaimed": {
   "count": 0,
@@ -65,8 +75,7 @@
  },
  "open_unheld": [
   "budget-003",
-  "categories-002",
-  "store-001"
+  "categories-002"
  ],
  "project": "tally",
  "trunk": {
@@ -75,8 +84,9 @@
   "subject": "card: Hold rule 4"
  },
  "working": [
+  "Bea",
   "Eve"
  ],
- "written": 1797101944.7,
- "written_at": "2026-12-12 18:59:04 UTC"
+ "written": 1797101945.6,
+ "written_at": "2026-12-12 18:59:05 UTC"
 }
