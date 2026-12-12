@@ -35,6 +35,23 @@
    ]
   },
   {
+   "agent": "Eve",
+   "card": "report-192",
+   "claimed": 1797103173.51,
+   "last_sign_minutes_ago": 0.0,
+   "minutes_in_hand": 0.0,
+   "minutes_left": null,
+   "module": "report",
+   "note": null,
+   "of": null,
+   "reason": null,
+   "state": "working",
+   "step": null,
+   "surface": [
+    "report"
+   ]
+  },
+  {
    "agent": "Bea",
    "card": "store-189",
    "claimed": 1797103173.51,
@@ -62,24 +79,14 @@
    "card": "join-store-7",
    "minutes_ago": 1.9,
    "state": "finished"
-  },
-  {
-   "agent": "Eve",
-   "card": "report-188",
-   "minutes_ago": 0.2,
-   "state": "finished"
   }
  ],
- "faults": [
-  "fault line: the card report-192 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
- ],
+ "faults": [],
  "needs_unclaimed": {
   "count": 0,
   "oldest_minutes": null
  },
- "open_unheld": [
-  "report-192"
- ],
+ "open_unheld": [],
  "project": "tally",
  "trunk": {
   "build": null,
@@ -89,8 +96,9 @@
  "working": [
   "Bea",
   "Cal",
-  "Dee"
+  "Dee",
+  "Eve"
  ],
- "written": 1797103175.1,
+ "written": 1797103175.8,
  "written_at": "2026-12-12 19:19:35 UTC"
 }
