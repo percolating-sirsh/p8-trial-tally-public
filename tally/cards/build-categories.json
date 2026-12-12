@@ -1,0 +1,10 @@
+{
+ "id": "build-categories",
+ "module": "categories",
+ "owner": null,
+ "status": "open",
+ "surface": [
+  "categories"
+ ],
+ "title": "Build categories"
+}

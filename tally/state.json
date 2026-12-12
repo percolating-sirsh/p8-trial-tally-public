@@ -36,6 +36,7 @@
   }
  ],
  "faults": [
+  "fault line: the card build-categories is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card build-store is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
  ],
  "needs_unclaimed": {
@@ -43,18 +44,19 @@
   "oldest_minutes": null
  },
  "open_unheld": [
+  "build-categories",
   "build-store"
  ],
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "cece35b3f1be396ef7441e312149a7fdb128936d",
-  "subject": "card: Build store"
+  "commit": "c4b0935d83e5cb2005d4d10fde1334b49e856762",
+  "subject": "card: Build categories"
  },
  "working": [
   "Ada",
   "Bob"
  ],
- "written": 1797101785.4,
- "written_at": "2026-12-12 18:56:25 UTC"
+ "written": 1797101788.9,
+ "written_at": "2026-12-12 18:56:28 UTC"
 }
