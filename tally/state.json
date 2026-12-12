@@ -18,23 +18,6 @@
    ]
   },
   {
-   "agent": "Bea",
-   "card": "build-store",
-   "claimed": 1797101832.499,
-   "last_sign_minutes_ago": 0.1,
-   "minutes_in_hand": 0.4,
-   "minutes_left": null,
-   "module": "store",
-   "note": null,
-   "of": null,
-   "reason": null,
-   "state": "working",
-   "step": null,
-   "surface": [
-    "store"
-   ]
-  },
-  {
    "agent": "Bob",
    "card": "join-budget-categories-report-store",
    "claimed": 1797101738.245,
@@ -50,6 +33,12 @@
    "surface": [
     "app"
    ]
+  },
+  {
+   "agent": "Bea",
+   "card": "build-store",
+   "minutes_ago": 0.0,
+   "state": "finished"
   },
   {
    "agent": "Cal",
@@ -90,9 +79,8 @@
  },
  "working": [
   "Ada",
-  "Bea",
   "Bob"
  ],
- "written": 1797101855.7,
- "written_at": "2026-12-12 18:57:35 UTC"
+ "written": 1797101856.2,
+ "written_at": "2026-12-12 18:57:36 UTC"
 }
