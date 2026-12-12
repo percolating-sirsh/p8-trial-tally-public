@@ -68,13 +68,13 @@
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "9c3bacda0479bc5ea686b92c1105c4b42aa8e611",
-  "subject": "budget: rule 291 is held"
+  "commit": "cc040ff1b58ae9c897ed04e9bbf2424750aff2b5",
+  "subject": "categories: rule 290 is held"
  },
  "working": [
   "Cal",
   "Dee"
  ],
- "written": 1797103833.5,
- "written_at": "2026-12-12 19:30:33 UTC"
+ "written": 1797103834.4,
+ "written_at": "2026-12-12 19:30:34 UTC"
 }
