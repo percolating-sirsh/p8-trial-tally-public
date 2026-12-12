@@ -52,26 +52,15 @@
    ]
   },
   {
-   "agent": "Bea",
-   "card": "store-197",
-   "claimed": 1797103223.469,
-   "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.1,
-   "minutes_left": null,
-   "module": "store",
-   "note": null,
-   "of": null,
-   "reason": null,
-   "state": "working",
-   "step": null,
-   "surface": [
-    "store"
-   ]
-  },
-  {
    "agent": "Ada",
    "card": "contract-193",
    "minutes_ago": 0.6,
+   "state": "finished"
+  },
+  {
+   "agent": "Bea",
+   "card": "store-197",
+   "minutes_ago": 0.0,
    "state": "finished"
   },
   {
@@ -94,11 +83,10 @@
   "subject": "report: rule 200 is held"
  },
  "working": [
-  "Bea",
   "Cal",
   "Dee",
   "Eve"
  ],
- "written": 1797103230.4,
+ "written": 1797103230.9,
  "written_at": "2026-12-12 19:20:30 UTC"
 }
