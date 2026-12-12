@@ -4,8 +4,8 @@
    "agent": "Dee",
    "card": "budget-023",
    "claimed": 1797102076.842,
-   "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.0,
+   "last_sign_minutes_ago": 0.1,
+   "minutes_in_hand": 0.1,
    "minutes_left": null,
    "module": "budget",
    "note": null,
@@ -21,8 +21,8 @@
    "agent": "Cal",
    "card": "categories-022",
    "claimed": 1797102076.841,
-   "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.0,
+   "last_sign_minutes_ago": 0.1,
+   "minutes_in_hand": 0.1,
    "minutes_left": null,
    "module": "categories",
    "note": null,
@@ -38,8 +38,8 @@
    "agent": "Eve",
    "card": "report-024",
    "claimed": 1797102076.841,
-   "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.0,
+   "last_sign_minutes_ago": 0.1,
+   "minutes_in_hand": 0.1,
    "minutes_left": null,
    "module": "report",
    "note": null,
@@ -52,15 +52,26 @@
    ]
   },
   {
-   "agent": "Ada",
-   "card": "7-first-cards",
-   "minutes_ago": 2.9,
-   "state": "finished"
+   "agent": "Bea",
+   "card": "store-021",
+   "claimed": 1797102076.842,
+   "last_sign_minutes_ago": 0.1,
+   "minutes_in_hand": 0.1,
+   "minutes_left": null,
+   "module": "store",
+   "note": null,
+   "of": null,
+   "reason": null,
+   "state": "working",
+   "step": null,
+   "surface": [
+    "store"
+   ]
   },
   {
-   "agent": "Bea",
-   "card": "store-017",
-   "minutes_ago": 0.3,
+   "agent": "Ada",
+   "card": "7-first-cards",
+   "minutes_ago": 3.0,
    "state": "finished"
   },
   {
@@ -76,16 +87,12 @@
    "state": "finished"
   }
  ],
- "faults": [
-  "fault line: the card store-021 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
- ],
+ "faults": [],
  "needs_unclaimed": {
   "count": 0,
   "oldest_minutes": null
  },
- "open_unheld": [
-  "store-021"
- ],
+ "open_unheld": [],
  "project": "tally",
  "trunk": {
   "build": null,
@@ -93,10 +100,11 @@
   "subject": "card: Hold rule 24"
  },
  "working": [
+  "Bea",
   "Cal",
   "Dee",
   "Eve"
  ],
- "written": 1797102079.0,
+ "written": 1797102079.9,
  "written_at": "2026-12-12 19:01:19 UTC"
 }
