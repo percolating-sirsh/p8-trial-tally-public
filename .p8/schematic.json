@@ -1961,6 +1961,14 @@
       "surface": [
         "store"
       ]
+    },
+    {
+      "id": "categories-194",
+      "module": "categories",
+      "title": "Hold rule 194",
+      "surface": [
+        "categories"
+      ]
     }
   ]
 }
