@@ -505,6 +505,14 @@
       "surface": [
         "budget"
       ]
+    },
+    {
+      "id": "report-020",
+      "module": "report",
+      "title": "Hold rule 20",
+      "surface": [
+        "report"
+      ]
     }
   ]
 }
