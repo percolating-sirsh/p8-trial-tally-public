@@ -3,7 +3,7 @@
   {
    "agent": "Ada",
    "card": "contract-241",
-   "minutes_ago": 1.7,
+   "minutes_ago": 1.8,
    "state": "finished"
   },
   {
@@ -15,7 +15,7 @@
   {
    "agent": "Bob",
    "card": "join-store-10",
-   "minutes_ago": 1.6,
+   "minutes_ago": 1.7,
    "state": "finished"
   },
   {
@@ -27,7 +27,7 @@
   {
    "agent": "Dee",
    "card": "budget-255",
-   "minutes_ago": 0.0,
+   "minutes_ago": 0.1,
    "state": "finished"
   },
   {
@@ -38,6 +38,7 @@
   }
  ],
  "faults": [
+  "fault line: the card budget-259 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card categories-258 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card store-257 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
  ],
@@ -46,16 +47,17 @@
   "oldest_minutes": null
  },
  "open_unheld": [
+  "budget-259",
   "categories-258",
   "store-257"
  ],
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "6023a71ec8282f24fe9f1120371ecd4cde7093d2",
-  "subject": "card: Hold rule 258"
+  "commit": "603a133dafbd370a6910174dd7e02217333181a0",
+  "subject": "card: Hold rule 259"
  },
  "working": [],
- "written": 1797103595.6,
- "written_at": "2026-12-12 19:26:35 UTC"
+ "written": 1797103596.6,
+ "written_at": "2026-12-12 19:26:36 UTC"
 }
