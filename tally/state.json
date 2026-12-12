@@ -21,7 +21,7 @@
    "agent": "Cal",
    "card": "categories-238",
    "claimed": 1797103468.959,
-   "last_sign_minutes_ago": 0.0,
+   "last_sign_minutes_ago": 0.1,
    "minutes_in_hand": 0.1,
    "minutes_left": null,
    "module": "categories",
@@ -90,8 +90,8 @@
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "c27ca98377939ed20696388558fd580bf13f792b",
-  "subject": "report: rule 240 is held"
+  "commit": "e24c2db159f8fb2916708ddf37836514717a0b1c",
+  "subject": "budget: rule 239 is held"
  },
  "working": [
   "Bea",
@@ -99,6 +99,6 @@
   "Dee",
   "Eve"
  ],
- "written": 1797103475.0,
- "written_at": "2026-12-12 19:24:34 UTC"
+ "written": 1797103476.0,
+ "written_at": "2026-12-12 19:24:35 UTC"
 }
