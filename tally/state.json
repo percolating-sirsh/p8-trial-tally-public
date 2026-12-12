@@ -18,23 +18,6 @@
    ]
   },
   {
-   "agent": "Cal",
-   "card": "categories-082",
-   "claimed": 1797102498.674,
-   "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.2,
-   "minutes_left": null,
-   "module": "categories",
-   "note": null,
-   "of": null,
-   "reason": null,
-   "state": "working",
-   "step": null,
-   "surface": [
-    "categories"
-   ]
-  },
-  {
    "agent": "Eve",
    "card": "report-084",
    "claimed": 1797102498.674,
@@ -68,6 +51,12 @@
    "card": "join-store-3",
    "minutes_ago": 1.1,
    "state": "finished"
+  },
+  {
+   "agent": "Cal",
+   "card": "categories-082",
+   "minutes_ago": 0.0,
+   "state": "finished"
   }
  ],
  "faults": [],
@@ -83,10 +72,9 @@
   "subject": "budget: rule 83 is held"
  },
  "working": [
-  "Cal",
   "Dee",
   "Eve"
  ],
- "written": 1797102508.4,
+ "written": 1797102508.9,
  "written_at": "2026-12-12 19:08:28 UTC"
 }
