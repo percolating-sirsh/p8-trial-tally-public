@@ -35,23 +35,6 @@
    ]
   },
   {
-   "agent": "Eve",
-   "card": "report-200",
-   "claimed": 1797103223.467,
-   "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.2,
-   "minutes_left": null,
-   "module": "report",
-   "note": null,
-   "of": null,
-   "reason": null,
-   "state": "working",
-   "step": null,
-   "surface": [
-    "report"
-   ]
-  },
-  {
    "agent": "Ada",
    "card": "contract-193",
    "minutes_ago": 0.6,
@@ -67,6 +50,12 @@
    "agent": "Bob",
    "card": "join-store-8",
    "minutes_ago": 0.5,
+   "state": "finished"
+  },
+  {
+   "agent": "Eve",
+   "card": "report-200",
+   "minutes_ago": 0.0,
    "state": "finished"
   }
  ],
@@ -84,9 +73,8 @@
  },
  "working": [
   "Cal",
-  "Dee",
-  "Eve"
+  "Dee"
  ],
- "written": 1797103232.7,
- "written_at": "2026-12-12 19:20:32 UTC"
+ "written": 1797103233.2,
+ "written_at": "2026-12-12 19:20:33 UTC"
 }
