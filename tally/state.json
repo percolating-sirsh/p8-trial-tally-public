@@ -55,7 +55,7 @@
    "agent": "Bea",
    "card": "store-201",
    "claimed": 1797103257.355,
-   "last_sign_minutes_ago": 0.1,
+   "last_sign_minutes_ago": 0.0,
    "minutes_in_hand": 0.1,
    "minutes_left": null,
    "module": "store",
@@ -90,8 +90,8 @@
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "e211ed44e0f4ae04cb52c03945b6d556a5e716ec",
-  "subject": "card: Hold rule 204"
+  "commit": "bf8234f43b70af94c941313afd808b8aae3d8303",
+  "subject": "report: rule 204 is held"
  },
  "working": [
   "Bea",
@@ -99,6 +99,6 @@
   "Dee",
   "Eve"
  ],
- "written": 1797103260.9,
- "written_at": "2026-12-12 19:21:00 UTC"
+ "written": 1797103261.5,
+ "written_at": "2026-12-12 19:21:01 UTC"
 }
