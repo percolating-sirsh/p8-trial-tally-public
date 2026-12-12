@@ -4,7 +4,7 @@
    "agent": "Dee",
    "card": "budget-123",
    "claimed": 1797102750.204,
-   "last_sign_minutes_ago": 0.1,
+   "last_sign_minutes_ago": 0.2,
    "minutes_in_hand": 0.2,
    "minutes_left": null,
    "module": "budget",
@@ -60,7 +60,7 @@
   {
    "agent": "Bea",
    "card": "store-121",
-   "minutes_ago": 0.0,
+   "minutes_ago": 0.1,
    "state": "finished"
   },
   {
@@ -79,14 +79,14 @@
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "f065334f4173af59bc62179d26bed95975d071d9",
-  "subject": "categories: rule 122 is held"
+  "commit": "6eb044732b18745dc2f2463f6aad294ef256c501",
+  "subject": "report: rule 124 is held"
  },
  "working": [
   "Cal",
   "Dee",
   "Eve"
  ],
- "written": 1797102762.0,
- "written_at": "2026-12-12 19:12:41 UTC"
+ "written": 1797102763.6,
+ "written_at": "2026-12-12 19:12:43 UTC"
 }
