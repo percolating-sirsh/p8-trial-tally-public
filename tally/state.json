@@ -4,8 +4,8 @@
    "agent": "Dee",
    "card": "budget-011",
    "claimed": 1797101999.692,
-   "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.0,
+   "last_sign_minutes_ago": 0.1,
+   "minutes_in_hand": 0.1,
    "minutes_left": null,
    "module": "budget",
    "note": null,
@@ -21,8 +21,8 @@
    "agent": "Cal",
    "card": "categories-010",
    "claimed": 1797101999.708,
-   "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.0,
+   "last_sign_minutes_ago": 0.1,
+   "minutes_in_hand": 0.1,
    "minutes_left": null,
    "module": "categories",
    "note": null,
@@ -38,8 +38,8 @@
    "agent": "Eve",
    "card": "report-012",
    "claimed": 1797101999.682,
-   "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.0,
+   "last_sign_minutes_ago": 0.1,
+   "minutes_in_hand": 0.1,
    "minutes_left": null,
    "module": "report",
    "note": null,
@@ -52,15 +52,26 @@
    ]
   },
   {
+   "agent": "Bea",
+   "card": "store-009",
+   "claimed": 1797101999.693,
+   "last_sign_minutes_ago": 0.1,
+   "minutes_in_hand": 0.1,
+   "minutes_left": null,
+   "module": "store",
+   "note": null,
+   "of": null,
+   "reason": null,
+   "state": "working",
+   "step": null,
+   "surface": [
+    "store"
+   ]
+  },
+  {
    "agent": "Ada",
    "card": "7-first-cards",
    "minutes_ago": 1.7,
-   "state": "finished"
-  },
-  {
-   "agent": "Bea",
-   "card": "store-005",
-   "minutes_ago": 0.2,
    "state": "finished"
   },
   {
@@ -76,16 +87,12 @@
    "state": "finished"
   }
  ],
- "faults": [
-  "fault line: the card store-009 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
- ],
+ "faults": [],
  "needs_unclaimed": {
   "count": 0,
   "oldest_minutes": null
  },
- "open_unheld": [
-  "store-009"
- ],
+ "open_unheld": [],
  "project": "tally",
  "trunk": {
   "build": null,
@@ -93,10 +100,11 @@
   "subject": "card: Hold rule 12"
  },
  "working": [
+  "Bea",
   "Cal",
   "Dee",
   "Eve"
  ],
- "written": 1797102002.1,
+ "written": 1797102002.9,
  "written_at": "2026-12-12 19:00:02 UTC"
 }
