@@ -18,23 +18,6 @@
    ]
   },
   {
-   "agent": "Eve",
-   "card": "report-124",
-   "claimed": 1797102750.218,
-   "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.3,
-   "minutes_left": null,
-   "module": "report",
-   "note": null,
-   "of": null,
-   "reason": null,
-   "state": "working",
-   "step": null,
-   "surface": [
-    "report"
-   ]
-  },
-  {
    "agent": "Ada",
    "card": "contract-121",
    "minutes_ago": 0.7,
@@ -49,12 +32,18 @@
   {
    "agent": "Bob",
    "card": "join-store-5",
-   "minutes_ago": 0.5,
+   "minutes_ago": 0.6,
    "state": "finished"
   },
   {
    "agent": "Cal",
    "card": "categories-122",
+   "minutes_ago": 0.1,
+   "state": "finished"
+  },
+  {
+   "agent": "Eve",
+   "card": "report-124",
    "minutes_ago": 0.0,
    "state": "finished"
   }
@@ -72,9 +61,8 @@
   "subject": "budget: rule 123 is held"
  },
  "working": [
-  "Dee",
-  "Eve"
+  "Dee"
  ],
- "written": 1797102767.2,
+ "written": 1797102767.8,
  "written_at": "2026-12-12 19:12:47 UTC"
 }
