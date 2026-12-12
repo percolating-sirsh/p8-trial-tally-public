@@ -3,13 +3,13 @@
   {
    "agent": "Ada",
    "card": "contract-145",
-   "minutes_ago": 1.2,
+   "minutes_ago": 1.3,
    "state": "finished"
   },
   {
    "agent": "Bea",
    "card": "store-153",
-   "minutes_ago": 0.1,
+   "minutes_ago": 0.2,
    "state": "finished"
   },
   {
@@ -37,19 +37,23 @@
    "state": "finished"
   }
  ],
- "faults": [],
+ "faults": [
+  "fault line: the card store-157 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
+ ],
  "needs_unclaimed": {
   "count": 0,
   "oldest_minutes": null
  },
- "open_unheld": [],
+ "open_unheld": [
+  "store-157"
+ ],
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "db409b1db10f4ae75b3ab5eb08b16bc0d5735d35",
-  "subject": "categories: rule 154 is held"
+  "commit": "640e8c36e287e0d78c414b278909712966aeae42",
+  "subject": "card: Hold rule 157"
  },
  "working": [],
- "written": 1797102968.3,
- "written_at": "2026-12-12 19:16:08 UTC"
+ "written": 1797102969.6,
+ "written_at": "2026-12-12 19:16:09 UTC"
 }
