@@ -1,23 +1,6 @@
 {
  "agents": [
   {
-   "agent": "Dee",
-   "card": "budget-051",
-   "claimed": 1797102286.205,
-   "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.2,
-   "minutes_left": null,
-   "module": "budget",
-   "note": null,
-   "of": null,
-   "reason": null,
-   "state": "working",
-   "step": null,
-   "surface": [
-    "budget"
-   ]
-  },
-  {
    "agent": "Cal",
    "card": "categories-050",
    "claimed": 1797102286.19,
@@ -81,6 +64,12 @@
    "state": "finished"
   },
   {
+   "agent": "Dee",
+   "card": "budget-051",
+   "minutes_ago": 0.0,
+   "state": "finished"
+  },
+  {
    "agent": "Fin",
    "card": "build-cli",
    "minutes_ago": 7.4,
@@ -96,15 +85,14 @@
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "989d95f04fd2f78eb21cb9509c6778f48ed1f6fe",
-  "subject": "store: rule 49 is held"
+  "commit": "10dd025905c16f3a0e68c817c7e29afb74f1e01d",
+  "subject": "categories: rule 50 is held"
  },
  "working": [
   "Bea",
   "Cal",
-  "Dee",
   "Eve"
  ],
- "written": 1797102295.6,
- "written_at": "2026-12-12 19:04:55 UTC"
+ "written": 1797102296.3,
+ "written_at": "2026-12-12 19:04:56 UTC"
 }
