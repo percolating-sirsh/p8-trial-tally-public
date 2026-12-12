@@ -18,26 +18,15 @@
    ]
   },
   {
-   "agent": "Bob",
-   "card": "join-budget-categories-report-store",
-   "claimed": 1797101738.245,
-   "last_sign_minutes_ago": 0.1,
-   "minutes_in_hand": 2.5,
-   "minutes_left": null,
-   "module": "app",
-   "note": null,
-   "of": null,
-   "reason": null,
-   "state": "working",
-   "step": null,
-   "surface": [
-    "app"
-   ]
-  },
-  {
    "agent": "Bea",
    "card": "build-store",
-   "minutes_ago": 0.5,
+   "minutes_ago": 0.6,
+   "state": "finished"
+  },
+  {
+   "agent": "Bob",
+   "card": "join-budget-categories-report-store",
+   "minutes_ago": 0.0,
    "state": "finished"
   },
   {
@@ -78,9 +67,8 @@
   "subject": "app: the five parts run as one command"
  },
  "working": [
-  "Ada",
-  "Bob"
+  "Ada"
  ],
- "written": 1797101888.7,
- "written_at": "2026-12-12 18:58:08 UTC"
+ "written": 1797101889.2,
+ "written_at": "2026-12-12 18:58:09 UTC"
 }

@@ -2,7 +2,7 @@
  "id": "join-budget-categories-report-store",
  "module": "app",
  "owner": "Bob",
- "status": "doing",
+ "status": "done",
  "surface": [
   "app"
  ],
