@@ -33,23 +33,27 @@
   {
    "agent": "Eve",
    "card": "report-232",
-   "minutes_ago": 0.0,
+   "minutes_ago": 0.1,
    "state": "finished"
   }
  ],
- "faults": [],
+ "faults": [
+  "fault line: the card store-233 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
+ ],
  "needs_unclaimed": {
   "count": 0,
   "oldest_minutes": null
  },
- "open_unheld": [],
+ "open_unheld": [
+  "store-233"
+ ],
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "9e55d9263f14033453766226e3751b9b66b195b0",
-  "subject": "store: rule 229 is held"
+  "commit": "52445804eb1f5a03b5036db7fa6eb642f99ec3d2",
+  "subject": "card: Hold rule 233"
  },
  "working": [],
- "written": 1797103443.6,
- "written_at": "2026-12-12 19:24:03 UTC"
+ "written": 1797103444.5,
+ "written_at": "2026-12-12 19:24:04 UTC"
 }
