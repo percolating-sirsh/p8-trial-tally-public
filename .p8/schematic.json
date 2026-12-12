@@ -377,6 +377,14 @@
       "surface": [
         "budget"
       ]
+    },
+    {
+      "id": "report-004",
+      "module": "report",
+      "title": "Hold rule 4",
+      "surface": [
+        "report"
+      ]
     }
   ]
 }
