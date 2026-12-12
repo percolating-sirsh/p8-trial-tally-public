@@ -18,23 +18,6 @@
    ]
   },
   {
-   "agent": "Cal",
-   "card": "categories-266",
-   "claimed": 1797103660.84,
-   "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.2,
-   "minutes_left": null,
-   "module": "categories",
-   "note": null,
-   "of": null,
-   "reason": null,
-   "state": "working",
-   "step": null,
-   "surface": [
-    "categories"
-   ]
-  },
-  {
    "agent": "Eve",
    "card": "report-268",
    "claimed": 1797103660.86,
@@ -60,13 +43,19 @@
   {
    "agent": "Bea",
    "card": "store-265",
-   "minutes_ago": 0.0,
+   "minutes_ago": 0.1,
    "state": "finished"
   },
   {
    "agent": "Bob",
    "card": "join-store-11",
    "minutes_ago": 0.3,
+   "state": "finished"
+  },
+  {
+   "agent": "Cal",
+   "card": "categories-266",
+   "minutes_ago": 0.0,
    "state": "finished"
   }
  ],
@@ -83,10 +72,9 @@
   "subject": "budget: rule 267 is held"
  },
  "working": [
-  "Cal",
   "Dee",
   "Eve"
  ],
- "written": 1797103671.5,
- "written_at": "2026-12-12 19:27:51 UTC"
+ "written": 1797103672.2,
+ "written_at": "2026-12-12 19:27:52 UTC"
 }
