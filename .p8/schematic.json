@@ -489,6 +489,14 @@
       "surface": [
         "store"
       ]
+    },
+    {
+      "id": "categories-018",
+      "module": "categories",
+      "title": "Hold rule 18",
+      "surface": [
+        "categories"
+      ]
     }
   ]
 }
