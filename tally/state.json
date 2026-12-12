@@ -21,7 +21,7 @@
    "agent": "Cal",
    "card": "categories-286",
    "claimed": 1797103789.803,
-   "last_sign_minutes_ago": 0.1,
+   "last_sign_minutes_ago": 0.0,
    "minutes_in_hand": 0.1,
    "minutes_left": null,
    "module": "categories",
@@ -38,7 +38,7 @@
    "agent": "Eve",
    "card": "report-288",
    "claimed": 1797103789.804,
-   "last_sign_minutes_ago": 0.0,
+   "last_sign_minutes_ago": 0.1,
    "minutes_in_hand": 0.1,
    "minutes_left": null,
    "module": "report",
@@ -71,7 +71,7 @@
   {
    "agent": "Ada",
    "card": "contract-265",
-   "minutes_ago": 2.4,
+   "minutes_ago": 2.5,
    "state": "finished"
   },
   {
@@ -99,6 +99,6 @@
   "Dee",
   "Eve"
  ],
- "written": 1797103795.7,
- "written_at": "2026-12-12 19:29:55 UTC"
+ "written": 1797103796.2,
+ "written_at": "2026-12-12 19:29:56 UTC"
 }
