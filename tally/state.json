@@ -33,23 +33,27 @@
   {
    "agent": "Eve",
    "card": "report-264",
-   "minutes_ago": 0.0,
+   "minutes_ago": 0.1,
    "state": "finished"
   }
  ],
- "faults": [],
+ "faults": [
+  "fault line: the card contract-265 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
+ ],
  "needs_unclaimed": {
   "count": 0,
   "oldest_minutes": null
  },
- "open_unheld": [],
+ "open_unheld": [
+  "contract-265"
+ ],
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "0ee6823227b0483534e96fc03d97d7bc97543701",
-  "subject": "budget: rule 263 is held"
+  "commit": "5f8082c5dc5b4fe41e388511a36e76bca78c3a6d",
+  "subject": "card: Say more in the store contract"
  },
  "working": [],
- "written": 1797103642.1,
- "written_at": "2026-12-12 19:27:22 UTC"
+ "written": 1797103643.0,
+ "written_at": "2026-12-12 19:27:23 UTC"
 }
