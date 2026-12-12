@@ -3,7 +3,7 @@
   {
    "agent": "Ada",
    "card": "contract-145",
-   "minutes_ago": 1.8,
+   "minutes_ago": 1.9,
    "state": "finished"
   },
   {
@@ -33,13 +33,14 @@
   {
    "agent": "Eve",
    "card": "report-160",
-   "minutes_ago": 0.2,
+   "minutes_ago": 0.3,
    "state": "finished"
   }
  ],
  "faults": [
   "fault line: the card budget-163 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card categories-162 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
+  "fault line: the card report-164 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card store-161 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
  ],
  "needs_unclaimed": {
@@ -49,15 +50,16 @@
  "open_unheld": [
   "budget-163",
   "categories-162",
+  "report-164",
   "store-161"
  ],
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "a7225b55d2bdb48e11f773052a25d6667bda4028",
-  "subject": "card: Hold rule 163"
+  "commit": "959f23274fabda527278c7e2ebc3695e420825de",
+  "subject": "card: Hold rule 164"
  },
  "working": [],
- "written": 1797103004.1,
- "written_at": "2026-12-12 19:16:44 UTC"
+ "written": 1797103005.4,
+ "written_at": "2026-12-12 19:16:45 UTC"
 }
