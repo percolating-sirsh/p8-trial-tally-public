@@ -1,9 +1,26 @@
 {
  "agents": [
   {
+   "agent": "Dee",
+   "card": "budget-183",
+   "claimed": 1797103135.2,
+   "last_sign_minutes_ago": 0.0,
+   "minutes_in_hand": 0.0,
+   "minutes_left": null,
+   "module": "budget",
+   "note": null,
+   "of": null,
+   "reason": null,
+   "state": "working",
+   "step": null,
+   "surface": [
+    "budget"
+   ]
+  },
+  {
    "agent": "Ada",
    "card": "contract-169",
-   "minutes_ago": 1.3,
+   "minutes_ago": 1.4,
    "state": "finished"
   },
   {
@@ -25,20 +42,13 @@
    "state": "finished"
   },
   {
-   "agent": "Dee",
-   "card": "budget-179",
-   "minutes_ago": 0.1,
-   "state": "finished"
-  },
-  {
    "agent": "Eve",
    "card": "report-180",
-   "minutes_ago": 0.2,
+   "minutes_ago": 0.3,
    "state": "finished"
   }
  ],
  "faults": [
-  "fault line: the card budget-183 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card categories-182 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card report-184 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card store-181 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
@@ -48,7 +58,6 @@
   "oldest_minutes": null
  },
  "open_unheld": [
-  "budget-183",
   "categories-182",
   "report-184",
   "store-181"
@@ -59,7 +68,9 @@
   "commit": "9a752b064a99c355bdd4f77981534b9a30375d40",
   "subject": "card: Hold rule 184"
  },
- "working": [],
- "written": 1797103134.2,
- "written_at": "2026-12-12 19:18:54 UTC"
+ "working": [
+  "Dee"
+ ],
+ "written": 1797103135.4,
+ "written_at": "2026-12-12 19:18:55 UTC"
 }
