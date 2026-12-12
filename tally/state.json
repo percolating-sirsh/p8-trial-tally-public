@@ -21,7 +21,7 @@
    "agent": "Cal",
    "card": "categories-050",
    "claimed": 1797102286.19,
-   "last_sign_minutes_ago": 0.1,
+   "last_sign_minutes_ago": 0.0,
    "minutes_in_hand": 0.1,
    "minutes_left": null,
    "module": "categories",
@@ -96,8 +96,8 @@
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "83e6154b869a250f75810e6fdd92df3578fc2e39",
-  "subject": "card: Hold rule 52"
+  "commit": "f3551a20e46e0d9566c7cf8fcaf4ca7c4bb26184",
+  "subject": "budget: rule 51 is held"
  },
  "working": [
   "Bea",
@@ -105,6 +105,6 @@
   "Dee",
   "Eve"
  ],
- "written": 1797102290.5,
- "written_at": "2026-12-12 19:04:50 UTC"
+ "written": 1797102291.5,
+ "written_at": "2026-12-12 19:04:51 UTC"
 }
