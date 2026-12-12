@@ -1,23 +1,6 @@
 {
  "agents": [
   {
-   "agent": "Eve",
-   "card": "report-280",
-   "claimed": 1797103728.534,
-   "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.2,
-   "minutes_left": null,
-   "module": "report",
-   "note": null,
-   "of": null,
-   "reason": null,
-   "state": "working",
-   "step": null,
-   "surface": [
-    "report"
-   ]
-  },
-  {
    "agent": "Ada",
    "card": "contract-265",
    "minutes_ago": 1.6,
@@ -46,6 +29,12 @@
    "card": "budget-279",
    "minutes_ago": 0.1,
    "state": "finished"
+  },
+  {
+   "agent": "Eve",
+   "card": "report-280",
+   "minutes_ago": 0.0,
+   "state": "finished"
   }
  ],
  "faults": [],
@@ -60,9 +49,7 @@
   "commit": "d83f6abe0019b26bab47e1fef7ca5a00477688c0",
   "subject": "report: rule 280 is held"
  },
- "working": [
-  "Eve"
- ],
- "written": 1797103742.7,
- "written_at": "2026-12-12 19:29:02 UTC"
+ "working": [],
+ "written": 1797103743.1,
+ "written_at": "2026-12-12 19:29:03 UTC"
 }
