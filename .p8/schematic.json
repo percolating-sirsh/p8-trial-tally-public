@@ -2529,6 +2529,14 @@
       "surface": [
         "categories"
       ]
+    },
+    {
+      "id": "budget-263",
+      "module": "budget",
+      "title": "Hold rule 263",
+      "surface": [
+        "budget"
+      ]
     }
   ]
 }
