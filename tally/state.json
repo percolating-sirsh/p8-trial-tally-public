@@ -3,7 +3,7 @@
   {
    "agent": "Ada",
    "card": "contract-145",
-   "minutes_ago": 1.6,
+   "minutes_ago": 1.7,
    "state": "finished"
   },
   {
@@ -15,7 +15,7 @@
   {
    "agent": "Bob",
    "card": "join-store-6",
-   "minutes_ago": 1.5,
+   "minutes_ago": 1.6,
    "state": "finished"
   },
   {
@@ -27,7 +27,7 @@
   {
    "agent": "Dee",
    "card": "budget-159",
-   "minutes_ago": 0.1,
+   "minutes_ago": 0.2,
    "state": "finished"
   },
   {
@@ -50,6 +50,6 @@
   "subject": "report: rule 160 is held"
  },
  "working": [],
- "written": 1797102992.8,
- "written_at": "2026-12-12 19:16:32 UTC"
+ "written": 1797102994.7,
+ "written_at": "2026-12-12 19:16:34 UTC"
 }
