@@ -44,7 +44,7 @@
   {
    "agent": "Eve",
    "card": "report-024",
-   "minutes_ago": 0.2,
+   "minutes_ago": 0.3,
    "state": "finished"
   },
   {
@@ -54,12 +54,16 @@
    "state": "finished"
   }
  ],
- "faults": [],
+ "faults": [
+  "fault line: the card join-store is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
+ ],
  "needs_unclaimed": {
   "count": 0,
   "oldest_minutes": null
  },
- "open_unheld": [],
+ "open_unheld": [
+  "join-store"
+ ],
  "project": "tally",
  "trunk": {
   "build": null,
@@ -69,6 +73,6 @@
  "working": [
   "Ada"
  ],
- "written": 1797102106.9,
- "written_at": "2026-12-12 19:01:46 UTC"
+ "written": 1797102107.5,
+ "written_at": "2026-12-12 19:01:47 UTC"
 }
