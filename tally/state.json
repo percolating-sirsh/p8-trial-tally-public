@@ -9,7 +9,7 @@
   {
    "agent": "Bea",
    "card": "store-169",
-   "minutes_ago": 0.0,
+   "minutes_ago": 0.1,
    "state": "finished"
   },
   {
@@ -21,7 +21,7 @@
   {
    "agent": "Cal",
    "card": "categories-170",
-   "minutes_ago": 0.1,
+   "minutes_ago": 0.2,
    "state": "finished"
   },
   {
@@ -37,19 +37,23 @@
    "state": "finished"
   }
  ],
- "faults": [],
+ "faults": [
+  "fault line: the card store-173 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
+ ],
  "needs_unclaimed": {
   "count": 0,
   "oldest_minutes": null
  },
- "open_unheld": [],
+ "open_unheld": [
+  "store-173"
+ ],
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "da7b0346eed1007de72f84eee9c3d0d8d3be50cf",
-  "subject": "report: rule 172 is held"
+  "commit": "e45ec18899c928f0fdc5fec1e45966e247c4f828",
+  "subject": "card: Hold rule 173"
  },
  "working": [],
- "written": 1797103082.7,
- "written_at": "2026-12-12 19:18:02 UTC"
+ "written": 1797103083.9,
+ "written_at": "2026-12-12 19:18:03 UTC"
 }
