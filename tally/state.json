@@ -9,7 +9,7 @@
   {
    "agent": "Bea",
    "card": "store-249",
-   "minutes_ago": 0.0,
+   "minutes_ago": 0.1,
    "state": "finished"
   },
   {
@@ -37,19 +37,23 @@
    "state": "finished"
   }
  ],
- "faults": [],
+ "faults": [
+  "fault line: the card store-253 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
+ ],
  "needs_unclaimed": {
   "count": 0,
   "oldest_minutes": null
  },
- "open_unheld": [],
+ "open_unheld": [
+  "store-253"
+ ],
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "0d6706bfaf22864108b989e87a42036df9b257e3",
-  "subject": "categories: rule 250 is held"
+  "commit": "98849a9b0b48d2beebcf4163932c34962f9f2b07",
+  "subject": "card: Hold rule 253"
  },
  "working": [],
- "written": 1797103573.9,
- "written_at": "2026-12-12 19:26:13 UTC"
+ "written": 1797103574.9,
+ "written_at": "2026-12-12 19:26:14 UTC"
 }
