@@ -1809,6 +1809,14 @@
       "surface": [
         "budget"
       ]
+    },
+    {
+      "id": "report-176",
+      "module": "report",
+      "title": "Hold rule 176",
+      "surface": [
+        "report"
+      ]
     }
   ]
 }
