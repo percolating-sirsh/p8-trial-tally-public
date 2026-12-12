@@ -1,6 +1,23 @@
 {
  "agents": [
   {
+   "agent": "Eve",
+   "card": "report-300",
+   "claimed": 1797103866.665,
+   "last_sign_minutes_ago": 0.0,
+   "minutes_in_hand": 0.0,
+   "minutes_left": null,
+   "module": "report",
+   "note": null,
+   "of": null,
+   "reason": null,
+   "state": "working",
+   "step": null,
+   "surface": [
+    "report"
+   ]
+  },
+  {
    "agent": "Bea",
    "card": "store-297",
    "claimed": 1797103866.663,
@@ -32,7 +49,7 @@
   {
    "agent": "Cal",
    "card": "categories-294",
-   "minutes_ago": 0.1,
+   "minutes_ago": 0.2,
    "state": "finished"
   },
   {
@@ -40,18 +57,11 @@
    "card": "budget-295",
    "minutes_ago": 0.1,
    "state": "finished"
-  },
-  {
-   "agent": "Eve",
-   "card": "report-296",
-   "minutes_ago": 0.2,
-   "state": "finished"
   }
  ],
  "faults": [
   "fault line: the card budget-299 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
-  "fault line: the card categories-298 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
-  "fault line: the card report-300 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
+  "fault line: the card categories-298 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
  ],
  "needs_unclaimed": {
   "count": 0,
@@ -59,8 +69,7 @@
  },
  "open_unheld": [
   "budget-299",
-  "categories-298",
-  "report-300"
+  "categories-298"
  ],
  "project": "tally",
  "trunk": {
@@ -69,8 +78,9 @@
   "subject": "card: Hold rule 300"
  },
  "working": [
-  "Bea"
+  "Bea",
+  "Eve"
  ],
- "written": 1797103866.9,
- "written_at": "2026-12-12 19:31:06 UTC"
+ "written": 1797103867.6,
+ "written_at": "2026-12-12 19:31:07 UTC"
 }
