@@ -1273,6 +1273,14 @@
       "surface": [
         "budget"
       ]
+    },
+    {
+      "id": "report-112",
+      "module": "report",
+      "title": "Hold rule 112",
+      "surface": [
+        "report"
+      ]
     }
   ]
 }
