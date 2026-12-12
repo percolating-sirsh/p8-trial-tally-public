@@ -1,23 +1,6 @@
 {
  "agents": [
   {
-   "agent": "Dee",
-   "card": "budget-015",
-   "claimed": 1797102021.989,
-   "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.3,
-   "minutes_left": null,
-   "module": "budget",
-   "note": null,
-   "of": null,
-   "reason": null,
-   "state": "working",
-   "step": null,
-   "surface": [
-    "budget"
-   ]
-  },
-  {
    "agent": "Ada",
    "card": "7-first-cards",
    "minutes_ago": 2.3,
@@ -39,6 +22,12 @@
    "agent": "Cal",
    "card": "categories-014",
    "minutes_ago": 0.1,
+   "state": "finished"
+  },
+  {
+   "agent": "Dee",
+   "card": "budget-015",
+   "minutes_ago": 0.0,
    "state": "finished"
   },
   {
@@ -66,9 +55,7 @@
   "commit": "4eb4e7d4dca61b70060c4e8821a47c4fa7feb5d6",
   "subject": "budget: rule 15 is held"
  },
- "working": [
-  "Dee"
- ],
- "written": 1797102037.5,
- "written_at": "2026-12-12 19:00:37 UTC"
+ "working": [],
+ "written": 1797102038.1,
+ "written_at": "2026-12-12 19:00:38 UTC"
 }
