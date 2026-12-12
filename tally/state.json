@@ -9,7 +9,7 @@
   {
    "agent": "Bea",
    "card": "store-229",
-   "minutes_ago": 0.0,
+   "minutes_ago": 0.1,
    "state": "finished"
   },
   {
@@ -38,6 +38,7 @@
   }
  ],
  "faults": [
+  "fault line: the card budget-235 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card categories-234 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card store-233 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
  ],
@@ -46,16 +47,17 @@
   "oldest_minutes": null
  },
  "open_unheld": [
+  "budget-235",
   "categories-234",
   "store-233"
  ],
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "f1393dd5393dfabd8c2e90b6959fb33ae5f414a6",
-  "subject": "card: Hold rule 234"
+  "commit": "a1fdcded86645a9a32f2ee5a3e95fbca53e3c6a8",
+  "subject": "card: Hold rule 235"
  },
  "working": [],
- "written": 1797103445.6,
- "written_at": "2026-12-12 19:24:05 UTC"
+ "written": 1797103446.6,
+ "written_at": "2026-12-12 19:24:06 UTC"
 }
