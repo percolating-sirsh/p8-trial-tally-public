@@ -79,14 +79,14 @@
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "696e66be77bff5624ffde02ff473c559661a067f",
-  "subject": "store: rule 141 is held"
+  "commit": "d446d20f03a084cd073ab9cbf42b1a78a821f9a8",
+  "subject": "categories: rule 142 is held"
  },
  "working": [
   "Bea",
   "Cal",
   "Dee"
  ],
- "written": 1797102878.4,
- "written_at": "2026-12-12 19:14:38 UTC"
+ "written": 1797102879.6,
+ "written_at": "2026-12-12 19:14:39 UTC"
 }
