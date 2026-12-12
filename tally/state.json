@@ -21,7 +21,7 @@
    "agent": "Cal",
    "card": "categories-118",
    "claimed": 1797102702.331,
-   "last_sign_minutes_ago": 0.1,
+   "last_sign_minutes_ago": 0.0,
    "minutes_in_hand": 0.1,
    "minutes_left": null,
    "module": "categories",
@@ -38,7 +38,7 @@
    "agent": "Eve",
    "card": "report-120",
    "claimed": 1797102702.33,
-   "last_sign_minutes_ago": 0.0,
+   "last_sign_minutes_ago": 0.1,
    "minutes_in_hand": 0.1,
    "minutes_left": null,
    "module": "report",
@@ -90,8 +90,8 @@
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "b5c9c290cefdf85e3df4cd2e1b2a3d07c7f285b4",
-  "subject": "card: Hold rule 120"
+  "commit": "3529d5b38ccd848fae1cf8c8791aaa36efcf577c",
+  "subject": "report: rule 120 is held"
  },
  "working": [
   "Bea",
@@ -99,6 +99,6 @@
   "Dee",
   "Eve"
  ],
- "written": 1797102706.9,
- "written_at": "2026-12-12 19:11:46 UTC"
+ "written": 1797102707.9,
+ "written_at": "2026-12-12 19:11:47 UTC"
 }
