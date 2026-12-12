@@ -5,7 +5,7 @@
    "card": "budget-283",
    "claimed": 1797103769.48,
    "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.1,
+   "minutes_in_hand": 0.2,
    "minutes_left": null,
    "module": "budget",
    "note": null,
@@ -22,7 +22,7 @@
    "card": "categories-282",
    "claimed": 1797103769.468,
    "last_sign_minutes_ago": 0.1,
-   "minutes_in_hand": 0.1,
+   "minutes_in_hand": 0.2,
    "minutes_left": null,
    "module": "categories",
    "note": null,
@@ -39,7 +39,7 @@
    "card": "report-284",
    "claimed": 1797103769.482,
    "last_sign_minutes_ago": 0.1,
-   "minutes_in_hand": 0.1,
+   "minutes_in_hand": 0.2,
    "minutes_left": null,
    "module": "report",
    "note": null,
@@ -54,7 +54,7 @@
   {
    "agent": "Ada",
    "card": "contract-265",
-   "minutes_ago": 2.1,
+   "minutes_ago": 2.2,
    "state": "finished"
   },
   {
@@ -66,7 +66,7 @@
   {
    "agent": "Bob",
    "card": "join-store-11",
-   "minutes_ago": 2.0,
+   "minutes_ago": 2.1,
    "state": "finished"
   }
  ],
@@ -79,14 +79,14 @@
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "ab81b03e11bc29b02ae370ad42d7fbc5ecb7e710",
-  "subject": "budget: rule 283 is held"
+  "commit": "6e79c74d907d5fefdf1a07ec7ca654ae9dbf96c7",
+  "subject": "categories: rule 282 is held"
  },
  "working": [
   "Cal",
   "Dee",
   "Eve"
  ],
- "written": 1797103778.0,
- "written_at": "2026-12-12 19:29:37 UTC"
+ "written": 1797103779.0,
+ "written_at": "2026-12-12 19:29:38 UTC"
 }
