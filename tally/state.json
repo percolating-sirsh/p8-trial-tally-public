@@ -25,7 +25,8 @@
  ],
  "faults": [
   "fault line: the card 6-acceptance is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
-  "fault line: the card 7-first-cards is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
+  "fault line: the card 7-first-cards is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
+  "fault line: the card join-budget-categories-report-store is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
  ],
  "needs_unclaimed": {
   "count": 0,
@@ -33,7 +34,8 @@
  },
  "open_unheld": [
   "6-acceptance",
-  "7-first-cards"
+  "7-first-cards",
+  "join-budget-categories-report-store"
  ],
  "project": "tally",
  "trunk": {
@@ -44,6 +46,6 @@
  "working": [
   "Ada"
  ],
- "written": 1797101710.8,
- "written_at": "2026-12-12 18:55:10 UTC"
+ "written": 1797101711.2,
+ "written_at": "2026-12-12 18:55:11 UTC"
 }

@@ -1,0 +1,10 @@
+{
+ "id": "join-budget-categories-report-store",
+ "module": "app",
+ "owner": null,
+ "status": "open",
+ "surface": [
+  "app"
+ ],
+ "title": "The app builds the users of a changed contract: budget is used by cli, report; categories is used by cli, report; report is used by cli; store is used by budget, cli, report"
+}
