@@ -3,7 +3,7 @@
   {
    "agent": "Ada",
    "card": "contract-097",
-   "minutes_ago": 0.4,
+   "minutes_ago": 0.5,
    "state": "finished"
   },
   {
@@ -15,13 +15,13 @@
   {
    "agent": "Bob",
    "card": "join-store-4",
-   "minutes_ago": 0.3,
+   "minutes_ago": 0.4,
    "state": "finished"
   },
   {
    "agent": "Cal",
    "card": "categories-098",
-   "minutes_ago": 0.1,
+   "minutes_ago": 0.2,
    "state": "finished"
   },
   {
@@ -50,6 +50,6 @@
   "subject": "report: rule 100 is held"
  },
  "working": [],
- "written": 1797102614.4,
- "written_at": "2026-12-12 19:10:14 UTC"
+ "written": 1797102615.4,
+ "written_at": "2026-12-12 19:10:15 UTC"
 }
