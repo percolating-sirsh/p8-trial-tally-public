@@ -785,6 +785,14 @@
       "surface": [
         "report"
       ]
+    },
+    {
+      "id": "store-053",
+      "module": "store",
+      "title": "Hold rule 53",
+      "surface": [
+        "store"
+      ]
     }
   ]
 }
