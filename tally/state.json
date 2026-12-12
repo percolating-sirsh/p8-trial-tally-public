@@ -21,7 +21,7 @@
    "agent": "Cal",
    "card": "categories-126",
    "claimed": 1797102777.458,
-   "last_sign_minutes_ago": 0.1,
+   "last_sign_minutes_ago": 0.0,
    "minutes_in_hand": 0.1,
    "minutes_left": null,
    "module": "categories",
@@ -99,6 +99,6 @@
   "Dee",
   "Eve"
  ],
- "written": 1797102783.0,
+ "written": 1797102783.9,
  "written_at": "2026-12-12 19:13:03 UTC"
 }
