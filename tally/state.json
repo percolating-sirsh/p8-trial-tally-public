@@ -3,19 +3,19 @@
   {
    "agent": "Ada",
    "card": "contract-193",
-   "minutes_ago": 0.7,
+   "minutes_ago": 0.8,
    "state": "finished"
   },
   {
    "agent": "Bea",
    "card": "store-197",
-   "minutes_ago": 0.1,
+   "minutes_ago": 0.2,
    "state": "finished"
   },
   {
    "agent": "Bob",
    "card": "join-store-8",
-   "minutes_ago": 0.6,
+   "minutes_ago": 0.7,
    "state": "finished"
   },
   {
@@ -50,6 +50,6 @@
   "subject": "budget: rule 199 is held"
  },
  "working": [],
- "written": 1797103238.8,
- "written_at": "2026-12-12 19:20:38 UTC"
+ "written": 1797103239.9,
+ "written_at": "2026-12-12 19:20:39 UTC"
 }
