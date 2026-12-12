@@ -3,7 +3,7 @@
   {
    "agent": "Ada",
    "card": "contract-025",
-   "minutes_ago": 1.4,
+   "minutes_ago": 1.5,
    "state": "finished"
   },
   {
@@ -44,6 +44,7 @@
   }
  ],
  "faults": [
+  "fault line: the card budget-039 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card categories-038 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card store-037 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
  ],
@@ -52,16 +53,17 @@
   "oldest_minutes": null
  },
  "open_unheld": [
+  "budget-039",
   "categories-038",
   "store-037"
  ],
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "3ef84defe0c0a712d414873d5d56fa2428e7534b",
-  "subject": "card: Hold rule 38"
+  "commit": "718e504f6855675d93b67678840f15c488d7d422",
+  "subject": "card: Hold rule 39"
  },
  "working": [],
- "written": 1797102195.6,
- "written_at": "2026-12-12 19:03:15 UTC"
+ "written": 1797102197.1,
+ "written_at": "2026-12-12 19:03:17 UTC"
 }
