@@ -1,15 +1,26 @@
 {
  "agents": [
   {
+   "agent": "Bea",
+   "card": "store-189",
+   "claimed": 1797103173.51,
+   "last_sign_minutes_ago": 0.0,
+   "minutes_in_hand": 0.0,
+   "minutes_left": null,
+   "module": "store",
+   "note": null,
+   "of": null,
+   "reason": null,
+   "state": "working",
+   "step": null,
+   "surface": [
+    "store"
+   ]
+  },
+  {
    "agent": "Ada",
    "card": "contract-169",
    "minutes_ago": 2.0,
-   "state": "finished"
-  },
-  {
-   "agent": "Bea",
-   "card": "store-185",
-   "minutes_ago": 0.2,
    "state": "finished"
   },
   {
@@ -33,15 +44,14 @@
   {
    "agent": "Eve",
    "card": "report-188",
-   "minutes_ago": 0.1,
+   "minutes_ago": 0.2,
    "state": "finished"
   }
  ],
  "faults": [
   "fault line: the card budget-191 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card categories-190 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
-  "fault line: the card report-192 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
-  "fault line: the card store-189 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
+  "fault line: the card report-192 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
  ],
  "needs_unclaimed": {
   "count": 0,
@@ -50,8 +60,7 @@
  "open_unheld": [
   "budget-191",
   "categories-190",
-  "report-192",
-  "store-189"
+  "report-192"
  ],
  "project": "tally",
  "trunk": {
@@ -59,7 +68,9 @@
   "commit": "fdef28479432947455ba1f4f12dd0b74cb612f94",
   "subject": "card: Hold rule 192"
  },
- "working": [],
- "written": 1797103172.4,
- "written_at": "2026-12-12 19:19:32 UTC"
+ "working": [
+  "Bea"
+ ],
+ "written": 1797103173.7,
+ "written_at": "2026-12-12 19:19:33 UTC"
 }
