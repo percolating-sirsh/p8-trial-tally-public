@@ -1,23 +1,6 @@
 {
  "agents": [
   {
-   "agent": "Dee",
-   "card": "budget-203",
-   "claimed": 1797103257.358,
-   "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.2,
-   "minutes_left": null,
-   "module": "budget",
-   "note": null,
-   "of": null,
-   "reason": null,
-   "state": "working",
-   "step": null,
-   "surface": [
-    "budget"
-   ]
-  },
-  {
    "agent": "Cal",
    "card": "categories-202",
    "claimed": 1797103257.369,
@@ -64,6 +47,12 @@
    "state": "finished"
   },
   {
+   "agent": "Dee",
+   "card": "budget-203",
+   "minutes_ago": 0.0,
+   "state": "finished"
+  },
+  {
    "agent": "Eve",
    "card": "report-204",
    "minutes_ago": 0.0,
@@ -84,9 +73,8 @@
  },
  "working": [
   "Bea",
-  "Cal",
-  "Dee"
+  "Cal"
  ],
- "written": 1797103266.6,
- "written_at": "2026-12-12 19:21:06 UTC"
+ "written": 1797103267.1,
+ "written_at": "2026-12-12 19:21:07 UTC"
 }
