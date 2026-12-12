@@ -1553,6 +1553,14 @@
       "surface": [
         "contracts"
       ]
+    },
+    {
+      "id": "store-145",
+      "module": "store",
+      "title": "Hold rule 145",
+      "surface": [
+        "store"
+      ]
     }
   ]
 }
