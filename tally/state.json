@@ -5,7 +5,7 @@
    "card": "join-store-11",
    "claimed": 1797103650.429,
    "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.0,
+   "minutes_in_hand": 0.1,
    "minutes_left": null,
    "module": "app",
    "note": null,
@@ -20,7 +20,7 @@
   {
    "agent": "Ada",
    "card": "contract-265",
-   "minutes_ago": 0.0,
+   "minutes_ago": 0.1,
    "state": "finished"
   },
   {
@@ -32,7 +32,7 @@
   {
    "agent": "Cal",
    "card": "categories-262",
-   "minutes_ago": 0.2,
+   "minutes_ago": 0.3,
    "state": "finished"
   },
   {
@@ -57,12 +57,12 @@
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "811a44bc921791e96f693f42de8c904be64186f9",
-  "subject": "contracts: the store contract is at revision 66"
+  "commit": "c4b3be95aa649d51591f60ad56f450d36e6969ca",
+  "subject": "app: joined after contract revision 66"
  },
  "working": [
   "Bob"
  ],
- "written": 1797103651.9,
- "written_at": "2026-12-12 19:27:31 UTC"
+ "written": 1797103653.6,
+ "written_at": "2026-12-12 19:27:33 UTC"
 }
