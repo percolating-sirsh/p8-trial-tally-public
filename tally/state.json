@@ -21,7 +21,7 @@
    "agent": "Eve",
    "card": "report-208",
    "claimed": 1797103278.125,
-   "last_sign_minutes_ago": 0.1,
+   "last_sign_minutes_ago": 0.0,
    "minutes_in_hand": 0.2,
    "minutes_left": null,
    "module": "report",
@@ -54,7 +54,7 @@
   {
    "agent": "Ada",
    "card": "contract-193",
-   "minutes_ago": 1.5,
+   "minutes_ago": 1.6,
    "state": "finished"
   },
   {
@@ -87,6 +87,6 @@
   "Cal",
   "Eve"
  ],
- "written": 1797103287.7,
- "written_at": "2026-12-12 19:21:27 UTC"
+ "written": 1797103288.2,
+ "written_at": "2026-12-12 19:21:28 UTC"
 }
