@@ -27,17 +27,18 @@
   {
    "agent": "Dee",
    "card": "budget-139",
-   "minutes_ago": 0.2,
+   "minutes_ago": 0.3,
    "state": "finished"
   },
   {
    "agent": "Eve",
    "card": "report-140",
-   "minutes_ago": 0.1,
+   "minutes_ago": 0.2,
    "state": "finished"
   }
  ],
  "faults": [
+  "fault line: the card categories-142 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card store-141 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
  ],
  "needs_unclaimed": {
@@ -45,15 +46,16 @@
   "oldest_minutes": null
  },
  "open_unheld": [
+  "categories-142",
   "store-141"
  ],
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "4a825b420708942407c9f190e9e0918b6866f50f",
-  "subject": "card: Hold rule 141"
+  "commit": "2e59fa366873460f7530384c69c3787d54b529b7",
+  "subject": "card: Hold rule 142"
  },
  "working": [],
- "written": 1797102863.7,
- "written_at": "2026-12-12 19:14:23 UTC"
+ "written": 1797102864.9,
+ "written_at": "2026-12-12 19:14:24 UTC"
 }
