@@ -2257,6 +2257,14 @@
       "surface": [
         "store"
       ]
+    },
+    {
+      "id": "categories-230",
+      "module": "categories",
+      "title": "Hold rule 230",
+      "surface": [
+        "categories"
+      ]
     }
   ]
 }
