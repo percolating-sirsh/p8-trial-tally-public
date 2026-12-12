@@ -1945,6 +1945,14 @@
       "surface": [
         "report"
       ]
+    },
+    {
+      "id": "contract-193",
+      "module": "contracts",
+      "title": "Say more in the store contract",
+      "surface": [
+        "contracts"
+      ]
     }
   ]
 }
