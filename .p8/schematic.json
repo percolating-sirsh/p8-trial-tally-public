@@ -833,6 +833,14 @@
       "surface": [
         "categories"
       ]
+    },
+    {
+      "id": "budget-059",
+      "module": "budget",
+      "title": "Hold rule 59",
+      "surface": [
+        "budget"
+      ]
     }
   ]
 }
