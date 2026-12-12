@@ -20,7 +20,7 @@
   {
    "agent": "Ada",
    "card": "contract-241",
-   "minutes_ago": 0.0,
+   "minutes_ago": 0.1,
    "state": "finished"
   },
   {
@@ -38,7 +38,7 @@
   {
    "agent": "Dee",
    "card": "budget-239",
-   "minutes_ago": 0.2,
+   "minutes_ago": 0.3,
    "state": "finished"
   },
   {
@@ -57,12 +57,12 @@
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "ee000dba22d6a3bda29f35f5be1afc8b6ba63ed0",
-  "subject": "contracts: the store contract is at revision 60"
+  "commit": "2c4b8e878ffb1aad337017b60f51ef6144c6e2c8",
+  "subject": "app: joined after contract revision 60"
  },
  "working": [
   "Bob"
  ],
- "written": 1797103493.8,
- "written_at": "2026-12-12 19:24:53 UTC"
+ "written": 1797103495.4,
+ "written_at": "2026-12-12 19:24:55 UTC"
 }
