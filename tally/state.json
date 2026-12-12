@@ -18,6 +18,23 @@
    ]
   },
   {
+   "agent": "Cal",
+   "card": "categories-090",
+   "claimed": 1797102539.451,
+   "last_sign_minutes_ago": 0.0,
+   "minutes_in_hand": 0.0,
+   "minutes_left": null,
+   "module": "categories",
+   "note": null,
+   "of": null,
+   "reason": null,
+   "state": "working",
+   "step": null,
+   "surface": [
+    "categories"
+   ]
+  },
+  {
    "agent": "Bea",
    "card": "store-089",
    "claimed": 1797102539.438,
@@ -37,19 +54,13 @@
   {
    "agent": "Ada",
    "card": "contract-073",
-   "minutes_ago": 1.7,
+   "minutes_ago": 1.8,
    "state": "finished"
   },
   {
    "agent": "Bob",
    "card": "join-store-3",
-   "minutes_ago": 1.6,
-   "state": "finished"
-  },
-  {
-   "agent": "Cal",
-   "card": "categories-086",
-   "minutes_ago": 0.1,
+   "minutes_ago": 1.7,
    "state": "finished"
   },
   {
@@ -60,7 +71,6 @@
   }
  ],
  "faults": [
-  "fault line: the card categories-090 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card report-092 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
  ],
  "needs_unclaimed": {
@@ -68,7 +78,6 @@
   "oldest_minutes": null
  },
  "open_unheld": [
-  "categories-090",
   "report-092"
  ],
  "project": "tally",
@@ -79,8 +88,9 @@
  },
  "working": [
   "Bea",
+  "Cal",
   "Dee"
  ],
- "written": 1797102540.4,
- "written_at": "2026-12-12 19:09:00 UTC"
+ "written": 1797102541.2,
+ "written_at": "2026-12-12 19:09:01 UTC"
 }
