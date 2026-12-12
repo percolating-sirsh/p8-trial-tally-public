@@ -38,6 +38,7 @@
   }
  ],
  "faults": [
+  "fault line: the card categories-250 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card store-249 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
  ],
  "needs_unclaimed": {
@@ -45,15 +46,16 @@
   "oldest_minutes": null
  },
  "open_unheld": [
+  "categories-250",
   "store-249"
  ],
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "46e30c173d194a03e291bdff34c4b817a9117848",
-  "subject": "card: Hold rule 249"
+  "commit": "1867c1ba2d28a4fc500be84bb2b5dd903aef578c",
+  "subject": "card: Hold rule 250"
  },
  "working": [],
- "written": 1797103555.5,
- "written_at": "2026-12-12 19:25:55 UTC"
+ "written": 1797103556.5,
+ "written_at": "2026-12-12 19:25:56 UTC"
 }
