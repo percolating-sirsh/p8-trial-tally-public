@@ -15,7 +15,7 @@
   {
    "agent": "Bob",
    "card": "join-store-11",
-   "minutes_ago": 1.8,
+   "minutes_ago": 1.9,
    "state": "finished"
   },
   {
@@ -38,6 +38,7 @@
   }
  ],
  "faults": [
+  "fault line: the card budget-283 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card categories-282 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card store-281 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
  ],
@@ -46,16 +47,17 @@
   "oldest_minutes": null
  },
  "open_unheld": [
+  "budget-283",
   "categories-282",
   "store-281"
  ],
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "771e71fd9ef2b90b20d278e073d74e4cb4c04bb4",
-  "subject": "card: Hold rule 282"
+  "commit": "81b4bcaa3d71cc0b9daa493f24ca097f4f4c3122",
+  "subject": "card: Hold rule 283"
  },
  "working": [],
- "written": 1797103766.5,
- "written_at": "2026-12-12 19:29:26 UTC"
+ "written": 1797103767.5,
+ "written_at": "2026-12-12 19:29:27 UTC"
 }
