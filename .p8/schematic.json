@@ -633,6 +633,14 @@
       "surface": [
         "categories"
       ]
+    },
+    {
+      "id": "budget-035",
+      "module": "budget",
+      "title": "Hold rule 35",
+      "surface": [
+        "budget"
+      ]
     }
   ]
 }
