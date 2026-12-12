@@ -1,6 +1,23 @@
 {
  "agents": [
   {
+   "agent": "Dee",
+   "card": "budget-171",
+   "claimed": 1797103064.759,
+   "last_sign_minutes_ago": 0.0,
+   "minutes_in_hand": 0.0,
+   "minutes_left": null,
+   "module": "budget",
+   "note": null,
+   "of": null,
+   "reason": null,
+   "state": "working",
+   "step": null,
+   "surface": [
+    "budget"
+   ]
+  },
+  {
    "agent": "Cal",
    "card": "categories-170",
    "claimed": 1797103064.756,
@@ -36,12 +53,6 @@
    "state": "finished"
   },
   {
-   "agent": "Dee",
-   "card": "budget-167",
-   "minutes_ago": 0.3,
-   "state": "finished"
-  },
-  {
    "agent": "Eve",
    "card": "report-168",
    "minutes_ago": 0.4,
@@ -49,7 +60,6 @@
   }
  ],
  "faults": [
-  "fault line: the card budget-171 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card report-172 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card store-169 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
  ],
@@ -58,7 +68,6 @@
   "oldest_minutes": null
  },
  "open_unheld": [
-  "budget-171",
   "report-172",
   "store-169"
  ],
@@ -69,8 +78,9 @@
   "subject": "card: Hold rule 172"
  },
  "working": [
-  "Cal"
+  "Cal",
+  "Dee"
  ],
- "written": 1797103065.0,
- "written_at": "2026-12-12 19:17:44 UTC"
+ "written": 1797103065.9,
+ "written_at": "2026-12-12 19:17:45 UTC"
 }
