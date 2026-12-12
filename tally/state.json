@@ -4,7 +4,7 @@
    "agent": "Cal",
    "card": "categories-090",
    "claimed": 1797102539.451,
-   "last_sign_minutes_ago": 0.1,
+   "last_sign_minutes_ago": 0.2,
    "minutes_in_hand": 0.2,
    "minutes_left": null,
    "module": "categories",
@@ -35,38 +35,27 @@
    ]
   },
   {
-   "agent": "Bea",
-   "card": "store-089",
-   "claimed": 1797102539.438,
-   "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.2,
-   "minutes_left": null,
-   "module": "store",
-   "note": null,
-   "of": null,
-   "reason": null,
-   "state": "working",
-   "step": null,
-   "surface": [
-    "store"
-   ]
-  },
-  {
    "agent": "Ada",
    "card": "contract-073",
-   "minutes_ago": 1.9,
+   "minutes_ago": 2.0,
+   "state": "finished"
+  },
+  {
+   "agent": "Bea",
+   "card": "store-089",
+   "minutes_ago": 0.0,
    "state": "finished"
   },
   {
    "agent": "Bob",
    "card": "join-store-3",
-   "minutes_ago": 1.8,
+   "minutes_ago": 1.9,
    "state": "finished"
   },
   {
    "agent": "Dee",
    "card": "budget-091",
-   "minutes_ago": 0.0,
+   "minutes_ago": 0.1,
    "state": "finished"
   }
  ],
@@ -83,10 +72,9 @@
   "subject": "report: rule 92 is held"
  },
  "working": [
-  "Bea",
   "Cal",
   "Eve"
  ],
- "written": 1797102552.2,
+ "written": 1797102552.8,
  "written_at": "2026-12-12 19:09:12 UTC"
 }
