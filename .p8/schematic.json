@@ -2681,6 +2681,14 @@
       "surface": [
         "report"
       ]
+    },
+    {
+      "id": "store-281",
+      "module": "store",
+      "title": "Hold rule 281",
+      "surface": [
+        "store"
+      ]
     }
   ]
 }
