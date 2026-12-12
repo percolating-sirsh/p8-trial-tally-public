@@ -2,6 +2,8 @@
 
 Tally is a small command line tool for one person who wants to know where their money goes. They type what they spent, and it keeps the entries in a file on their own machine, sorts them into categories, warns them when a budget is passed, and prints a monthly report.
 
+Settings: the P8 Build defaults.
+
 A P8 Build project.
 
 - `p8 board` lists the cards. `p8 claim <card> --agent <you>` takes one and prints what it says: what to do, its rule and what closes it.
