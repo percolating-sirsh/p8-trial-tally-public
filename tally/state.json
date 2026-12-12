@@ -5,7 +5,7 @@
    "card": "join-store-12",
    "claimed": 1797103813.317,
    "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.0,
+   "minutes_in_hand": 0.1,
    "minutes_left": null,
    "module": "app",
    "note": null,
@@ -63,6 +63,6 @@
  "working": [
   "Bob"
  ],
- "written": 1797103816.3,
+ "written": 1797103816.7,
  "written_at": "2026-12-12 19:30:16 UTC"
 }
