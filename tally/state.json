@@ -66,7 +66,7 @@
   {
    "agent": "Bob",
    "card": "join-store-11",
-   "minutes_ago": 0.2,
+   "minutes_ago": 0.3,
    "state": "finished"
   }
  ],
@@ -79,14 +79,14 @@
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "d63a42fd333093299c4dff07fb3374c318e14340",
-  "subject": "categories: rule 266 is held"
+  "commit": "f66336b99890ec74270d9472b4bf5fcc2fd46ddd",
+  "subject": "budget: rule 267 is held"
  },
  "working": [
   "Cal",
   "Dee",
   "Eve"
  ],
- "written": 1797103670.1,
- "written_at": "2026-12-12 19:27:50 UTC"
+ "written": 1797103671.5,
+ "written_at": "2026-12-12 19:27:51 UTC"
 }
