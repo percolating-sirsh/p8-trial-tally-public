@@ -2769,6 +2769,14 @@
       "surface": [
         "categories"
       ]
+    },
+    {
+      "id": "budget-291",
+      "module": "budget",
+      "title": "Hold rule 291",
+      "surface": [
+        "budget"
+      ]
     }
   ]
 }
