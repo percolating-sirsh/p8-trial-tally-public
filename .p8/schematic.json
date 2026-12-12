@@ -425,6 +425,14 @@
       "surface": [
         "store"
       ]
+    },
+    {
+      "id": "categories-010",
+      "module": "categories",
+      "title": "Hold rule 10",
+      "surface": [
+        "categories"
+      ]
     }
   ]
 }
