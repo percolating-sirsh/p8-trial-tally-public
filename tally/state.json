@@ -26,19 +26,19 @@
   {
    "agent": "Bob",
    "card": "join-budget-categories-report-store",
-   "minutes_ago": 3.5,
+   "minutes_ago": 3.6,
    "state": "finished"
   },
   {
    "agent": "Cal",
    "card": "categories-022",
-   "minutes_ago": 0.0,
+   "minutes_ago": 0.1,
    "state": "finished"
   },
   {
    "agent": "Dee",
    "card": "budget-023",
-   "minutes_ago": 0.2,
+   "minutes_ago": 0.3,
    "state": "finished"
   },
   {
@@ -50,7 +50,7 @@
   {
    "agent": "Fin",
    "card": "build-cli",
-   "minutes_ago": 4.1,
+   "minutes_ago": 4.2,
    "state": "finished"
   }
  ],
@@ -69,6 +69,6 @@
  "working": [
   "Ada"
  ],
- "written": 1797102102.1,
- "written_at": "2026-12-12 19:01:42 UTC"
+ "written": 1797102104.0,
+ "written_at": "2026-12-12 19:01:43 UTC"
 }
