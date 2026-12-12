@@ -4,7 +4,7 @@
    "agent": "Dee",
    "card": "budget-295",
    "claimed": 1797103843.62,
-   "last_sign_minutes_ago": 0.1,
+   "last_sign_minutes_ago": 0.0,
    "minutes_in_hand": 0.1,
    "minutes_left": null,
    "module": "budget",
@@ -71,13 +71,13 @@
   {
    "agent": "Ada",
    "card": "contract-289",
-   "minutes_ago": 0.6,
+   "minutes_ago": 0.7,
    "state": "finished"
   },
   {
    "agent": "Bob",
    "card": "join-store-12",
-   "minutes_ago": 0.5,
+   "minutes_ago": 0.6,
    "state": "finished"
   }
  ],
@@ -90,8 +90,8 @@
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "6d9972cbaad059120b650f88d537bd13684c8276",
-  "subject": "store: rule 293 is held"
+  "commit": "8f18a07ce387f68777d9e5f08a074dcecd256df7",
+  "subject": "report: rule 296 is held"
  },
  "working": [
   "Bea",
@@ -99,6 +99,6 @@
   "Dee",
   "Eve"
  ],
- "written": 1797103850.7,
- "written_at": "2026-12-12 19:30:50 UTC"
+ "written": 1797103851.2,
+ "written_at": "2026-12-12 19:30:51 UTC"
 }
