@@ -1529,6 +1529,14 @@
       "surface": [
         "categories"
       ]
+    },
+    {
+      "id": "budget-143",
+      "module": "budget",
+      "title": "Hold rule 143",
+      "surface": [
+        "budget"
+      ]
     }
   ]
 }
