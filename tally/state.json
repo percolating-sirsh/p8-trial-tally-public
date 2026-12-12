@@ -3,24 +3,8 @@
   {
    "agent": "Ada",
    "card": "5-interfaces",
-   "claimed": 1797101664.22,
-   "last_sign_minutes_ago": 0.1,
-   "minutes_in_hand": 0.8,
-   "minutes_left": null,
-   "module": "project",
-   "note": null,
-   "of": null,
-   "reason": null,
-   "state": "working",
-   "step": null,
-   "surface": [
-    "contracts",
-    "store",
-    "categories",
-    "budget",
-    "report",
-    "cli"
-   ]
+   "minutes_ago": 0.0,
+   "state": "finished"
   }
  ],
  "faults": [
@@ -43,9 +27,7 @@
   "commit": "097ded408143add6b31865ec79317bec78d1f861",
   "subject": "contracts: five modules have an interface, a fake and contract tests"
  },
- "working": [
-  "Ada"
- ],
- "written": 1797101714.5,
+ "working": [],
+ "written": 1797101714.9,
  "written_at": "2026-12-12 18:55:14 UTC"
 }
