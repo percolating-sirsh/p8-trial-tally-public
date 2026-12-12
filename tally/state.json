@@ -9,7 +9,7 @@
   {
    "agent": "Bea",
    "card": "store-045",
-   "minutes_ago": 0.2,
+   "minutes_ago": 0.3,
    "state": "finished"
   },
   {
@@ -43,19 +43,23 @@
    "state": "finished"
   }
  ],
- "faults": [],
+ "faults": [
+  "fault line: the card store-049 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
+ ],
  "needs_unclaimed": {
   "count": 0,
   "oldest_minutes": null
  },
- "open_unheld": [],
+ "open_unheld": [
+  "store-049"
+ ],
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "c0c8e780b2636d1f43c17978d4698a4c1a13b190",
-  "subject": "app: joined after contract revision 12"
+  "commit": "2b780f7354fdb5d3bc053c9de075db60d27bf6b3",
+  "subject": "card: Hold rule 49"
  },
  "working": [],
- "written": 1797102280.3,
- "written_at": "2026-12-12 19:04:40 UTC"
+ "written": 1797102281.4,
+ "written_at": "2026-12-12 19:04:41 UTC"
 }
