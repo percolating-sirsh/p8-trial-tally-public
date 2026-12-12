@@ -26,13 +26,13 @@
   {
    "agent": "Bob",
    "card": "join-store-3",
-   "minutes_ago": 2.3,
+   "minutes_ago": 2.4,
    "state": "finished"
   },
   {
    "agent": "Cal",
    "card": "categories-094",
-   "minutes_ago": 0.0,
+   "minutes_ago": 0.1,
    "state": "finished"
   },
   {
@@ -63,6 +63,6 @@
  "working": [
   "Ada"
  ],
- "written": 1797102581.9,
- "written_at": "2026-12-12 19:09:41 UTC"
+ "written": 1797102583.3,
+ "written_at": "2026-12-12 19:09:43 UTC"
 }
