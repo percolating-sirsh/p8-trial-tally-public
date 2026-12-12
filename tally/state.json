@@ -18,6 +18,23 @@
    ]
   },
   {
+   "agent": "Cal",
+   "card": "categories-138",
+   "claimed": 1797102841.231,
+   "last_sign_minutes_ago": 0.0,
+   "minutes_in_hand": 0.0,
+   "minutes_left": null,
+   "module": "categories",
+   "note": null,
+   "of": null,
+   "reason": null,
+   "state": "working",
+   "step": null,
+   "surface": [
+    "categories"
+   ]
+  },
+  {
    "agent": "Ada",
    "card": "contract-121",
    "minutes_ago": 1.9,
@@ -36,12 +53,6 @@
    "state": "finished"
   },
   {
-   "agent": "Cal",
-   "card": "categories-134",
-   "minutes_ago": 0.2,
-   "state": "finished"
-  },
-  {
    "agent": "Eve",
    "card": "report-136",
    "minutes_ago": 0.1,
@@ -49,7 +60,6 @@
   }
  ],
  "faults": [
-  "fault line: the card categories-138 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card report-140 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card store-137 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
  ],
@@ -58,7 +68,6 @@
   "oldest_minutes": null
  },
  "open_unheld": [
-  "categories-138",
   "report-140",
   "store-137"
  ],
@@ -69,8 +78,9 @@
   "subject": "card: Hold rule 140"
  },
  "working": [
+  "Cal",
   "Dee"
  ],
- "written": 1797102841.4,
- "written_at": "2026-12-12 19:14:01 UTC"
+ "written": 1797102842.2,
+ "written_at": "2026-12-12 19:14:02 UTC"
 }
