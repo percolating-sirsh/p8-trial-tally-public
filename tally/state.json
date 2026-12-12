@@ -4,7 +4,7 @@
    "agent": "Dee",
    "card": "budget-275",
    "claimed": 1797103707.071,
-   "last_sign_minutes_ago": 0.1,
+   "last_sign_minutes_ago": 0.0,
    "minutes_in_hand": 0.1,
    "minutes_left": null,
    "module": "budget",
@@ -71,7 +71,7 @@
   {
    "agent": "Ada",
    "card": "contract-265",
-   "minutes_ago": 1.0,
+   "minutes_ago": 1.1,
    "state": "finished"
   },
   {
@@ -90,8 +90,8 @@
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "74305e4ec4a9d9faf42fa3b23757800e1a01938e",
-  "subject": "card: Hold rule 276"
+  "commit": "d517d359422c9f44077f814616445811fdae5af0",
+  "subject": "store: rule 273 is held"
  },
  "working": [
   "Bea",
@@ -99,6 +99,6 @@
   "Dee",
   "Eve"
  ],
- "written": 1797103711.2,
- "written_at": "2026-12-12 19:28:31 UTC"
+ "written": 1797103712.2,
+ "written_at": "2026-12-12 19:28:32 UTC"
 }
