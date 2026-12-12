@@ -21,7 +21,7 @@
    "agent": "Cal",
    "card": "categories-294",
    "claimed": 1797103843.621,
-   "last_sign_minutes_ago": 0.1,
+   "last_sign_minutes_ago": 0.0,
    "minutes_in_hand": 0.1,
    "minutes_left": null,
    "module": "categories",
@@ -90,8 +90,8 @@
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "a1dc8f8d7b86e75f86bb26425465db8cb49857b2",
-  "subject": "card: Hold rule 296"
+  "commit": "6d9972cbaad059120b650f88d537bd13684c8276",
+  "subject": "store: rule 293 is held"
  },
  "working": [
   "Bea",
@@ -99,6 +99,6 @@
   "Dee",
   "Eve"
  ],
- "written": 1797103848.4,
- "written_at": "2026-12-12 19:30:48 UTC"
+ "written": 1797103849.2,
+ "written_at": "2026-12-12 19:30:49 UTC"
 }
