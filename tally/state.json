@@ -4,8 +4,8 @@
    "agent": "Ada",
    "card": "3-soft-contracts",
    "claimed": 1797101628.153,
-   "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.1,
+   "last_sign_minutes_ago": 0.1,
+   "minutes_in_hand": 0.2,
    "minutes_left": null,
    "module": "project",
    "note": null,
@@ -34,12 +34,12 @@
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "ca6ce191566c11327ad7699729d02b7bb48167e7",
-  "subject": "project: the defaults stand Clause: PRJ-2: the project runs on the P8 Build defaults"
+  "commit": "26eceb56b98dcc4e22311fdf504bdc899c911acc",
+  "subject": "project: what tally believes, the words it uses, and that it has no face Clause: PRJ-3: money is whole cents and never a float Clause: PRJ-4: a bad line of input is refused with a reason"
  },
  "working": [
   "Ada"
  ],
- "written": 1797101632.2,
- "written_at": "2026-12-12 18:53:52 UTC"
+ "written": 1797101637.2,
+ "written_at": "2026-12-12 18:53:57 UTC"
 }
