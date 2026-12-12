@@ -905,6 +905,14 @@
       "surface": [
         "budget"
       ]
+    },
+    {
+      "id": "report-068",
+      "module": "report",
+      "title": "Hold rule 68",
+      "surface": [
+        "report"
+      ]
     }
   ]
 }
