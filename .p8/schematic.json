@@ -1793,6 +1793,14 @@
       "surface": [
         "store"
       ]
+    },
+    {
+      "id": "categories-174",
+      "module": "categories",
+      "title": "Hold rule 174",
+      "surface": [
+        "categories"
+      ]
     }
   ]
 }
