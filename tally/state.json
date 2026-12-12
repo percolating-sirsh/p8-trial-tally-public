@@ -1,6 +1,23 @@
 {
  "agents": [
   {
+   "agent": "Dee",
+   "card": "budget-051",
+   "claimed": 1797102286.205,
+   "last_sign_minutes_ago": 0.0,
+   "minutes_in_hand": 0.0,
+   "minutes_left": null,
+   "module": "budget",
+   "note": null,
+   "of": null,
+   "reason": null,
+   "state": "working",
+   "step": null,
+   "surface": [
+    "budget"
+   ]
+  },
+  {
    "agent": "Ada",
    "card": "contract-049",
    "minutes_ago": 0.2,
@@ -25,15 +42,9 @@
    "state": "finished"
   },
   {
-   "agent": "Dee",
-   "card": "budget-047",
-   "minutes_ago": 0.4,
-   "state": "finished"
-  },
-  {
    "agent": "Eve",
    "card": "report-048",
-   "minutes_ago": 0.4,
+   "minutes_ago": 0.5,
    "state": "finished"
   },
   {
@@ -44,7 +55,6 @@
   }
  ],
  "faults": [
-  "fault line: the card budget-051 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card categories-050 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card report-052 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card store-049 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
@@ -54,7 +64,6 @@
   "oldest_minutes": null
  },
  "open_unheld": [
-  "budget-051",
   "categories-050",
   "report-052",
   "store-049"
@@ -65,7 +74,9 @@
   "commit": "83e6154b869a250f75810e6fdd92df3578fc2e39",
   "subject": "card: Hold rule 52"
  },
- "working": [],
- "written": 1797102284.9,
- "written_at": "2026-12-12 19:04:44 UTC"
+ "working": [
+  "Dee"
+ ],
+ "written": 1797102286.4,
+ "written_at": "2026-12-12 19:04:46 UTC"
 }
