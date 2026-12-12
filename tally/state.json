@@ -18,32 +18,21 @@
    ]
   },
   {
-   "agent": "Bea",
-   "card": "store-201",
-   "claimed": 1797103257.355,
-   "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.2,
-   "minutes_left": null,
-   "module": "store",
-   "note": null,
-   "of": null,
-   "reason": null,
-   "state": "working",
-   "step": null,
-   "surface": [
-    "store"
-   ]
-  },
-  {
    "agent": "Ada",
    "card": "contract-193",
    "minutes_ago": 1.2,
    "state": "finished"
   },
   {
+   "agent": "Bea",
+   "card": "store-201",
+   "minutes_ago": 0.0,
+   "state": "finished"
+  },
+  {
    "agent": "Bob",
    "card": "join-store-8",
-   "minutes_ago": 1.1,
+   "minutes_ago": 1.2,
    "state": "finished"
   },
   {
@@ -72,9 +61,8 @@
   "subject": "categories: rule 202 is held"
  },
  "working": [
-  "Bea",
   "Cal"
  ],
- "written": 1797103269.0,
- "written_at": "2026-12-12 19:21:08 UTC"
+ "written": 1797103269.5,
+ "written_at": "2026-12-12 19:21:09 UTC"
 }
