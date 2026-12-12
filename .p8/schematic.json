@@ -1193,6 +1193,14 @@
       "surface": [
         "store"
       ]
+    },
+    {
+      "id": "categories-102",
+      "module": "categories",
+      "title": "Hold rule 102",
+      "surface": [
+        "categories"
+      ]
     }
   ]
 }
