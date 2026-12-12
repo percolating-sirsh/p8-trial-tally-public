@@ -5,7 +5,7 @@
    "card": "budget-015",
    "claimed": 1797102021.989,
    "last_sign_minutes_ago": 0.1,
-   "minutes_in_hand": 0.1,
+   "minutes_in_hand": 0.2,
    "minutes_left": null,
    "module": "budget",
    "note": null,
@@ -22,7 +22,7 @@
    "card": "report-016",
    "claimed": 1797102021.994,
    "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.1,
+   "minutes_in_hand": 0.2,
    "minutes_left": null,
    "module": "report",
    "note": null,
@@ -39,7 +39,7 @@
    "card": "store-013",
    "claimed": 1797102021.989,
    "last_sign_minutes_ago": 0.1,
-   "minutes_in_hand": 0.1,
+   "minutes_in_hand": 0.2,
    "minutes_left": null,
    "module": "store",
    "note": null,
@@ -54,7 +54,7 @@
   {
    "agent": "Ada",
    "card": "7-first-cards",
-   "minutes_ago": 2.1,
+   "minutes_ago": 2.2,
    "state": "finished"
   },
   {
@@ -72,7 +72,7 @@
   {
    "agent": "Fin",
    "card": "build-cli",
-   "minutes_ago": 2.9,
+   "minutes_ago": 3.0,
    "state": "finished"
   }
  ],
@@ -85,14 +85,14 @@
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "07d333f06c89f99bfe328cc05f175f081c0e8dcb",
-  "subject": "report: rule 16 is held"
+  "commit": "24e29f89ca2c359a9dbfb676b3758547f5add720",
+  "subject": "store: rule 13 is held"
  },
  "working": [
   "Bea",
   "Dee",
   "Eve"
  ],
- "written": 1797102030.8,
- "written_at": "2026-12-12 19:00:30 UTC"
+ "written": 1797102031.9,
+ "written_at": "2026-12-12 19:00:31 UTC"
 }
