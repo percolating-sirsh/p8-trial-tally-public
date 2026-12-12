@@ -9,7 +9,7 @@
   {
    "agent": "Bea",
    "card": "store-001",
-   "minutes_ago": 0.1,
+   "minutes_ago": 0.2,
    "state": "finished"
   },
   {
@@ -21,7 +21,7 @@
   {
    "agent": "Cal",
    "card": "categories-002",
-   "minutes_ago": 0.0,
+   "minutes_ago": 0.1,
    "state": "finished"
   },
   {
@@ -44,6 +44,7 @@
   }
  ],
  "faults": [
+  "fault line: the card budget-007 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card categories-006 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card store-005 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
  ],
@@ -52,16 +53,17 @@
   "oldest_minutes": null
  },
  "open_unheld": [
+  "budget-007",
   "categories-006",
   "store-005"
  ],
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "16eaf3d7dac60ee5f3ddbe514c2736b93340488e",
-  "subject": "card: Hold rule 6"
+  "commit": "6fc6a766c39018a888d7cee92a9c580849cf37d5",
+  "subject": "card: Hold rule 7"
  },
  "working": [],
- "written": 1797101966.1,
- "written_at": "2026-12-12 18:59:26 UTC"
+ "written": 1797101967.7,
+ "written_at": "2026-12-12 18:59:27 UTC"
 }
