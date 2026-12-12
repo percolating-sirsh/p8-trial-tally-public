@@ -1777,6 +1777,14 @@
       "surface": [
         "budget"
       ]
+    },
+    {
+      "id": "report-172",
+      "module": "report",
+      "title": "Hold rule 172",
+      "surface": [
+        "report"
+      ]
     }
   ]
 }
