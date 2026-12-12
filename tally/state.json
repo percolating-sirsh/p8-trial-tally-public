@@ -9,7 +9,7 @@
   {
    "agent": "Bea",
    "card": "store-077",
-   "minutes_ago": 0.1,
+   "minutes_ago": 0.2,
    "state": "finished"
   },
   {
@@ -50,6 +50,6 @@
   "subject": "report: rule 80 is held"
  },
  "working": [],
- "written": 1797102487.2,
- "written_at": "2026-12-12 19:08:07 UTC"
+ "written": 1797102489.0,
+ "written_at": "2026-12-12 19:08:08 UTC"
 }
