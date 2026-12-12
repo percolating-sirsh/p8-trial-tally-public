@@ -1385,6 +1385,14 @@
       "surface": [
         "report"
       ]
+    },
+    {
+      "id": "store-125",
+      "module": "store",
+      "title": "Hold rule 125",
+      "surface": [
+        "store"
+      ]
     }
   ]
 }
