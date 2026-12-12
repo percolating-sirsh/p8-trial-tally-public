@@ -18,23 +18,6 @@
    ]
   },
   {
-   "agent": "Cal",
-   "card": "categories-122",
-   "claimed": 1797102750.195,
-   "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.2,
-   "minutes_left": null,
-   "module": "categories",
-   "note": null,
-   "of": null,
-   "reason": null,
-   "state": "working",
-   "step": null,
-   "surface": [
-    "categories"
-   ]
-  },
-  {
    "agent": "Eve",
    "card": "report-124",
    "claimed": 1797102750.218,
@@ -68,6 +51,12 @@
    "card": "join-store-5",
    "minutes_ago": 0.5,
    "state": "finished"
+  },
+  {
+   "agent": "Cal",
+   "card": "categories-122",
+   "minutes_ago": 0.0,
+   "state": "finished"
   }
  ],
  "faults": [],
@@ -83,10 +72,9 @@
   "subject": "report: rule 124 is held"
  },
  "working": [
-  "Cal",
   "Dee",
   "Eve"
  ],
- "written": 1797102763.6,
- "written_at": "2026-12-12 19:12:43 UTC"
+ "written": 1797102764.3,
+ "written_at": "2026-12-12 19:12:44 UTC"
 }
