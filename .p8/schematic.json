@@ -1833,6 +1833,14 @@
       "surface": [
         "categories"
       ]
+    },
+    {
+      "id": "budget-179",
+      "module": "budget",
+      "title": "Hold rule 179",
+      "surface": [
+        "budget"
+      ]
     }
   ]
 }
