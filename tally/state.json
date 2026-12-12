@@ -3,13 +3,13 @@
   {
    "agent": "Ada",
    "card": "contract-049",
-   "minutes_ago": 0.5,
+   "minutes_ago": 0.6,
    "state": "finished"
   },
   {
    "agent": "Bea",
    "card": "store-049",
-   "minutes_ago": 0.1,
+   "minutes_ago": 0.2,
    "state": "finished"
   },
   {
@@ -39,13 +39,14 @@
   {
    "agent": "Fin",
    "card": "build-cli",
-   "minutes_ago": 7.5,
+   "minutes_ago": 7.6,
    "state": "finished"
   }
  ],
  "faults": [
   "fault line: the card budget-055 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card categories-054 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
+  "fault line: the card report-056 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card store-053 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
  ],
  "needs_unclaimed": {
@@ -55,15 +56,16 @@
  "open_unheld": [
   "budget-055",
   "categories-054",
+  "report-056",
   "store-053"
  ],
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "04864965148ff9e304900506fae601bcd05663c9",
-  "subject": "card: Hold rule 55"
+  "commit": "1b04467e8bfa3006233cc6b0ca337345151130b1",
+  "subject": "card: Hold rule 56"
  },
  "working": [],
- "written": 1797102306.0,
- "written_at": "2026-12-12 19:05:06 UTC"
+ "written": 1797102307.1,
+ "written_at": "2026-12-12 19:05:07 UTC"
 }
