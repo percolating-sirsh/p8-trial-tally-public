@@ -5,7 +5,7 @@
    "card": "report-036",
    "claimed": 1797102173.472,
    "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.2,
+   "minutes_in_hand": 0.3,
    "minutes_left": null,
    "module": "report",
    "note": null,
@@ -22,7 +22,7 @@
    "card": "store-033",
    "claimed": 1797102173.474,
    "last_sign_minutes_ago": 0.2,
-   "minutes_in_hand": 0.2,
+   "minutes_in_hand": 0.3,
    "minutes_left": null,
    "module": "store",
    "note": null,
@@ -74,13 +74,13 @@
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "4722661b9ea334545071d874d203564a76f99095",
-  "subject": "report: rule 36 is held"
+  "commit": "f6fa9fc6841640c52a1fe280274c6b140f46ac05",
+  "subject": "store: rule 33 is held"
  },
  "working": [
   "Bea",
   "Eve"
  ],
- "written": 1797102187.6,
- "written_at": "2026-12-12 19:03:07 UTC"
+ "written": 1797102189.0,
+ "written_at": "2026-12-12 19:03:08 UTC"
 }
