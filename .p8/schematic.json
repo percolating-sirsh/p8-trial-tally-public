@@ -713,6 +713,14 @@
       "surface": [
         "report"
       ]
+    },
+    {
+      "id": "store-045",
+      "module": "store",
+      "title": "Hold rule 45",
+      "surface": [
+        "store"
+      ]
     }
   ]
 }
