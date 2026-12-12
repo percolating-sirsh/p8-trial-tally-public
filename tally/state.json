@@ -5,7 +5,7 @@
    "card": "report-172",
    "claimed": 1797103064.756,
    "last_sign_minutes_ago": 0.2,
-   "minutes_in_hand": 0.2,
+   "minutes_in_hand": 0.3,
    "minutes_left": null,
    "module": "report",
    "note": null,
@@ -18,26 +18,15 @@
    ]
   },
   {
-   "agent": "Bea",
-   "card": "store-169",
-   "claimed": 1797103064.756,
-   "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.2,
-   "minutes_left": null,
-   "module": "store",
-   "note": null,
-   "of": null,
-   "reason": null,
-   "state": "working",
-   "step": null,
-   "surface": [
-    "store"
-   ]
-  },
-  {
    "agent": "Ada",
    "card": "contract-169",
    "minutes_ago": 0.4,
+   "state": "finished"
+  },
+  {
+   "agent": "Bea",
+   "card": "store-169",
+   "minutes_ago": 0.0,
    "state": "finished"
   },
   {
@@ -72,9 +61,8 @@
   "subject": "report: rule 172 is held"
  },
  "working": [
-  "Bea",
   "Eve"
  ],
- "written": 1797103079.4,
+ "written": 1797103080.0,
  "written_at": "2026-12-12 19:17:59 UTC"
 }
