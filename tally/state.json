@@ -1,26 +1,9 @@
 {
  "agents": [
   {
-   "agent": "Dee",
-   "card": "budget-043",
-   "claimed": 1797102229.098,
-   "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.3,
-   "minutes_left": null,
-   "module": "budget",
-   "note": null,
-   "of": null,
-   "reason": null,
-   "state": "working",
-   "step": null,
-   "surface": [
-    "budget"
-   ]
-  },
-  {
    "agent": "Ada",
    "card": "contract-025",
-   "minutes_ago": 2.2,
+   "minutes_ago": 2.3,
    "state": "finished"
   },
   {
@@ -38,6 +21,12 @@
   {
    "agent": "Cal",
    "card": "categories-042",
+   "minutes_ago": 0.0,
+   "state": "finished"
+  },
+  {
+   "agent": "Dee",
+   "card": "budget-043",
    "minutes_ago": 0.0,
    "state": "finished"
   },
@@ -66,9 +55,7 @@
   "commit": "af5e5151a6bd23a6d5f751cbc334e3f98d9ae71b",
   "subject": "budget: rule 43 is held"
  },
- "working": [
-  "Dee"
- ],
- "written": 1797102244.2,
+ "working": [],
+ "written": 1797102244.6,
  "written_at": "2026-12-12 19:04:04 UTC"
 }
