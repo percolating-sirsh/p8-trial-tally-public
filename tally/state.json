@@ -33,11 +33,12 @@
   {
    "agent": "Eve",
    "card": "report-236",
-   "minutes_ago": 0.0,
+   "minutes_ago": 0.1,
    "state": "finished"
   }
  ],
  "faults": [
+  "fault line: the card budget-239 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card categories-238 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card store-237 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
  ],
@@ -46,16 +47,17 @@
   "oldest_minutes": null
  },
  "open_unheld": [
+  "budget-239",
   "categories-238",
   "store-237"
  ],
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "7b54c07fa7adc3b2ccd8deb4d4f70de364945b4e",
-  "subject": "card: Hold rule 238"
+  "commit": "e10027e4adb0dfb68a7c3eca1abba76f47f70031",
+  "subject": "card: Hold rule 239"
  },
  "working": [],
- "written": 1797103465.9,
- "written_at": "2026-12-12 19:24:25 UTC"
+ "written": 1797103466.9,
+ "written_at": "2026-12-12 19:24:26 UTC"
 }
