@@ -21,7 +21,7 @@
    "agent": "Cal",
    "card": "categories-086",
    "claimed": 1797102518.389,
-   "last_sign_minutes_ago": 0.1,
+   "last_sign_minutes_ago": 0.0,
    "minutes_in_hand": 0.1,
    "minutes_left": null,
    "module": "categories",
@@ -71,13 +71,13 @@
   {
    "agent": "Ada",
    "card": "contract-073",
-   "minutes_ago": 1.4,
+   "minutes_ago": 1.5,
    "state": "finished"
   },
   {
    "agent": "Bob",
    "card": "join-store-3",
-   "minutes_ago": 1.3,
+   "minutes_ago": 1.4,
    "state": "finished"
   }
  ],
@@ -90,8 +90,8 @@
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "0e07e97e362afdddb9340eeacaa9262f79259983",
-  "subject": "card: Hold rule 88"
+  "commit": "e81b3b22b6eec00122836a256b3a498c67bda1a0",
+  "subject": "budget: rule 87 is held"
  },
  "working": [
   "Bea",
@@ -99,6 +99,6 @@
   "Dee",
   "Eve"
  ],
- "written": 1797102522.1,
+ "written": 1797102522.9,
  "written_at": "2026-12-12 19:08:42 UTC"
 }
