@@ -9,7 +9,7 @@
   {
    "agent": "Bea",
    "card": "store-257",
-   "minutes_ago": 0.0,
+   "minutes_ago": 0.1,
    "state": "finished"
   },
   {
@@ -33,7 +33,7 @@
   {
    "agent": "Eve",
    "card": "report-260",
-   "minutes_ago": 0.1,
+   "minutes_ago": 0.2,
    "state": "finished"
   }
  ],
@@ -46,10 +46,10 @@
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "492b5ff18eac4458f17ae4c91d8b2f969c4930a6",
+  "commit": "c2908276a60cb22100179af68a229d29e6493584",
   "subject": "store: rule 257 is held"
  },
  "working": [],
- "written": 1797103617.7,
- "written_at": "2026-12-12 19:26:57 UTC"
+ "written": 1797103619.0,
+ "written_at": "2026-12-12 19:26:59 UTC"
 }
