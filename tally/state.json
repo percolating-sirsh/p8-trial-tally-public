@@ -21,7 +21,7 @@
    "agent": "Bea",
    "card": "store-045",
    "claimed": 1797102249.996,
-   "last_sign_minutes_ago": 0.1,
+   "last_sign_minutes_ago": 0.2,
    "minutes_in_hand": 0.2,
    "minutes_left": null,
    "module": "store",
@@ -37,7 +37,7 @@
   {
    "agent": "Ada",
    "card": "contract-025",
-   "minutes_ago": 2.5,
+   "minutes_ago": 2.6,
    "state": "finished"
   },
   {
@@ -74,13 +74,13 @@
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "7209a3a2c765e72290b35ce0e62c044ffe0a80b3",
-  "subject": "budget: rule 47 is held"
+  "commit": "2277b7da82b61d46ecaf738cafd6ebf510321da7",
+  "subject": "store: rule 45 is held"
  },
  "working": [
   "Bea",
   "Dee"
  ],
- "written": 1797102262.0,
- "written_at": "2026-12-12 19:04:21 UTC"
+ "written": 1797102263.1,
+ "written_at": "2026-12-12 19:04:23 UTC"
 }
