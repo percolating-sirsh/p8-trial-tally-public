@@ -52,26 +52,15 @@
    ]
   },
   {
-   "agent": "Bea",
-   "card": "store-185",
-   "claimed": 1797103155.186,
-   "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.1,
-   "minutes_left": null,
-   "module": "store",
-   "note": null,
-   "of": null,
-   "reason": null,
-   "state": "working",
-   "step": null,
-   "surface": [
-    "store"
-   ]
-  },
-  {
    "agent": "Ada",
    "card": "contract-169",
    "minutes_ago": 1.8,
+   "state": "finished"
+  },
+  {
+   "agent": "Bea",
+   "card": "store-185",
+   "minutes_ago": 0.0,
    "state": "finished"
   },
   {
@@ -94,11 +83,10 @@
   "subject": "categories: rule 186 is held"
  },
  "working": [
-  "Bea",
   "Cal",
   "Dee",
   "Eve"
  ],
- "written": 1797103162.5,
+ "written": 1797103163.0,
  "written_at": "2026-12-12 19:19:22 UTC"
 }
