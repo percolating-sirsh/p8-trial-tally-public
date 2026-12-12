@@ -1,23 +1,6 @@
 {
  "agents": [
   {
-   "agent": "Dee",
-   "card": "budget-083",
-   "claimed": 1797102498.702,
-   "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.2,
-   "minutes_left": null,
-   "module": "budget",
-   "note": null,
-   "of": null,
-   "reason": null,
-   "state": "working",
-   "step": null,
-   "surface": [
-    "budget"
-   ]
-  },
-  {
    "agent": "Eve",
    "card": "report-084",
    "claimed": 1797102498.674,
@@ -57,6 +40,12 @@
    "card": "categories-082",
    "minutes_ago": 0.0,
    "state": "finished"
+  },
+  {
+   "agent": "Dee",
+   "card": "budget-083",
+   "minutes_ago": 0.0,
+   "state": "finished"
   }
  ],
  "faults": [],
@@ -72,9 +61,8 @@
   "subject": "report: rule 84 is held"
  },
  "working": [
-  "Dee",
   "Eve"
  ],
- "written": 1797102510.8,
- "written_at": "2026-12-12 19:08:30 UTC"
+ "written": 1797102511.2,
+ "written_at": "2026-12-12 19:08:31 UTC"
 }
