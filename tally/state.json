@@ -21,7 +21,7 @@
    "agent": "Cal",
    "card": "categories-002",
    "claimed": 1797101944.446,
-   "last_sign_minutes_ago": 0.1,
+   "last_sign_minutes_ago": 0.0,
    "minutes_in_hand": 0.1,
    "minutes_left": null,
    "module": "categories",
@@ -77,7 +77,7 @@
   {
    "agent": "Bob",
    "card": "join-budget-categories-report-store",
-   "minutes_ago": 1.0,
+   "minutes_ago": 1.1,
    "state": "finished"
   },
   {
@@ -96,8 +96,8 @@
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "1fa5f218412c998f58379465258b8e6c678e313c",
-  "subject": "report: rule 4 is held"
+  "commit": "cdfbfccbad425a9e90cb04b5d739a649c2d67f6c",
+  "subject": "store: rule 1 is held"
  },
  "working": [
   "Bea",
@@ -105,6 +105,6 @@
   "Dee",
   "Eve"
  ],
- "written": 1797101951.7,
- "written_at": "2026-12-12 18:59:11 UTC"
+ "written": 1797101952.6,
+ "written_at": "2026-12-12 18:59:12 UTC"
 }
