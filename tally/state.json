@@ -1,28 +1,11 @@
 {
  "agents": [
   {
-   "agent": "Eve",
-   "card": "report-164",
-   "claimed": 1797103006.714,
-   "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.2,
-   "minutes_left": null,
-   "module": "report",
-   "note": null,
-   "of": null,
-   "reason": null,
-   "state": "working",
-   "step": null,
-   "surface": [
-    "report"
-   ]
-  },
-  {
    "agent": "Bea",
    "card": "store-161",
    "claimed": 1797103006.713,
    "last_sign_minutes_ago": 0.2,
-   "minutes_in_hand": 0.2,
+   "minutes_in_hand": 0.3,
    "minutes_left": null,
    "module": "store",
    "note": null,
@@ -57,6 +40,12 @@
    "card": "budget-163",
    "minutes_ago": 0.1,
    "state": "finished"
+  },
+  {
+   "agent": "Eve",
+   "card": "report-164",
+   "minutes_ago": 0.0,
+   "state": "finished"
   }
  ],
  "faults": [],
@@ -72,9 +61,8 @@
   "subject": "store: rule 161 is held"
  },
  "working": [
-  "Bea",
-  "Eve"
+  "Bea"
  ],
- "written": 1797103021.3,
+ "written": 1797103021.9,
  "written_at": "2026-12-12 19:17:01 UTC"
 }
