@@ -3,7 +3,7 @@
   {
    "agent": "Ada",
    "card": "contract-073",
-   "minutes_ago": 2.0,
+   "minutes_ago": 2.1,
    "state": "finished"
   },
   {
@@ -15,7 +15,7 @@
   {
    "agent": "Bob",
    "card": "join-store-3",
-   "minutes_ago": 1.9,
+   "minutes_ago": 2.0,
    "state": "finished"
   },
   {
@@ -27,29 +27,33 @@
   {
    "agent": "Dee",
    "card": "budget-091",
-   "minutes_ago": 0.1,
+   "minutes_ago": 0.2,
    "state": "finished"
   },
   {
    "agent": "Eve",
    "card": "report-092",
-   "minutes_ago": 0.0,
+   "minutes_ago": 0.1,
    "state": "finished"
   }
  ],
- "faults": [],
+ "faults": [
+  "fault line: the card store-093 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
+ ],
  "needs_unclaimed": {
   "count": 0,
   "oldest_minutes": null
  },
- "open_unheld": [],
+ "open_unheld": [
+  "store-093"
+ ],
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "afb0d3d8ea9b294b316365ba9647e3d4c0056cb6",
-  "subject": "categories: rule 90 is held"
+  "commit": "3e43e324f4746cebb39e767387fa49951e30132d",
+  "subject": "card: Hold rule 93"
  },
  "working": [],
- "written": 1797102557.8,
- "written_at": "2026-12-12 19:09:17 UTC"
+ "written": 1797102558.8,
+ "written_at": "2026-12-12 19:09:18 UTC"
 }
