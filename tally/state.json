@@ -37,19 +37,23 @@
    "state": "finished"
   }
  ],
- "faults": [],
+ "faults": [
+  "fault line: the card store-217 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
+ ],
  "needs_unclaimed": {
   "count": 0,
   "oldest_minutes": null
  },
- "open_unheld": [],
+ "open_unheld": [
+  "store-217"
+ ],
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "b033f4c1c77665d49126eab3149750211b64e8ef",
-  "subject": "app: joined after contract revision 54"
+  "commit": "6f8961460772f86e99b99405aa4414f3f3dd8667",
+  "subject": "card: Hold rule 217"
  },
  "working": [],
- "written": 1797103354.5,
- "written_at": "2026-12-12 19:22:34 UTC"
+ "written": 1797103355.5,
+ "written_at": "2026-12-12 19:22:35 UTC"
 }
