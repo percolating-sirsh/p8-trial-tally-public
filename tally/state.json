@@ -18,26 +18,15 @@
    ]
   },
   {
-   "agent": "Bea",
-   "card": "store-125",
-   "claimed": 1797102777.458,
-   "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.3,
-   "minutes_left": null,
-   "module": "store",
-   "note": null,
-   "of": null,
-   "reason": null,
-   "state": "working",
-   "step": null,
-   "surface": [
-    "store"
-   ]
-  },
-  {
    "agent": "Ada",
    "card": "contract-121",
    "minutes_ago": 1.1,
+   "state": "finished"
+  },
+  {
+   "agent": "Bea",
+   "card": "store-125",
+   "minutes_ago": 0.0,
    "state": "finished"
   },
   {
@@ -55,7 +44,7 @@
   {
    "agent": "Eve",
    "card": "report-128",
-   "minutes_ago": 0.0,
+   "minutes_ago": 0.1,
    "state": "finished"
   }
  ],
@@ -72,9 +61,8 @@
   "subject": "categories: rule 126 is held"
  },
  "working": [
-  "Bea",
   "Cal"
  ],
- "written": 1797102793.2,
+ "written": 1797102794.0,
  "written_at": "2026-12-12 19:13:13 UTC"
 }
