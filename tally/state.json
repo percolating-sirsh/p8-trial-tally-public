@@ -21,7 +21,7 @@
   {
    "agent": "Cal",
    "card": "categories-286",
-   "minutes_ago": 0.3,
+   "minutes_ago": 0.4,
    "state": "finished"
   },
   {
@@ -37,19 +37,23 @@
    "state": "finished"
   }
  ],
- "faults": [],
+ "faults": [
+  "fault line: the card store-289 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
+ ],
  "needs_unclaimed": {
   "count": 0,
   "oldest_minutes": null
  },
- "open_unheld": [],
+ "open_unheld": [
+  "store-289"
+ ],
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "8008d2e0726f027134f689aae23a6626a81677fa",
-  "subject": "app: joined after contract revision 72"
+  "commit": "5346e7ff12f9fc9e09b308ce887ff3168c89a5b6",
+  "subject": "card: Hold rule 289"
  },
  "working": [],
- "written": 1797103817.9,
- "written_at": "2026-12-12 19:30:17 UTC"
+ "written": 1797103818.9,
+ "written_at": "2026-12-12 19:30:18 UTC"
 }
