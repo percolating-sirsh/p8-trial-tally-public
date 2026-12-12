@@ -43,19 +43,23 @@
    "state": "finished"
   }
  ],
- "faults": [],
+ "faults": [
+  "fault line: the card store-073 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
+ ],
  "needs_unclaimed": {
   "count": 0,
   "oldest_minutes": null
  },
- "open_unheld": [],
+ "open_unheld": [
+  "store-073"
+ ],
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "01d51c0e6e513cb7046d131fd9040460c980e85d",
-  "subject": "app: joined after contract revision 18"
+  "commit": "289cd8dcc66dff5c917f6dafdd6e0763bc0bf5f1",
+  "subject": "card: Hold rule 73"
  },
  "working": [],
- "written": 1797102441.7,
- "written_at": "2026-12-12 19:07:21 UTC"
+ "written": 1797102442.7,
+ "written_at": "2026-12-12 19:07:22 UTC"
 }
