@@ -38,7 +38,7 @@
    "agent": "Eve",
    "card": "report-136",
    "claimed": 1797102821.215,
-   "last_sign_minutes_ago": 0.1,
+   "last_sign_minutes_ago": 0.0,
    "minutes_in_hand": 0.1,
    "minutes_left": null,
    "module": "report",
@@ -90,8 +90,8 @@
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "9ddc72c782299da6f55a2154253047934d67a568",
-  "subject": "card: Hold rule 136"
+  "commit": "c60e06b70ba4e133ad50636daadbe8ac60d34b6c",
+  "subject": "categories: rule 134 is held"
  },
  "working": [
   "Bea",
@@ -99,6 +99,6 @@
   "Dee",
   "Eve"
  ],
- "written": 1797102824.8,
- "written_at": "2026-12-12 19:13:44 UTC"
+ "written": 1797102825.6,
+ "written_at": "2026-12-12 19:13:45 UTC"
 }
