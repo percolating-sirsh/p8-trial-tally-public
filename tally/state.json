@@ -52,10 +52,10 @@
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "8e28a4a7b41367add724feba23c30415acafae63",
+  "commit": "20a43fe40e49e3ef040dd20662ee48a924a9bf0a",
   "subject": "store: rule 57 is held"
  },
  "working": [],
- "written": 1797102352.5,
- "written_at": "2026-12-12 19:05:52 UTC"
+ "written": 1797102354.1,
+ "written_at": "2026-12-12 19:05:54 UTC"
 }
