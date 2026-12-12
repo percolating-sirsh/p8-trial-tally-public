@@ -1,27 +1,10 @@
 {
  "agents": [
   {
-   "agent": "Dee",
-   "card": "budget-003",
-   "claimed": 1797101944.446,
-   "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.3,
-   "minutes_left": null,
-   "module": "budget",
-   "note": null,
-   "of": null,
-   "reason": null,
-   "state": "working",
-   "step": null,
-   "surface": [
-    "budget"
-   ]
-  },
-  {
    "agent": "Cal",
    "card": "categories-002",
    "claimed": 1797101944.446,
-   "last_sign_minutes_ago": 0.1,
+   "last_sign_minutes_ago": 0.2,
    "minutes_in_hand": 0.3,
    "minutes_left": null,
    "module": "categories",
@@ -43,13 +26,19 @@
   {
    "agent": "Bea",
    "card": "store-001",
-   "minutes_ago": 0.0,
+   "minutes_ago": 0.1,
    "state": "finished"
   },
   {
    "agent": "Bob",
    "card": "join-budget-categories-report-store",
    "minutes_ago": 1.2,
+   "state": "finished"
+  },
+  {
+   "agent": "Dee",
+   "card": "budget-003",
+   "minutes_ago": 0.0,
    "state": "finished"
   },
   {
@@ -78,9 +67,8 @@
   "subject": "categories: rule 2 is held"
  },
  "working": [
-  "Cal",
-  "Dee"
+  "Cal"
  ],
- "written": 1797101959.9,
- "written_at": "2026-12-12 18:59:19 UTC"
+ "written": 1797101960.5,
+ "written_at": "2026-12-12 18:59:20 UTC"
 }
