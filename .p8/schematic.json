@@ -2441,6 +2441,14 @@
       "surface": [
         "budget"
       ]
+    },
+    {
+      "id": "report-252",
+      "module": "report",
+      "title": "Hold rule 252",
+      "surface": [
+        "report"
+      ]
     }
   ]
 }
