@@ -5,7 +5,7 @@
    "card": "contract-169",
    "claimed": 1797103048.418,
    "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.0,
+   "minutes_in_hand": 0.1,
    "minutes_left": null,
    "module": "contracts",
    "note": null,
@@ -63,6 +63,6 @@
  "working": [
   "Ada"
  ],
- "written": 1797103051.2,
+ "written": 1797103051.6,
  "written_at": "2026-12-12 19:17:31 UTC"
 }
