@@ -27,7 +27,7 @@
   {
    "agent": "Dee",
    "card": "budget-195",
-   "minutes_ago": 0.0,
+   "minutes_ago": 0.1,
    "state": "finished"
   },
   {
@@ -37,19 +37,23 @@
    "state": "finished"
   }
  ],
- "faults": [],
+ "faults": [
+  "fault line: the card store-197 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
+ ],
  "needs_unclaimed": {
   "count": 0,
   "oldest_minutes": null
  },
- "open_unheld": [],
+ "open_unheld": [
+  "store-197"
+ ],
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "d041eb7927c0911670ff64a8dd980042b4d73d1d",
-  "subject": "categories: rule 194 is held"
+  "commit": "6cb629a4284b5857ba3c50c85c78b276f7805a32",
+  "subject": "card: Hold rule 197"
  },
  "working": [],
- "written": 1797103218.6,
- "written_at": "2026-12-12 19:20:18 UTC"
+ "written": 1797103219.6,
+ "written_at": "2026-12-12 19:20:19 UTC"
 }
