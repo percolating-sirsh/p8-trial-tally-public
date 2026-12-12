@@ -18,23 +18,6 @@
    ]
   },
   {
-   "agent": "Cal",
-   "card": "categories-142",
-   "claimed": 1797102868.64,
-   "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.2,
-   "minutes_left": null,
-   "module": "categories",
-   "note": null,
-   "of": null,
-   "reason": null,
-   "state": "working",
-   "step": null,
-   "surface": [
-    "categories"
-   ]
-  },
-  {
    "agent": "Ada",
    "card": "contract-121",
    "minutes_ago": 2.6,
@@ -50,6 +33,12 @@
    "agent": "Bob",
    "card": "join-store-5",
    "minutes_ago": 2.5,
+   "state": "finished"
+  },
+  {
+   "agent": "Cal",
+   "card": "categories-142",
+   "minutes_ago": 0.0,
    "state": "finished"
   },
   {
@@ -72,9 +61,8 @@
   "subject": "budget: rule 143 is held"
  },
  "working": [
-  "Cal",
   "Dee"
  ],
- "written": 1797102882.4,
+ "written": 1797102883.0,
  "written_at": "2026-12-12 19:14:42 UTC"
 }
