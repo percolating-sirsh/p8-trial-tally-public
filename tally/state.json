@@ -5,7 +5,7 @@
    "card": "budget-063",
    "claimed": 1797102361.616,
    "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.1,
+   "minutes_in_hand": 0.2,
    "minutes_left": null,
    "module": "budget",
    "note": null,
@@ -22,7 +22,7 @@
    "card": "categories-062",
    "claimed": 1797102361.616,
    "last_sign_minutes_ago": 0.1,
-   "minutes_in_hand": 0.1,
+   "minutes_in_hand": 0.2,
    "minutes_left": null,
    "module": "categories",
    "note": null,
@@ -38,8 +38,8 @@
    "agent": "Eve",
    "card": "report-064",
    "claimed": 1797102361.619,
-   "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.1,
+   "last_sign_minutes_ago": 0.1,
+   "minutes_in_hand": 0.2,
    "minutes_left": null,
    "module": "report",
    "note": null,
@@ -56,7 +56,7 @@
    "card": "store-061",
    "claimed": 1797102361.617,
    "last_sign_minutes_ago": 0.1,
-   "minutes_in_hand": 0.1,
+   "minutes_in_hand": 0.2,
    "minutes_left": null,
    "module": "store",
    "note": null,
@@ -96,8 +96,8 @@
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "124496c3b1c7d3a518bce421b21db0353d53638c",
-  "subject": "budget: rule 63 is held"
+  "commit": "97aecbd9deb7257a35e4ed771654e8815ff3f7bf",
+  "subject": "store: rule 61 is held"
  },
  "working": [
   "Bea",
@@ -105,6 +105,6 @@
   "Dee",
   "Eve"
  ],
- "written": 1797102369.8,
- "written_at": "2026-12-12 19:06:09 UTC"
+ "written": 1797102371.2,
+ "written_at": "2026-12-12 19:06:11 UTC"
 }
