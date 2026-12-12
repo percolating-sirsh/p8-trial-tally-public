@@ -21,7 +21,7 @@
    "agent": "Eve",
    "card": "report-068",
    "claimed": 1797102387.401,
-   "last_sign_minutes_ago": 0.0,
+   "last_sign_minutes_ago": 0.1,
    "minutes_in_hand": 0.2,
    "minutes_left": null,
    "module": "report",
@@ -85,14 +85,14 @@
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "eb1e79366aa02c42bbbc9ee6c09af04d15626b0b",
-  "subject": "categories: rule 66 is held"
+  "commit": "a065e69bdb873c2d4aee01274f617d382bed2d51",
+  "subject": "store: rule 65 is held"
  },
  "working": [
   "Bea",
   "Cal",
   "Eve"
  ],
- "written": 1797102398.0,
+ "written": 1797102398.8,
  "written_at": "2026-12-12 19:06:38 UTC"
 }
