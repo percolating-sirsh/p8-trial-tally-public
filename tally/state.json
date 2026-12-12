@@ -1,26 +1,9 @@
 {
  "agents": [
   {
-   "agent": "Cal",
-   "card": "categories-238",
-   "claimed": 1797103468.959,
-   "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.2,
-   "minutes_left": null,
-   "module": "categories",
-   "note": null,
-   "of": null,
-   "reason": null,
-   "state": "working",
-   "step": null,
-   "surface": [
-    "categories"
-   ]
-  },
-  {
    "agent": "Ada",
    "card": "contract-217",
-   "minutes_ago": 2.2,
+   "minutes_ago": 2.3,
    "state": "finished"
   },
   {
@@ -33,6 +16,12 @@
    "agent": "Bob",
    "card": "join-store-9",
    "minutes_ago": 2.2,
+   "state": "finished"
+  },
+  {
+   "agent": "Cal",
+   "card": "categories-238",
+   "minutes_ago": 0.0,
    "state": "finished"
   },
   {
@@ -60,9 +49,7 @@
   "commit": "12005e459ff8d6dc6551719222bf3d68cc55269b",
   "subject": "categories: rule 238 is held"
  },
- "working": [
-  "Cal"
- ],
- "written": 1797103483.5,
+ "working": [],
+ "written": 1797103483.9,
  "written_at": "2026-12-12 19:24:43 UTC"
 }
