@@ -1897,6 +1897,14 @@
       "surface": [
         "categories"
       ]
+    },
+    {
+      "id": "budget-187",
+      "module": "budget",
+      "title": "Hold rule 187",
+      "surface": [
+        "budget"
+      ]
     }
   ]
 }
