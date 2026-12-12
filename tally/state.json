@@ -1,23 +1,6 @@
 {
  "agents": [
   {
-   "agent": "Eve",
-   "card": "report-212",
-   "claimed": 1797103301.05,
-   "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.3,
-   "minutes_left": null,
-   "module": "report",
-   "note": null,
-   "of": null,
-   "reason": null,
-   "state": "working",
-   "step": null,
-   "surface": [
-    "report"
-   ]
-  },
-  {
    "agent": "Ada",
    "card": "contract-193",
    "minutes_ago": 2.1,
@@ -46,6 +29,12 @@
    "card": "budget-211",
    "minutes_ago": 0.0,
    "state": "finished"
+  },
+  {
+   "agent": "Eve",
+   "card": "report-212",
+   "minutes_ago": 0.0,
+   "state": "finished"
   }
  ],
  "faults": [],
@@ -60,9 +49,7 @@
   "commit": "74bf5e09eb68a5ece2fd655899a3841d842bc365",
   "subject": "report: rule 212 is held"
  },
- "working": [
-  "Eve"
- ],
- "written": 1797103319.3,
+ "working": [],
+ "written": 1797103319.9,
  "written_at": "2026-12-12 19:21:59 UTC"
 }
