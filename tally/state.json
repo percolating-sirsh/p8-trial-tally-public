@@ -21,8 +21,8 @@
    "agent": "Bob",
    "card": "join-budget-categories-report-store",
    "claimed": 1797101738.245,
-   "last_sign_minutes_ago": 0.9,
-   "minutes_in_hand": 0.9,
+   "last_sign_minutes_ago": 1.0,
+   "minutes_in_hand": 1.0,
    "minutes_left": null,
    "module": "app",
    "note": null,
@@ -38,6 +38,7 @@
  "faults": [
   "fault line: the card build-budget is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card build-categories is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
+  "fault line: the card build-report is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card build-store is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
  ],
  "needs_unclaimed": {
@@ -47,18 +48,19 @@
  "open_unheld": [
   "build-budget",
   "build-categories",
+  "build-report",
   "build-store"
  ],
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "7e8f8efe98a7b7d5f774cf0b12331dcabc9dc014",
-  "subject": "card: Build budget"
+  "commit": "dbd0210ce745d091c2ad32396102fc8bea9795e1",
+  "subject": "card: Build report"
  },
  "working": [
   "Ada",
   "Bob"
  ],
- "written": 1797101792.4,
- "written_at": "2026-12-12 18:56:32 UTC"
+ "written": 1797101796.1,
+ "written_at": "2026-12-12 18:56:36 UTC"
 }
