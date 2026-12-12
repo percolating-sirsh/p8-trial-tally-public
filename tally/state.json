@@ -5,7 +5,7 @@
    "card": "categories-062",
    "claimed": 1797102361.616,
    "last_sign_minutes_ago": 0.2,
-   "minutes_in_hand": 0.2,
+   "minutes_in_hand": 0.3,
    "minutes_left": null,
    "module": "categories",
    "note": null,
@@ -22,7 +22,7 @@
    "card": "report-064",
    "claimed": 1797102361.619,
    "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.2,
+   "minutes_in_hand": 0.3,
    "minutes_left": null,
    "module": "report",
    "note": null,
@@ -43,7 +43,7 @@
   {
    "agent": "Bea",
    "card": "store-061",
-   "minutes_ago": 0.0,
+   "minutes_ago": 0.1,
    "state": "finished"
   },
   {
@@ -74,13 +74,13 @@
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "6fbc3bf8ed5f5b25f4a6c4cb399c9f41b8954dbd",
-  "subject": "report: rule 64 is held"
+  "commit": "aa23cf13fa6557e0b5896ae214afe1d911b9bb1e",
+  "subject": "categories: rule 62 is held"
  },
  "working": [
   "Cal",
   "Eve"
  ],
- "written": 1797102376.1,
- "written_at": "2026-12-12 19:06:16 UTC"
+ "written": 1797102378.1,
+ "written_at": "2026-12-12 19:06:18 UTC"
 }
