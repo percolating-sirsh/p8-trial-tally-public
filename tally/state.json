@@ -4,8 +4,8 @@
    "agent": "Ada",
    "card": "7-first-cards",
    "claimed": 1797101781.782,
-   "last_sign_minutes_ago": 0.9,
-   "minutes_in_hand": 0.9,
+   "last_sign_minutes_ago": 1.0,
+   "minutes_in_hand": 1.0,
    "minutes_left": null,
    "module": "project",
    "note": null,
@@ -21,7 +21,7 @@
    "agent": "Dee",
    "card": "build-budget",
    "claimed": 1797101832.336,
-   "last_sign_minutes_ago": 0.1,
+   "last_sign_minutes_ago": 0.0,
    "minutes_in_hand": 0.1,
    "minutes_left": null,
    "module": "budget",
@@ -141,6 +141,6 @@
   "Eve",
   "Fin"
  ],
- "written": 1797101838.4,
- "written_at": "2026-12-12 18:57:18 UTC"
+ "written": 1797101839.0,
+ "written_at": "2026-12-12 18:57:19 UTC"
 }
