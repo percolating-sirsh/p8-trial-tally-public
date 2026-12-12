@@ -52,15 +52,26 @@
    ]
   },
   {
+   "agent": "Bea",
+   "card": "store-065",
+   "claimed": 1797102387.402,
+   "last_sign_minutes_ago": 0.1,
+   "minutes_in_hand": 0.1,
+   "minutes_left": null,
+   "module": "store",
+   "note": null,
+   "of": null,
+   "reason": null,
+   "state": "working",
+   "step": null,
+   "surface": [
+    "store"
+   ]
+  },
+  {
    "agent": "Ada",
    "card": "contract-049",
    "minutes_ago": 2.0,
-   "state": "finished"
-  },
-  {
-   "agent": "Bea",
-   "card": "store-061",
-   "minutes_ago": 0.3,
    "state": "finished"
   },
   {
@@ -76,16 +87,12 @@
    "state": "finished"
   }
  ],
- "faults": [
-  "fault line: the card store-065 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
- ],
+ "faults": [],
  "needs_unclaimed": {
   "count": 0,
   "oldest_minutes": null
  },
- "open_unheld": [
-  "store-065"
- ],
+ "open_unheld": [],
  "project": "tally",
  "trunk": {
   "build": null,
@@ -93,10 +100,11 @@
   "subject": "budget: rule 67 is held"
  },
  "working": [
+  "Bea",
   "Cal",
   "Dee",
   "Eve"
  ],
- "written": 1797102391.4,
- "written_at": "2026-12-12 19:06:31 UTC"
+ "written": 1797102392.3,
+ "written_at": "2026-12-12 19:06:32 UTC"
 }
