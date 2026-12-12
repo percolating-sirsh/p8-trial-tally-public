@@ -5,7 +5,7 @@
    "card": "budget-271",
    "claimed": 1797103685.48,
    "last_sign_minutes_ago": 0.1,
-   "minutes_in_hand": 0.1,
+   "minutes_in_hand": 0.2,
    "minutes_left": null,
    "module": "budget",
    "note": null,
@@ -22,7 +22,7 @@
    "card": "categories-270",
    "claimed": 1797103685.48,
    "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.1,
+   "minutes_in_hand": 0.2,
    "minutes_left": null,
    "module": "categories",
    "note": null,
@@ -35,28 +35,11 @@
    ]
   },
   {
-   "agent": "Eve",
-   "card": "report-272",
-   "claimed": 1797103685.484,
-   "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.1,
-   "minutes_left": null,
-   "module": "report",
-   "note": null,
-   "of": null,
-   "reason": null,
-   "state": "working",
-   "step": null,
-   "surface": [
-    "report"
-   ]
-  },
-  {
    "agent": "Bea",
    "card": "store-269",
    "claimed": 1797103685.482,
    "last_sign_minutes_ago": 0.1,
-   "minutes_in_hand": 0.1,
+   "minutes_in_hand": 0.2,
    "minutes_left": null,
    "module": "store",
    "note": null,
@@ -71,13 +54,19 @@
   {
    "agent": "Ada",
    "card": "contract-265",
-   "minutes_ago": 0.7,
+   "minutes_ago": 0.8,
    "state": "finished"
   },
   {
    "agent": "Bob",
    "card": "join-store-11",
-   "minutes_ago": 0.6,
+   "minutes_ago": 0.7,
+   "state": "finished"
+  },
+  {
+   "agent": "Eve",
+   "card": "report-272",
+   "minutes_ago": 0.0,
    "state": "finished"
   }
  ],
@@ -96,9 +85,8 @@
  "working": [
   "Bea",
   "Cal",
-  "Dee",
-  "Eve"
+  "Dee"
  ],
- "written": 1797103694.0,
- "written_at": "2026-12-12 19:28:13 UTC"
+ "written": 1797103694.6,
+ "written_at": "2026-12-12 19:28:14 UTC"
 }
