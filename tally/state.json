@@ -4,7 +4,7 @@
    "agent": "Dee",
    "card": "budget-219",
    "claimed": 1797103359.519,
-   "last_sign_minutes_ago": 0.1,
+   "last_sign_minutes_ago": 0.2,
    "minutes_in_hand": 0.2,
    "minutes_left": null,
    "module": "budget",
@@ -68,13 +68,13 @@
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "899c2eb66ef23ed7dbe5a0ae73dc6da552d9d2c3",
-  "subject": "store: rule 217 is held"
+  "commit": "0f57d2f97eadd138b53ad562ceeacccd1dec3eae",
+  "subject": "budget: rule 219 is held"
  },
  "working": [
   "Bea",
   "Dee"
  ],
- "written": 1797103371.7,
- "written_at": "2026-12-12 19:22:51 UTC"
+ "written": 1797103372.9,
+ "written_at": "2026-12-12 19:22:52 UTC"
 }
