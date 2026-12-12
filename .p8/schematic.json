@@ -1953,6 +1953,14 @@
       "surface": [
         "contracts"
       ]
+    },
+    {
+      "id": "store-193",
+      "module": "store",
+      "title": "Hold rule 193",
+      "surface": [
+        "store"
+      ]
     }
   ]
 }
