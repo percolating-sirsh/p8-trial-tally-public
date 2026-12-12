@@ -18,23 +18,6 @@
    ]
   },
   {
-   "agent": "Eve",
-   "card": "report-096",
-   "claimed": 1797102563.121,
-   "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.2,
-   "minutes_left": null,
-   "module": "report",
-   "note": null,
-   "of": null,
-   "reason": null,
-   "state": "working",
-   "step": null,
-   "surface": [
-    "report"
-   ]
-  },
-  {
    "agent": "Ada",
    "card": "contract-073",
    "minutes_ago": 2.4,
@@ -57,6 +40,12 @@
    "card": "budget-095",
    "minutes_ago": 0.0,
    "state": "finished"
+  },
+  {
+   "agent": "Eve",
+   "card": "report-096",
+   "minutes_ago": 0.0,
+   "state": "finished"
   }
  ],
  "faults": [],
@@ -72,9 +61,8 @@
   "subject": "categories: rule 94 is held"
  },
  "working": [
-  "Cal",
-  "Eve"
+  "Cal"
  ],
- "written": 1797102577.0,
- "written_at": "2026-12-12 19:09:36 UTC"
+ "written": 1797102577.5,
+ "written_at": "2026-12-12 19:09:37 UTC"
 }
