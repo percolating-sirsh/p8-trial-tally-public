@@ -4,7 +4,7 @@
    "agent": "Dee",
    "card": "budget-163",
    "claimed": 1797103006.713,
-   "last_sign_minutes_ago": 0.0,
+   "last_sign_minutes_ago": 0.1,
    "minutes_in_hand": 0.1,
    "minutes_left": null,
    "module": "budget",
@@ -38,7 +38,7 @@
    "agent": "Eve",
    "card": "report-164",
    "claimed": 1797103006.714,
-   "last_sign_minutes_ago": 0.1,
+   "last_sign_minutes_ago": 0.0,
    "minutes_in_hand": 0.1,
    "minutes_left": null,
    "module": "report",
@@ -90,8 +90,8 @@
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "959f23274fabda527278c7e2ebc3695e420825de",
-  "subject": "card: Hold rule 164"
+  "commit": "afadd6a31c747d5461d801ff1069ca704f3ccd57",
+  "subject": "budget: rule 163 is held"
  },
  "working": [
   "Bea",
@@ -99,6 +99,6 @@
   "Dee",
   "Eve"
  ],
- "written": 1797103011.3,
- "written_at": "2026-12-12 19:16:51 UTC"
+ "written": 1797103012.2,
+ "written_at": "2026-12-12 19:16:52 UTC"
 }
