@@ -1,26 +1,15 @@
 {
  "agents": [
   {
-   "agent": "Bea",
-   "card": "store-057",
-   "claimed": 1797102331.182,
-   "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.3,
-   "minutes_left": null,
-   "module": "store",
-   "note": null,
-   "of": null,
-   "reason": null,
-   "state": "working",
-   "step": null,
-   "surface": [
-    "store"
-   ]
-  },
-  {
    "agent": "Ada",
    "card": "contract-049",
-   "minutes_ago": 1.2,
+   "minutes_ago": 1.3,
+   "state": "finished"
+  },
+  {
+   "agent": "Bea",
+   "card": "store-057",
+   "minutes_ago": 0.0,
    "state": "finished"
   },
   {
@@ -44,13 +33,13 @@
   {
    "agent": "Eve",
    "card": "report-060",
-   "minutes_ago": 0.0,
+   "minutes_ago": 0.1,
    "state": "finished"
   },
   {
    "agent": "Fin",
    "card": "build-cli",
-   "minutes_ago": 8.2,
+   "minutes_ago": 8.3,
    "state": "finished"
   }
  ],
@@ -66,9 +55,7 @@
   "commit": "8e28a4a7b41367add724feba23c30415acafae63",
   "subject": "store: rule 57 is held"
  },
- "working": [
-  "Bea"
- ],
- "written": 1797102348.6,
- "written_at": "2026-12-12 19:05:48 UTC"
+ "working": [],
+ "written": 1797102349.2,
+ "written_at": "2026-12-12 19:05:49 UTC"
 }
