@@ -21,13 +21,13 @@
   {
    "agent": "Cal",
    "card": "categories-070",
-   "minutes_ago": 0.0,
+   "minutes_ago": 0.1,
    "state": "finished"
   },
   {
    "agent": "Dee",
    "card": "budget-071",
-   "minutes_ago": 0.1,
+   "minutes_ago": 0.2,
    "state": "finished"
   },
   {
@@ -43,19 +43,23 @@
    "state": "finished"
   }
  ],
- "faults": [],
+ "faults": [
+  "fault line: the card contract-073 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
+ ],
  "needs_unclaimed": {
   "count": 0,
   "oldest_minutes": null
  },
- "open_unheld": [],
+ "open_unheld": [
+  "contract-073"
+ ],
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "cb11f04761bff4c5b2bf9a4bdc69fcc88050bac3",
-  "subject": "store: rule 69 is held"
+  "commit": "b8aa6df00513e4f60a3109424d782f94e3e8482c",
+  "subject": "card: Say more in the store contract"
  },
  "working": [],
- "written": 1797102428.4,
- "written_at": "2026-12-12 19:07:08 UTC"
+ "written": 1797102429.4,
+ "written_at": "2026-12-12 19:07:09 UTC"
 }
