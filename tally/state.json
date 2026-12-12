@@ -27,7 +27,7 @@
   {
    "agent": "Dee",
    "card": "budget-039",
-   "minutes_ago": 0.0,
+   "minutes_ago": 0.1,
    "state": "finished"
   },
   {
@@ -52,10 +52,10 @@
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "7e0b28b4f7f58f6a95bf5812b3db960df6abbd71",
+  "commit": "721fe7e11a353e8aa3d6ee3d9944d0ce8245f714",
   "subject": "budget: rule 39 is held"
  },
  "working": [],
- "written": 1797102218.4,
- "written_at": "2026-12-12 19:03:38 UTC"
+ "written": 1797102219.6,
+ "written_at": "2026-12-12 19:03:39 UTC"
 }
