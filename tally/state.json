@@ -1,6 +1,23 @@
 {
  "agents": [
   {
+   "agent": "Dee",
+   "card": "budget-271",
+   "claimed": 1797103685.48,
+   "last_sign_minutes_ago": 0.0,
+   "minutes_in_hand": 0.0,
+   "minutes_left": null,
+   "module": "budget",
+   "note": null,
+   "of": null,
+   "reason": null,
+   "state": "working",
+   "step": null,
+   "surface": [
+    "budget"
+   ]
+  },
+  {
    "agent": "Eve",
    "card": "report-272",
    "claimed": 1797103685.484,
@@ -40,16 +57,9 @@
    "card": "categories-266",
    "minutes_ago": 0.2,
    "state": "finished"
-  },
-  {
-   "agent": "Dee",
-   "card": "budget-267",
-   "minutes_ago": 0.2,
-   "state": "finished"
   }
  ],
  "faults": [
-  "fault line: the card budget-271 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card categories-270 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card store-269 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
  ],
@@ -58,7 +68,6 @@
   "oldest_minutes": null
  },
  "open_unheld": [
-  "budget-271",
   "categories-270",
   "store-269"
  ],
@@ -69,8 +78,9 @@
   "subject": "card: Hold rule 272"
  },
  "working": [
+  "Dee",
   "Eve"
  ],
- "written": 1797103685.7,
- "written_at": "2026-12-12 19:28:05 UTC"
+ "written": 1797103686.8,
+ "written_at": "2026-12-12 19:28:06 UTC"
 }
