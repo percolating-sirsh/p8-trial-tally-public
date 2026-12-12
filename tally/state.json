@@ -1,23 +1,6 @@
 {
  "agents": [
   {
-   "agent": "Dee",
-   "card": "budget-071",
-   "claimed": 1797102410.121,
-   "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.2,
-   "minutes_left": null,
-   "module": "budget",
-   "note": null,
-   "of": null,
-   "reason": null,
-   "state": "working",
-   "step": null,
-   "surface": [
-    "budget"
-   ]
-  },
-  {
    "agent": "Cal",
    "card": "categories-070",
    "claimed": 1797102410.13,
@@ -71,19 +54,25 @@
   {
    "agent": "Ada",
    "card": "contract-049",
-   "minutes_ago": 2.4,
+   "minutes_ago": 2.5,
    "state": "finished"
   },
   {
    "agent": "Bob",
    "card": "join-store-2",
-   "minutes_ago": 2.3,
+   "minutes_ago": 2.4,
+   "state": "finished"
+  },
+  {
+   "agent": "Dee",
+   "card": "budget-071",
+   "minutes_ago": 0.0,
    "state": "finished"
   },
   {
    "agent": "Fin",
    "card": "build-cli",
-   "minutes_ago": 9.4,
+   "minutes_ago": 9.5,
    "state": "finished"
   }
  ],
@@ -96,15 +85,14 @@
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "46e7f5ca5a535eb1c5cea06492df1f75157bf350",
-  "subject": "report: rule 72 is held"
+  "commit": "c9f78354411ad655eab67427c3f052f41991e8d9",
+  "subject": "categories: rule 70 is held"
  },
  "working": [
   "Bea",
   "Cal",
-  "Dee",
   "Eve"
  ],
- "written": 1797102421.0,
- "written_at": "2026-12-12 19:07:00 UTC"
+ "written": 1797102421.6,
+ "written_at": "2026-12-12 19:07:01 UTC"
 }
