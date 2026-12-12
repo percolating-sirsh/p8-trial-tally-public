@@ -21,8 +21,8 @@
    "agent": "Bob",
    "card": "join-budget-categories-report-store",
    "claimed": 1797101738.245,
-   "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.0,
+   "last_sign_minutes_ago": 0.1,
+   "minutes_in_hand": 0.1,
    "minutes_left": null,
    "module": "app",
    "note": null,
@@ -35,7 +35,9 @@
    ]
   }
  ],
- "faults": [],
+ "faults": [
+  "fault line: 1 files of the module project were edited in place in the shared folder and never put: .p8/schematic.json. Its holder Ada opens them as they stand: p8 open 6-acceptance <path>."
+ ],
  "needs_unclaimed": {
   "count": 0,
   "oldest_minutes": null
@@ -53,6 +55,6 @@
   "Ada",
   "Bob"
  ],
- "written": 1797101738.4,
- "written_at": "2026-12-12 18:55:38 UTC"
+ "written": 1797101741.6,
+ "written_at": "2026-12-12 18:55:41 UTC"
 }
