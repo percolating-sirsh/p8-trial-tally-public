@@ -38,7 +38,7 @@
    "agent": "Eve",
    "card": "report-116",
    "claimed": 1797102681.756,
-   "last_sign_minutes_ago": 0.1,
+   "last_sign_minutes_ago": 0.0,
    "minutes_in_hand": 0.1,
    "minutes_left": null,
    "module": "report",
@@ -90,8 +90,8 @@
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "836f430772c2809af4c703021eaca7d1d604855d",
-  "subject": "card: Hold rule 116"
+  "commit": "830aa781d815d4eb87adbf8c2dd37ef941f7acc3",
+  "subject": "store: rule 113 is held"
  },
  "working": [
   "Bea",
@@ -99,6 +99,6 @@
   "Dee",
   "Eve"
  ],
- "written": 1797102685.4,
- "written_at": "2026-12-12 19:11:25 UTC"
+ "written": 1797102686.2,
+ "written_at": "2026-12-12 19:11:26 UTC"
 }
