@@ -4,8 +4,8 @@
    "agent": "Cal",
    "card": "categories-126",
    "claimed": 1797102777.458,
-   "last_sign_minutes_ago": 0.1,
-   "minutes_in_hand": 0.2,
+   "last_sign_minutes_ago": 0.2,
+   "minutes_in_hand": 0.3,
    "minutes_left": null,
    "module": "categories",
    "note": null,
@@ -22,7 +22,7 @@
    "card": "store-125",
    "claimed": 1797102777.458,
    "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.2,
+   "minutes_in_hand": 0.3,
    "minutes_left": null,
    "module": "store",
    "note": null,
@@ -68,13 +68,13 @@
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "00ff5c1d90612461c747d6d4be03f6078ae8786d",
-  "subject": "store: rule 125 is held"
+  "commit": "188743150a6bd8d0b9ac8e10a87fe8d8d2355613",
+  "subject": "categories: rule 126 is held"
  },
  "working": [
   "Bea",
   "Cal"
  ],
- "written": 1797102791.9,
- "written_at": "2026-12-12 19:13:11 UTC"
+ "written": 1797102793.2,
+ "written_at": "2026-12-12 19:13:13 UTC"
 }
