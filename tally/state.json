@@ -5,7 +5,7 @@
    "card": "4-schematic",
    "claimed": 1797101645.979,
    "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.1,
+   "minutes_in_hand": 0.2,
    "minutes_left": null,
    "module": "project",
    "note": null,
@@ -23,7 +23,6 @@
   "fault line: 1 files of the module categories were edited in place in the shared folder and never put: tests/categories/__init__.py. Nobody holds it.",
   "fault line: 1 files of the module cli were edited in place in the shared folder and never put: tests/cli/__init__.py. Nobody holds it.",
   "fault line: 15 files of the module contracts were edited in place in the shared folder and never put: tally/budget/__init__.py, tally/budget/interface.py, tally/categories/__init__.py and 12 more. Nobody holds it.",
-  "fault line: 1 files of the module project were edited in place in the shared folder and never put: .p8/schematic.json. Its holder Ada opens them as they stand: p8 open 4-schematic <path>.",
   "fault line: 1 files of the module report were edited in place in the shared folder and never put: tests/report/__init__.py. Nobody holds it.",
   "fault line: 1 files of the module store were edited in place in the shared folder and never put: tests/store/__init__.py. Nobody holds it.",
   "fault line: the card 5-interfaces is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
@@ -40,12 +39,12 @@
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "26eceb56b98dcc4e22311fdf504bdc899c911acc",
-  "subject": "project: what tally believes, the words it uses, and that it has no face Clause: PRJ-3: money is whole cents and never a float Clause: PRJ-4: a bad line of input is refused with a reason"
+  "commit": "5677553fad83b929c4d81a5c7d8b296914c7537c",
+  "subject": "project: five modules, and the arrows between them Clause: PRJ-5: store and categories use no other module"
  },
  "working": [
   "Ada"
  ],
- "written": 1797101654.5,
- "written_at": "2026-12-12 18:54:14 UTC"
+ "written": 1797101655.4,
+ "written_at": "2026-12-12 18:54:15 UTC"
 }
