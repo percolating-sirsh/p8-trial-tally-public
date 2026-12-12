@@ -18,23 +18,6 @@
    ]
   },
   {
-   "agent": "Cal",
-   "card": "categories-186",
-   "claimed": 1797103155.186,
-   "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.2,
-   "minutes_left": null,
-   "module": "categories",
-   "note": null,
-   "of": null,
-   "reason": null,
-   "state": "working",
-   "step": null,
-   "surface": [
-    "categories"
-   ]
-  },
-  {
    "agent": "Ada",
    "card": "contract-169",
    "minutes_ago": 1.9,
@@ -43,13 +26,19 @@
   {
    "agent": "Bea",
    "card": "store-185",
-   "minutes_ago": 0.0,
+   "minutes_ago": 0.1,
    "state": "finished"
   },
   {
    "agent": "Bob",
    "card": "join-store-7",
    "minutes_ago": 1.8,
+   "state": "finished"
+  },
+  {
+   "agent": "Cal",
+   "card": "categories-186",
+   "minutes_ago": 0.0,
    "state": "finished"
   },
   {
@@ -72,9 +61,8 @@
   "subject": "budget: rule 187 is held"
  },
  "working": [
-  "Cal",
   "Dee"
  ],
- "written": 1797103165.7,
- "written_at": "2026-12-12 19:19:25 UTC"
+ "written": 1797103166.1,
+ "written_at": "2026-12-12 19:19:26 UTC"
 }
