@@ -18,6 +18,23 @@
    ]
   },
   {
+   "agent": "Cal",
+   "card": "categories-230",
+   "claimed": 1797103428.838,
+   "last_sign_minutes_ago": 0.0,
+   "minutes_in_hand": 0.0,
+   "minutes_left": null,
+   "module": "categories",
+   "note": null,
+   "of": null,
+   "reason": null,
+   "state": "working",
+   "step": null,
+   "surface": [
+    "categories"
+   ]
+  },
+  {
    "agent": "Eve",
    "card": "report-232",
    "claimed": 1797103428.831,
@@ -51,16 +68,9 @@
    "card": "join-store-9",
    "minutes_ago": 1.3,
    "state": "finished"
-  },
-  {
-   "agent": "Cal",
-   "card": "categories-226",
-   "minutes_ago": 0.2,
-   "state": "finished"
   }
  ],
  "faults": [
-  "fault line: the card categories-230 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card store-229 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
  ],
  "needs_unclaimed": {
@@ -68,7 +78,6 @@
   "oldest_minutes": null
  },
  "open_unheld": [
-  "categories-230",
   "store-229"
  ],
  "project": "tally",
@@ -78,9 +87,10 @@
   "subject": "card: Hold rule 232"
  },
  "working": [
+  "Cal",
   "Dee",
   "Eve"
  ],
- "written": 1797103429.7,
- "written_at": "2026-12-12 19:23:49 UTC"
+ "written": 1797103430.4,
+ "written_at": "2026-12-12 19:23:50 UTC"
 }
