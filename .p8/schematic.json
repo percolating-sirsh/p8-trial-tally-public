@@ -537,6 +537,14 @@
       "surface": [
         "budget"
       ]
+    },
+    {
+      "id": "report-024",
+      "module": "report",
+      "title": "Hold rule 24",
+      "surface": [
+        "report"
+      ]
     }
   ]
 }
