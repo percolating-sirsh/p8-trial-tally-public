@@ -4,7 +4,7 @@
    "agent": "Dee",
    "card": "budget-043",
    "claimed": 1797102229.098,
-   "last_sign_minutes_ago": 0.0,
+   "last_sign_minutes_ago": 0.1,
    "minutes_in_hand": 0.1,
    "minutes_left": null,
    "module": "budget",
@@ -21,7 +21,7 @@
    "agent": "Cal",
    "card": "categories-042",
    "claimed": 1797102229.104,
-   "last_sign_minutes_ago": 0.0,
+   "last_sign_minutes_ago": 0.1,
    "minutes_in_hand": 0.1,
    "minutes_left": null,
    "module": "categories",
@@ -96,8 +96,8 @@
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "a94c57000ba233cc241f33cffe1cc3bb3e08127f",
-  "subject": "report: rule 44 is held"
+  "commit": "a18a8fe11b209e4d4c2408e1f6487fd601e7f2ce",
+  "subject": "store: rule 41 is held"
  },
  "working": [
   "Bea",
@@ -105,6 +105,6 @@
   "Dee",
   "Eve"
  ],
- "written": 1797102235.7,
- "written_at": "2026-12-12 19:03:55 UTC"
+ "written": 1797102236.7,
+ "written_at": "2026-12-12 19:03:56 UTC"
 }
