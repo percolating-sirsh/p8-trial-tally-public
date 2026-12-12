@@ -37,19 +37,23 @@
    "state": "finished"
   }
  ],
- "faults": [],
+ "faults": [
+  "fault line: the card store-265 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
+ ],
  "needs_unclaimed": {
   "count": 0,
   "oldest_minutes": null
  },
- "open_unheld": [],
+ "open_unheld": [
+  "store-265"
+ ],
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "c4b3be95aa649d51591f60ad56f450d36e6969ca",
-  "subject": "app: joined after contract revision 66"
+  "commit": "ee8cd404d72d1314496bc406220795712b13c427",
+  "subject": "card: Hold rule 265"
  },
  "working": [],
- "written": 1797103655.6,
- "written_at": "2026-12-12 19:27:35 UTC"
+ "written": 1797103656.7,
+ "written_at": "2026-12-12 19:27:36 UTC"
 }
