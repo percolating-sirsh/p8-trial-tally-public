@@ -321,6 +321,14 @@
       "surface": [
         "store"
       ]
+    },
+    {
+      "id": "build-categories",
+      "module": "categories",
+      "title": "Build categories",
+      "surface": [
+        "categories"
+      ]
     }
   ]
 }
