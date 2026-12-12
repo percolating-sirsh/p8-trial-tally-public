@@ -38,7 +38,7 @@
    "agent": "Eve",
    "card": "report-192",
    "claimed": 1797103173.51,
-   "last_sign_minutes_ago": 0.1,
+   "last_sign_minutes_ago": 0.0,
    "minutes_in_hand": 0.1,
    "minutes_left": null,
    "module": "report",
@@ -90,8 +90,8 @@
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "fdef28479432947455ba1f4f12dd0b74cb612f94",
-  "subject": "card: Hold rule 192"
+  "commit": "0cc823200cc9e34d17db6d41477bd32cbbb1aae4",
+  "subject": "store: rule 189 is held"
  },
  "working": [
   "Bea",
@@ -99,6 +99,6 @@
   "Dee",
   "Eve"
  ],
- "written": 1797103177.4,
- "written_at": "2026-12-12 19:19:37 UTC"
+ "written": 1797103178.1,
+ "written_at": "2026-12-12 19:19:38 UTC"
 }
