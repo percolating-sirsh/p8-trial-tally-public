@@ -5,7 +5,7 @@
    "card": "budget-151",
    "claimed": 1797102929.186,
    "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.1,
+   "minutes_in_hand": 0.2,
    "minutes_left": null,
    "module": "budget",
    "note": null,
@@ -22,7 +22,7 @@
    "card": "report-152",
    "claimed": 1797102929.214,
    "last_sign_minutes_ago": 0.1,
-   "minutes_in_hand": 0.1,
+   "minutes_in_hand": 0.2,
    "minutes_left": null,
    "module": "report",
    "note": null,
@@ -39,7 +39,7 @@
    "card": "store-149",
    "claimed": 1797102929.186,
    "last_sign_minutes_ago": 0.1,
-   "minutes_in_hand": 0.1,
+   "minutes_in_hand": 0.2,
    "minutes_left": null,
    "module": "store",
    "note": null,
@@ -79,14 +79,14 @@
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "920222087b7270707807aae0435dbcd1d282c504",
-  "subject": "budget: rule 151 is held"
+  "commit": "c3fd346ee010aa8e8b1125c251e01f653291b369",
+  "subject": "store: rule 149 is held"
  },
  "working": [
   "Bea",
   "Dee",
   "Eve"
  ],
- "written": 1797102937.8,
- "written_at": "2026-12-12 19:15:37 UTC"
+ "written": 1797102938.8,
+ "written_at": "2026-12-12 19:15:38 UTC"
 }
