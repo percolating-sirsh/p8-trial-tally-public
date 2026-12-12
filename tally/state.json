@@ -4,7 +4,7 @@
    "agent": "Cal",
    "card": "categories-050",
    "claimed": 1797102286.19,
-   "last_sign_minutes_ago": 0.1,
+   "last_sign_minutes_ago": 0.2,
    "minutes_in_hand": 0.2,
    "minutes_left": null,
    "module": "categories",
@@ -55,7 +55,7 @@
   {
    "agent": "Dee",
    "card": "budget-051",
-   "minutes_ago": 0.0,
+   "minutes_ago": 0.1,
    "state": "finished"
   },
   {
@@ -81,6 +81,6 @@
   "Cal",
   "Eve"
  ],
- "written": 1797102297.9,
- "written_at": "2026-12-12 19:04:57 UTC"
+ "written": 1797102298.5,
+ "written_at": "2026-12-12 19:04:58 UTC"
 }
