@@ -21,7 +21,7 @@
    "agent": "Cal",
    "card": "categories-278",
    "claimed": 1797103728.551,
-   "last_sign_minutes_ago": 0.0,
+   "last_sign_minutes_ago": 0.1,
    "minutes_in_hand": 0.1,
    "minutes_left": null,
    "module": "categories",
@@ -90,8 +90,8 @@
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "3fa7ef3a24c1fa2fedfdd196883a0c7282c868df",
-  "subject": "budget: rule 279 is held"
+  "commit": "e98bd4079367af2f264c5616d33be6616a108a0a",
+  "subject": "categories: rule 278 is held"
  },
  "working": [
   "Bea",
@@ -99,6 +99,6 @@
   "Dee",
   "Eve"
  ],
- "written": 1797103734.6,
- "written_at": "2026-12-12 19:28:54 UTC"
+ "written": 1797103735.5,
+ "written_at": "2026-12-12 19:28:55 UTC"
 }
