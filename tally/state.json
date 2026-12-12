@@ -9,7 +9,7 @@
   {
    "agent": "Bea",
    "card": "build-store",
-   "minutes_ago": 1.3,
+   "minutes_ago": 1.4,
    "state": "finished"
   },
   {
@@ -27,7 +27,7 @@
   {
    "agent": "Dee",
    "card": "build-budget",
-   "minutes_ago": 1.4,
+   "minutes_ago": 1.5,
    "state": "finished"
   },
   {
@@ -43,19 +43,23 @@
    "state": "finished"
   }
  ],
- "faults": [],
+ "faults": [
+  "fault line: the card store-001 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
+ ],
  "needs_unclaimed": {
   "count": 0,
   "oldest_minutes": null
  },
- "open_unheld": [],
+ "open_unheld": [
+  "store-001"
+ ],
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "588b38999d7b65e96b140f7d7fd77b2759c812c2",
-  "subject": "project: the first building cards are cut and the README says how to run tally"
+  "commit": "1479e30d8651e9ffdf4ce682afd5821f688c4d3b",
+  "subject": "card: Hold rule 1"
  },
  "working": [],
- "written": 1797101936.8,
- "written_at": "2026-12-12 18:58:56 UTC"
+ "written": 1797101939.7,
+ "written_at": "2026-12-12 18:58:59 UTC"
 }
