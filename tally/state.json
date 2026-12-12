@@ -4,7 +4,7 @@
    "agent": "Cal",
    "card": "categories-022",
    "claimed": 1797102076.841,
-   "last_sign_minutes_ago": 0.3,
+   "last_sign_minutes_ago": 0.0,
    "minutes_in_hand": 0.3,
    "minutes_left": null,
    "module": "categories",
@@ -20,7 +20,7 @@
   {
    "agent": "Ada",
    "card": "7-first-cards",
-   "minutes_ago": 3.2,
+   "minutes_ago": 3.3,
    "state": "finished"
   },
   {
@@ -38,7 +38,7 @@
   {
    "agent": "Dee",
    "card": "budget-023",
-   "minutes_ago": 0.1,
+   "minutes_ago": 0.2,
    "state": "finished"
   },
   {
@@ -50,7 +50,7 @@
   {
    "agent": "Fin",
    "card": "build-cli",
-   "minutes_ago": 4.0,
+   "minutes_ago": 4.1,
    "state": "finished"
   }
  ],
@@ -69,6 +69,6 @@
  "working": [
   "Cal"
  ],
- "written": 1797102096.7,
- "written_at": "2026-12-12 19:01:36 UTC"
+ "written": 1797102097.3,
+ "written_at": "2026-12-12 19:01:37 UTC"
 }
