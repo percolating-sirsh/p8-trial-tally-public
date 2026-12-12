@@ -1,6 +1,23 @@
 {
  "agents": [
   {
+   "agent": "Dee",
+   "card": "budget-131",
+   "claimed": 1797102803.241,
+   "last_sign_minutes_ago": 0.0,
+   "minutes_in_hand": 0.0,
+   "minutes_left": null,
+   "module": "budget",
+   "note": null,
+   "of": null,
+   "reason": null,
+   "state": "working",
+   "step": null,
+   "surface": [
+    "budget"
+   ]
+  },
+  {
    "agent": "Eve",
    "card": "report-132",
    "claimed": 1797102803.24,
@@ -32,7 +49,7 @@
   {
    "agent": "Bob",
    "card": "join-store-5",
-   "minutes_ago": 1.1,
+   "minutes_ago": 1.2,
    "state": "finished"
   },
   {
@@ -40,16 +57,9 @@
    "card": "categories-126",
    "minutes_ago": 0.1,
    "state": "finished"
-  },
-  {
-   "agent": "Dee",
-   "card": "budget-127",
-   "minutes_ago": 0.3,
-   "state": "finished"
   }
  ],
  "faults": [
-  "fault line: the card budget-131 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card categories-130 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card store-129 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
  ],
@@ -58,7 +68,6 @@
   "oldest_minutes": null
  },
  "open_unheld": [
-  "budget-131",
   "categories-130",
   "store-129"
  ],
@@ -69,8 +78,9 @@
   "subject": "card: Hold rule 132"
  },
  "working": [
+  "Dee",
   "Eve"
  ],
- "written": 1797102803.4,
- "written_at": "2026-12-12 19:13:23 UTC"
+ "written": 1797102804.1,
+ "written_at": "2026-12-12 19:13:24 UTC"
 }
