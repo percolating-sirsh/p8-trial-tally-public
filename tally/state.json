@@ -1,32 +1,21 @@
 {
  "agents": [
   {
-   "agent": "Bea",
-   "card": "store-161",
-   "claimed": 1797103006.713,
-   "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.3,
-   "minutes_left": null,
-   "module": "store",
-   "note": null,
-   "of": null,
-   "reason": null,
-   "state": "working",
-   "step": null,
-   "surface": [
-    "store"
-   ]
-  },
-  {
    "agent": "Ada",
    "card": "contract-145",
    "minutes_ago": 2.2,
    "state": "finished"
   },
   {
+   "agent": "Bea",
+   "card": "store-161",
+   "minutes_ago": 0.0,
+   "state": "finished"
+  },
+  {
    "agent": "Bob",
    "card": "join-store-6",
-   "minutes_ago": 2.0,
+   "minutes_ago": 2.1,
    "state": "finished"
   },
   {
@@ -60,9 +49,7 @@
   "commit": "97e287fd1c922ff9a068d04b5f6b923f5b614160",
   "subject": "store: rule 161 is held"
  },
- "working": [
-  "Bea"
- ],
- "written": 1797103024.0,
+ "working": [],
+ "written": 1797103024.5,
  "written_at": "2026-12-12 19:17:04 UTC"
 }
