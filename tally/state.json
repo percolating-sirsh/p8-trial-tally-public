@@ -1,6 +1,23 @@
 {
  "agents": [
   {
+   "agent": "Eve",
+   "card": "report-272",
+   "claimed": 1797103685.484,
+   "last_sign_minutes_ago": 0.0,
+   "minutes_in_hand": 0.0,
+   "minutes_left": null,
+   "module": "report",
+   "note": null,
+   "of": null,
+   "reason": null,
+   "state": "working",
+   "step": null,
+   "surface": [
+    "report"
+   ]
+  },
+  {
    "agent": "Ada",
    "card": "contract-265",
    "minutes_ago": 0.6,
@@ -27,20 +44,13 @@
   {
    "agent": "Dee",
    "card": "budget-267",
-   "minutes_ago": 0.1,
-   "state": "finished"
-  },
-  {
-   "agent": "Eve",
-   "card": "report-268",
-   "minutes_ago": 0.1,
+   "minutes_ago": 0.2,
    "state": "finished"
   }
  ],
  "faults": [
   "fault line: the card budget-271 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card categories-270 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
-  "fault line: the card report-272 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card store-269 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
  ],
  "needs_unclaimed": {
@@ -50,7 +60,6 @@
  "open_unheld": [
   "budget-271",
   "categories-270",
-  "report-272",
   "store-269"
  ],
  "project": "tally",
@@ -59,7 +68,9 @@
   "commit": "b40cf3299f4ec2efd4aea1059af08549fce74f9b",
   "subject": "card: Hold rule 272"
  },
- "working": [],
- "written": 1797103684.1,
- "written_at": "2026-12-12 19:28:04 UTC"
+ "working": [
+  "Eve"
+ ],
+ "written": 1797103685.7,
+ "written_at": "2026-12-12 19:28:05 UTC"
 }
