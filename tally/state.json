@@ -21,7 +21,7 @@
    "agent": "Cal",
    "card": "categories-170",
    "claimed": 1797103064.756,
-   "last_sign_minutes_ago": 0.0,
+   "last_sign_minutes_ago": 0.1,
    "minutes_in_hand": 0.1,
    "minutes_left": null,
    "module": "categories",
@@ -55,7 +55,7 @@
    "agent": "Bea",
    "card": "store-169",
    "claimed": 1797103064.756,
-   "last_sign_minutes_ago": 0.1,
+   "last_sign_minutes_ago": 0.0,
    "minutes_in_hand": 0.1,
    "minutes_left": null,
    "module": "store",
@@ -90,8 +90,8 @@
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "bc096c525122ec980977983349897187b67b37ba",
-  "subject": "card: Hold rule 172"
+  "commit": "02d5c69efb4841328a91c947521983670b3d9b2e",
+  "subject": "categories: rule 170 is held"
  },
  "working": [
   "Bea",
@@ -99,6 +99,6 @@
   "Dee",
   "Eve"
  ],
- "written": 1797103069.3,
- "written_at": "2026-12-12 19:17:49 UTC"
+ "written": 1797103070.3,
+ "written_at": "2026-12-12 19:17:50 UTC"
 }
