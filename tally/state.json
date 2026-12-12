@@ -27,7 +27,7 @@
   {
    "agent": "Dee",
    "card": "budget-199",
-   "minutes_ago": 0.0,
+   "minutes_ago": 0.1,
    "state": "finished"
   },
   {
@@ -46,10 +46,10 @@
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "64c5313fc4ad9ade5fbbc353f6cd9fa6a318d208",
+  "commit": "865c7b132a542d696f60b34492fae2999544ee00",
   "subject": "budget: rule 199 is held"
  },
  "working": [],
- "written": 1797103239.9,
- "written_at": "2026-12-12 19:20:39 UTC"
+ "written": 1797103241.0,
+ "written_at": "2026-12-12 19:20:41 UTC"
 }
