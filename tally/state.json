@@ -18,6 +18,23 @@
    ]
   },
   {
+   "agent": "Eve",
+   "card": "report-208",
+   "claimed": 1797103278.125,
+   "last_sign_minutes_ago": 0.0,
+   "minutes_in_hand": 0.0,
+   "minutes_left": null,
+   "module": "report",
+   "note": null,
+   "of": null,
+   "reason": null,
+   "state": "working",
+   "step": null,
+   "surface": [
+    "report"
+   ]
+  },
+  {
    "agent": "Ada",
    "card": "contract-193",
    "minutes_ago": 1.4,
@@ -26,7 +43,7 @@
   {
    "agent": "Bea",
    "card": "store-201",
-   "minutes_ago": 0.1,
+   "minutes_ago": 0.2,
    "state": "finished"
   },
   {
@@ -40,17 +57,10 @@
    "card": "categories-202",
    "minutes_ago": 0.1,
    "state": "finished"
-  },
-  {
-   "agent": "Eve",
-   "card": "report-204",
-   "minutes_ago": 0.2,
-   "state": "finished"
   }
  ],
  "faults": [
   "fault line: the card categories-206 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
-  "fault line: the card report-208 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card store-205 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
  ],
  "needs_unclaimed": {
@@ -59,7 +69,6 @@
  },
  "open_unheld": [
   "categories-206",
-  "report-208",
   "store-205"
  ],
  "project": "tally",
@@ -69,8 +78,9 @@
   "subject": "card: Hold rule 208"
  },
  "working": [
-  "Dee"
+  "Dee",
+  "Eve"
  ],
- "written": 1797103278.3,
- "written_at": "2026-12-12 19:21:18 UTC"
+ "written": 1797103279.1,
+ "written_at": "2026-12-12 19:21:19 UTC"
 }
