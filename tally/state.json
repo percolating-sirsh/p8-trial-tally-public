@@ -4,8 +4,8 @@
    "agent": "Ada",
    "card": "7-first-cards",
    "claimed": 1797101781.782,
-   "last_sign_minutes_ago": 1.1,
-   "minutes_in_hand": 1.1,
+   "last_sign_minutes_ago": 1.2,
+   "minutes_in_hand": 1.2,
    "minutes_left": null,
    "module": "project",
    "note": null,
@@ -107,8 +107,8 @@
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "3f8207bac7ed6f5d79d4d7cf384b6bc6f981f513",
-  "subject": "cli: built to its contract"
+  "commit": "9d5f90d112918545a403d86e1fadf803bccbac60",
+  "subject": "store: built to its contract"
  },
  "working": [
   "Ada",
@@ -117,6 +117,6 @@
   "Dee",
   "Fin"
  ],
- "written": 1797101850.2,
- "written_at": "2026-12-12 18:57:30 UTC"
+ "written": 1797101851.0,
+ "written_at": "2026-12-12 18:57:31 UTC"
 }
