@@ -55,7 +55,7 @@
    "agent": "Bea",
    "card": "store-149",
    "claimed": 1797102929.186,
-   "last_sign_minutes_ago": 0.1,
+   "last_sign_minutes_ago": 0.0,
    "minutes_in_hand": 0.1,
    "minutes_left": null,
    "module": "store",
@@ -71,7 +71,7 @@
   {
    "agent": "Ada",
    "card": "contract-145",
-   "minutes_ago": 0.6,
+   "minutes_ago": 0.7,
    "state": "finished"
   },
   {
@@ -90,8 +90,8 @@
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "9bf6b978622b831fad8c801088f6ffbc1c4d16d9",
-  "subject": "card: Hold rule 152"
+  "commit": "c39354aa9e1401fe6e2b9485d5b7b1dac78359b2",
+  "subject": "categories: rule 150 is held"
  },
  "working": [
   "Bea",
@@ -99,6 +99,6 @@
   "Dee",
   "Eve"
  ],
- "written": 1797102932.9,
- "written_at": "2026-12-12 19:15:32 UTC"
+ "written": 1797102933.6,
+ "written_at": "2026-12-12 19:15:33 UTC"
 }
