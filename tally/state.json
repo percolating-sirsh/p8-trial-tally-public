@@ -37,7 +37,7 @@
   {
    "agent": "Ada",
    "card": "contract-121",
-   "minutes_ago": 1.7,
+   "minutes_ago": 1.8,
    "state": "finished"
   },
   {
@@ -68,13 +68,13 @@
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "5d56d26a36091fc51397e56f09322526e3a31e87",
-  "subject": "report: rule 136 is held"
+  "commit": "dac7066015954fa180de1f713d1a8395cd71692a",
+  "subject": "budget: rule 135 is held"
  },
  "working": [
   "Dee",
   "Eve"
  ],
- "written": 1797102832.4,
- "written_at": "2026-12-12 19:13:52 UTC"
+ "written": 1797102833.4,
+ "written_at": "2026-12-12 19:13:53 UTC"
 }
