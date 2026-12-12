@@ -27,7 +27,7 @@
   {
    "agent": "Dee",
    "card": "budget-075",
-   "minutes_ago": 0.0,
+   "minutes_ago": 0.1,
    "state": "finished"
   },
   {
@@ -38,6 +38,7 @@
   }
  ],
  "faults": [
+  "fault line: the card categories-078 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card store-077 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
  ],
  "needs_unclaimed": {
@@ -45,15 +46,16 @@
   "oldest_minutes": null
  },
  "open_unheld": [
+  "categories-078",
   "store-077"
  ],
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "04ff1d8c88e0f2a57b1e00d827963668bae98e08",
-  "subject": "card: Hold rule 77"
+  "commit": "2ae654e7b962b75e9585d900428f9d1cc282374d",
+  "subject": "card: Hold rule 78"
  },
  "working": [],
- "written": 1797102462.8,
- "written_at": "2026-12-12 19:07:42 UTC"
+ "written": 1797102464.2,
+ "written_at": "2026-12-12 19:07:44 UTC"
 }
