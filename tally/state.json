@@ -1,23 +1,6 @@
 {
  "agents": [
   {
-   "agent": "Bob",
-   "card": "join-store-6",
-   "claimed": 1797102895.556,
-   "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.1,
-   "minutes_left": null,
-   "module": "app",
-   "note": null,
-   "of": null,
-   "reason": null,
-   "state": "working",
-   "step": null,
-   "surface": [
-    "app"
-   ]
-  },
-  {
    "agent": "Ada",
    "card": "contract-145",
    "minutes_ago": 0.1,
@@ -26,7 +9,13 @@
   {
    "agent": "Bea",
    "card": "store-141",
-   "minutes_ago": 0.3,
+   "minutes_ago": 0.4,
+   "state": "finished"
+  },
+  {
+   "agent": "Bob",
+   "card": "join-store-6",
+   "minutes_ago": 0.0,
    "state": "finished"
   },
   {
@@ -60,9 +49,7 @@
   "commit": "70ebea5771382cc3e39bcee48ca60176b77917b1",
   "subject": "app: joined after contract revision 36"
  },
- "working": [
-  "Bob"
- ],
- "written": 1797102901.0,
+ "working": [],
+ "written": 1797102901.6,
  "written_at": "2026-12-12 19:15:01 UTC"
 }
