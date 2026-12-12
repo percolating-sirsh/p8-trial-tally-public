@@ -44,7 +44,7 @@
   {
    "agent": "Dee",
    "card": "budget-235",
-   "minutes_ago": 0.0,
+   "minutes_ago": 0.1,
    "state": "finished"
   }
  ],
@@ -63,6 +63,6 @@
  "working": [
   "Eve"
  ],
- "written": 1797103461.6,
- "written_at": "2026-12-12 19:24:21 UTC"
+ "written": 1797103462.1,
+ "written_at": "2026-12-12 19:24:22 UTC"
 }
