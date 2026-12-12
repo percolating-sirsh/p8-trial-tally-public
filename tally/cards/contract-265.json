@@ -1,8 +1,8 @@
 {
  "id": "contract-265",
  "module": "contracts",
- "owner": null,
- "status": "open",
+ "owner": "Ada",
+ "status": "doing",
  "surface": [
   "contracts"
  ],
