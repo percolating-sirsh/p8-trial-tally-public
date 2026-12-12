@@ -977,6 +977,14 @@
       "surface": [
         "budget"
       ]
+    },
+    {
+      "id": "report-076",
+      "module": "report",
+      "title": "Hold rule 76",
+      "surface": [
+        "report"
+      ]
     }
   ]
 }
