@@ -33,7 +33,7 @@
   {
    "agent": "Eve",
    "card": "report-052",
-   "minutes_ago": 0.0,
+   "minutes_ago": 0.1,
    "state": "finished"
   },
   {
@@ -44,6 +44,7 @@
   }
  ],
  "faults": [
+  "fault line: the card budget-055 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card categories-054 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card store-053 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
  ],
@@ -52,16 +53,17 @@
   "oldest_minutes": null
  },
  "open_unheld": [
+  "budget-055",
   "categories-054",
   "store-053"
  ],
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "623435bc3c79feb5c99ec16b75e944d4c168972f",
-  "subject": "card: Hold rule 54"
+  "commit": "04864965148ff9e304900506fae601bcd05663c9",
+  "subject": "card: Hold rule 55"
  },
  "working": [],
- "written": 1797102304.9,
- "written_at": "2026-12-12 19:05:04 UTC"
+ "written": 1797102306.0,
+ "written_at": "2026-12-12 19:05:06 UTC"
 }
