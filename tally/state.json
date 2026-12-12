@@ -1,26 +1,15 @@
 {
  "agents": [
   {
-   "agent": "Bea",
-   "card": "store-229",
-   "claimed": 1797103428.832,
-   "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.2,
-   "minutes_left": null,
-   "module": "store",
-   "note": null,
-   "of": null,
-   "reason": null,
-   "state": "working",
-   "step": null,
-   "surface": [
-    "store"
-   ]
-  },
-  {
    "agent": "Ada",
    "card": "contract-217",
    "minutes_ago": 1.6,
+   "state": "finished"
+  },
+  {
+   "agent": "Bea",
+   "card": "store-229",
+   "minutes_ago": 0.0,
    "state": "finished"
   },
   {
@@ -60,9 +49,7 @@
   "commit": "9e55d9263f14033453766226e3751b9b66b195b0",
   "subject": "store: rule 229 is held"
  },
- "working": [
-  "Bea"
- ],
- "written": 1797103443.1,
+ "working": [],
+ "written": 1797103443.6,
  "written_at": "2026-12-12 19:24:03 UTC"
 }
