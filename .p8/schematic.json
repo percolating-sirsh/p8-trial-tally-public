@@ -1977,6 +1977,14 @@
       "surface": [
         "budget"
       ]
+    },
+    {
+      "id": "report-196",
+      "module": "report",
+      "title": "Hold rule 196",
+      "surface": [
+        "report"
+      ]
     }
   ]
 }
