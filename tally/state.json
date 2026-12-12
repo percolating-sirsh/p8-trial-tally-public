@@ -46,6 +46,7 @@
  "faults": [
   "fault line: the card budget-035 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card categories-034 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
+  "fault line: the card report-036 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card store-033 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
  ],
  "needs_unclaimed": {
@@ -55,15 +56,16 @@
  "open_unheld": [
   "budget-035",
   "categories-034",
+  "report-036",
   "store-033"
  ],
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "e317d86dcabf2a5ee52002ef8b6981058dc3d86a",
-  "subject": "card: Hold rule 35"
+  "commit": "d860f1f4a74b2386eea027707a5b5f89734583f1",
+  "subject": "card: Hold rule 36"
  },
  "working": [],
- "written": 1797102170.1,
- "written_at": "2026-12-12 19:02:50 UTC"
+ "written": 1797102171.8,
+ "written_at": "2026-12-12 19:02:51 UTC"
 }
