@@ -60,7 +60,7 @@
   {
    "agent": "Bob",
    "card": "join-store-10",
-   "minutes_ago": 1.8,
+   "minutes_ago": 1.9,
    "state": "finished"
   },
   {
@@ -79,14 +79,14 @@
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "21e649be43e05ce15d0e0b957a2246cee6fc2a10",
-  "subject": "report: rule 260 is held"
+  "commit": "0148f22bc207503f9247e816953c9fdae8bccec1",
+  "subject": "categories: rule 258 is held"
  },
  "working": [
   "Bea",
   "Cal",
   "Eve"
  ],
- "written": 1797103608.1,
- "written_at": "2026-12-12 19:26:48 UTC"
+ "written": 1797103609.2,
+ "written_at": "2026-12-12 19:26:49 UTC"
 }
