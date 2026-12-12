@@ -1337,6 +1337,14 @@
       "surface": [
         "budget"
       ]
+    },
+    {
+      "id": "report-120",
+      "module": "report",
+      "title": "Hold rule 120",
+      "surface": [
+        "report"
+      ]
     }
   ]
 }
