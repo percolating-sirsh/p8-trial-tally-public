@@ -18,6 +18,23 @@
    ]
   },
   {
+   "agent": "Eve",
+   "card": "report-068",
+   "claimed": 1797102387.401,
+   "last_sign_minutes_ago": 0.0,
+   "minutes_in_hand": 0.0,
+   "minutes_left": null,
+   "module": "report",
+   "note": null,
+   "of": null,
+   "reason": null,
+   "state": "working",
+   "step": null,
+   "surface": [
+    "report"
+   ]
+  },
+  {
    "agent": "Ada",
    "card": "contract-049",
    "minutes_ago": 1.9,
@@ -42,12 +59,6 @@
    "state": "finished"
   },
   {
-   "agent": "Eve",
-   "card": "report-064",
-   "minutes_ago": 0.1,
-   "state": "finished"
-  },
-  {
    "agent": "Fin",
    "card": "build-cli",
    "minutes_ago": 8.9,
@@ -56,7 +67,6 @@
  ],
  "faults": [
   "fault line: the card categories-066 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
-  "fault line: the card report-068 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card store-065 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
  ],
  "needs_unclaimed": {
@@ -65,7 +75,6 @@
  },
  "open_unheld": [
   "categories-066",
-  "report-068",
   "store-065"
  ],
  "project": "tally",
@@ -75,8 +84,9 @@
   "subject": "card: Hold rule 68"
  },
  "working": [
-  "Dee"
+  "Dee",
+  "Eve"
  ],
- "written": 1797102387.6,
- "written_at": "2026-12-12 19:06:27 UTC"
+ "written": 1797102388.5,
+ "written_at": "2026-12-12 19:06:28 UTC"
 }
