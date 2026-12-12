@@ -5,7 +5,7 @@
    "card": "report-176",
    "claimed": 1797103088.888,
    "last_sign_minutes_ago": 0.2,
-   "minutes_in_hand": 0.2,
+   "minutes_in_hand": 0.3,
    "minutes_left": null,
    "module": "report",
    "note": null,
@@ -32,13 +32,13 @@
   {
    "agent": "Bob",
    "card": "join-store-7",
-   "minutes_ago": 0.7,
+   "minutes_ago": 0.8,
    "state": "finished"
   },
   {
    "agent": "Cal",
    "card": "categories-174",
-   "minutes_ago": 0.0,
+   "minutes_ago": 0.1,
    "state": "finished"
   },
   {
@@ -63,6 +63,6 @@
  "working": [
   "Eve"
  ],
- "written": 1797103103.6,
- "written_at": "2026-12-12 19:18:23 UTC"
+ "written": 1797103104.2,
+ "written_at": "2026-12-12 19:18:24 UTC"
 }
