@@ -2473,6 +2473,14 @@
       "surface": [
         "budget"
       ]
+    },
+    {
+      "id": "report-256",
+      "module": "report",
+      "title": "Hold rule 256",
+      "surface": [
+        "report"
+      ]
     }
   ]
 }
