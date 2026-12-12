@@ -1,23 +1,6 @@
 {
  "agents": [
   {
-   "agent": "Cal",
-   "card": "categories-062",
-   "claimed": 1797102361.616,
-   "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.3,
-   "minutes_left": null,
-   "module": "categories",
-   "note": null,
-   "of": null,
-   "reason": null,
-   "state": "working",
-   "step": null,
-   "surface": [
-    "categories"
-   ]
-  },
-  {
    "agent": "Ada",
    "card": "contract-049",
    "minutes_ago": 1.8,
@@ -33,6 +16,12 @@
    "agent": "Bob",
    "card": "join-store-2",
    "minutes_ago": 1.7,
+   "state": "finished"
+  },
+  {
+   "agent": "Cal",
+   "card": "categories-062",
+   "minutes_ago": 0.0,
    "state": "finished"
   },
   {
@@ -66,9 +55,7 @@
   "commit": "aa23cf13fa6557e0b5896ae214afe1d911b9bb1e",
   "subject": "categories: rule 62 is held"
  },
- "working": [
-  "Cal"
- ],
- "written": 1797102381.3,
+ "working": [],
+ "written": 1797102381.8,
  "written_at": "2026-12-12 19:06:21 UTC"
 }
