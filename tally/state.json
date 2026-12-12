@@ -20,13 +20,13 @@
   {
    "agent": "Ada",
    "card": "contract-049",
-   "minutes_ago": 0.8,
+   "minutes_ago": 0.9,
    "state": "finished"
   },
   {
    "agent": "Bob",
    "card": "join-store-2",
-   "minutes_ago": 0.7,
+   "minutes_ago": 0.8,
    "state": "finished"
   },
   {
@@ -50,7 +50,7 @@
   {
    "agent": "Fin",
    "card": "build-cli",
-   "minutes_ago": 7.8,
+   "minutes_ago": 7.9,
    "state": "finished"
   }
  ],
@@ -69,6 +69,6 @@
  "working": [
   "Bea"
  ],
- "written": 1797102324.3,
- "written_at": "2026-12-12 19:05:24 UTC"
+ "written": 1797102325.3,
+ "written_at": "2026-12-12 19:05:25 UTC"
 }
