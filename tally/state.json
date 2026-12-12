@@ -15,7 +15,7 @@
   {
    "agent": "Bob",
    "card": "join-store-2",
-   "minutes_ago": 1.1,
+   "minutes_ago": 1.2,
    "state": "finished"
   },
   {
@@ -56,6 +56,6 @@
   "subject": "store: rule 57 is held"
  },
  "working": [],
- "written": 1797102349.2,
- "written_at": "2026-12-12 19:05:49 UTC"
+ "written": 1797102350.9,
+ "written_at": "2026-12-12 19:05:50 UTC"
 }
