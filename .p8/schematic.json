@@ -609,6 +609,14 @@
       "surface": [
         "budget"
       ]
+    },
+    {
+      "id": "report-032",
+      "module": "report",
+      "title": "Hold rule 32",
+      "surface": [
+        "report"
+      ]
     }
   ]
 }
