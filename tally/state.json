@@ -33,7 +33,7 @@
   {
    "agent": "Eve",
    "card": "report-200",
-   "minutes_ago": 0.1,
+   "minutes_ago": 0.2,
    "state": "finished"
   }
  ],
@@ -50,6 +50,6 @@
   "subject": "budget: rule 199 is held"
  },
  "working": [],
- "written": 1797103241.0,
- "written_at": "2026-12-12 19:20:41 UTC"
+ "written": 1797103243.3,
+ "written_at": "2026-12-12 19:20:43 UTC"
 }
