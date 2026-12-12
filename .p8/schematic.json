@@ -2385,6 +2385,14 @@
       "surface": [
         "report"
       ]
+    },
+    {
+      "id": "store-245",
+      "module": "store",
+      "title": "Hold rule 245",
+      "surface": [
+        "store"
+      ]
     }
   ]
 }
