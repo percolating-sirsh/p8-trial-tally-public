@@ -9,7 +9,7 @@
   {
    "agent": "Bea",
    "card": "store-177",
-   "minutes_ago": 0.0,
+   "minutes_ago": 0.1,
    "state": "finished"
   },
   {
@@ -50,6 +50,6 @@
   "subject": "budget: rule 179 is held"
  },
  "working": [],
- "written": 1797103126.5,
- "written_at": "2026-12-12 19:18:46 UTC"
+ "written": 1797103127.7,
+ "written_at": "2026-12-12 19:18:47 UTC"
 }
