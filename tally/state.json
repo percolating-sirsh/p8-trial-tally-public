@@ -20,13 +20,13 @@
   {
    "agent": "Ada",
    "card": "contract-121",
-   "minutes_ago": 2.1,
+   "minutes_ago": 2.2,
    "state": "finished"
   },
   {
    "agent": "Bob",
    "card": "join-store-5",
-   "minutes_ago": 2.0,
+   "minutes_ago": 2.1,
    "state": "finished"
   },
   {
@@ -63,6 +63,6 @@
  "working": [
   "Bea"
  ],
- "written": 1797102856.7,
- "written_at": "2026-12-12 19:14:16 UTC"
+ "written": 1797102857.8,
+ "written_at": "2026-12-12 19:14:17 UTC"
 }
