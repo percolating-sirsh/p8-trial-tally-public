@@ -1097,6 +1097,14 @@
       "surface": [
         "categories"
       ]
+    },
+    {
+      "id": "budget-091",
+      "module": "budget",
+      "title": "Hold rule 91",
+      "surface": [
+        "budget"
+      ]
     }
   ]
 }
