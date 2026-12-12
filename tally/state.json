@@ -33,7 +33,7 @@
   {
    "agent": "Eve",
    "card": "report-280",
-   "minutes_ago": 0.0,
+   "minutes_ago": 0.1,
    "state": "finished"
   }
  ],
@@ -46,10 +46,10 @@
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "d83f6abe0019b26bab47e1fef7ca5a00477688c0",
+  "commit": "c6d969a0dfcdf2993212403c455721531ebfaf52",
   "subject": "report: rule 280 is held"
  },
  "working": [],
- "written": 1797103745.3,
- "written_at": "2026-12-12 19:29:05 UTC"
+ "written": 1797103746.5,
+ "written_at": "2026-12-12 19:29:06 UTC"
 }
