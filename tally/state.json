@@ -20,7 +20,7 @@
   {
    "agent": "Bea",
    "card": "store-189",
-   "minutes_ago": 0.1,
+   "minutes_ago": 0.2,
    "state": "finished"
   },
   {
@@ -32,7 +32,7 @@
   {
    "agent": "Cal",
    "card": "categories-190",
-   "minutes_ago": 0.0,
+   "minutes_ago": 0.1,
    "state": "finished"
   },
   {
@@ -63,6 +63,6 @@
  "working": [
   "Ada"
  ],
- "written": 1797103190.1,
- "written_at": "2026-12-12 19:19:50 UTC"
+ "written": 1797103191.3,
+ "written_at": "2026-12-12 19:19:51 UTC"
 }
