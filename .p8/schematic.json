@@ -841,6 +841,14 @@
       "surface": [
         "budget"
       ]
+    },
+    {
+      "id": "report-060",
+      "module": "report",
+      "title": "Hold rule 60",
+      "surface": [
+        "report"
+      ]
     }
   ]
 }
