@@ -3,7 +3,7 @@
   {
    "agent": "Ada",
    "card": "contract-145",
-   "minutes_ago": 2.5,
+   "minutes_ago": 2.6,
    "state": "finished"
   },
   {
@@ -27,7 +27,7 @@
   {
    "agent": "Dee",
    "card": "budget-167",
-   "minutes_ago": 0.0,
+   "minutes_ago": 0.1,
    "state": "finished"
   },
   {
@@ -37,19 +37,23 @@
    "state": "finished"
   }
  ],
- "faults": [],
+ "faults": [
+  "fault line: the card contract-169 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
+ ],
  "needs_unclaimed": {
   "count": 0,
   "oldest_minutes": null
  },
- "open_unheld": [],
+ "open_unheld": [
+  "contract-169"
+ ],
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "d91b61c12e6c6d9ba2a2f1f0d47e59fc03dd8ec3",
-  "subject": "store: rule 165 is held"
+  "commit": "e9a55bc87ab74e34fb222dd53b0c0bd8f3783823",
+  "subject": "card: Say more in the store contract"
  },
  "working": [],
- "written": 1797103046.6,
- "written_at": "2026-12-12 19:17:26 UTC"
+ "written": 1797103047.5,
+ "written_at": "2026-12-12 19:17:27 UTC"
 }
