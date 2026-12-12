@@ -5,7 +5,7 @@
    "card": "contract-121",
    "claimed": 1797102722.57,
    "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.0,
+   "minutes_in_hand": 0.1,
    "minutes_left": null,
    "module": "contracts",
    "note": null,
@@ -57,12 +57,12 @@
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "75bf824482fdd7814cc731a35b0b7eae31f3494c",
-  "subject": "card: Say more in the store contract"
+  "commit": "e7d4bc3fddeb3444962a5a583d55318d6bd4921f",
+  "subject": "contracts: the store contract is at revision 30"
  },
  "working": [
   "Ada"
  ],
- "written": 1797102724.2,
- "written_at": "2026-12-12 19:12:04 UTC"
+ "written": 1797102725.8,
+ "written_at": "2026-12-12 19:12:05 UTC"
 }
