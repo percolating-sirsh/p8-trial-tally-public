@@ -1009,6 +1009,14 @@
       "surface": [
         "budget"
       ]
+    },
+    {
+      "id": "report-080",
+      "module": "report",
+      "title": "Hold rule 80",
+      "surface": [
+        "report"
+      ]
     }
   ]
 }
