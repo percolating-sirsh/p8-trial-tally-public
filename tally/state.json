@@ -38,7 +38,7 @@
    "agent": "Bea",
    "card": "store-269",
    "claimed": 1797103685.482,
-   "last_sign_minutes_ago": 0.1,
+   "last_sign_minutes_ago": 0.0,
    "minutes_in_hand": 0.1,
    "minutes_left": null,
    "module": "store",
@@ -83,14 +83,14 @@
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "b40cf3299f4ec2efd4aea1059af08549fce74f9b",
-  "subject": "card: Hold rule 272"
+  "commit": "97abcfcf196dba0e75a8453755f867de07ddaf23",
+  "subject": "report: rule 272 is held"
  },
  "working": [
   "Bea",
   "Dee",
   "Eve"
  ],
- "written": 1797103689.4,
- "written_at": "2026-12-12 19:28:09 UTC"
+ "written": 1797103690.2,
+ "written_at": "2026-12-12 19:28:10 UTC"
 }
