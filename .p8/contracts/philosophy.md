@@ -77,4 +77,9 @@ These were tensions in the first draft. The supervisor asked for the plain ones 
 
 ## This project
 
-Not signed off. What this project believes and what it refuses, beyond the above, as short statements an agent can decide from.
+Signed off by the trial user (played by Claude) on 2026-12-12.
+
+- Money is kept in whole cents. A float never holds money.
+- The person's file is theirs. Tally never sends it anywhere and never loses a line of it.
+- A bad line of input is refused with a reason. It is never guessed at.
+- Refused: accounts, a server, a bank connection, more than one currency.
