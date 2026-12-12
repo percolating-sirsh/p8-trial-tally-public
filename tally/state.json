@@ -9,19 +9,19 @@
   {
    "agent": "Bea",
    "card": "store-037",
-   "minutes_ago": 0.2,
+   "minutes_ago": 0.3,
    "state": "finished"
   },
   {
    "agent": "Bob",
    "card": "join-store",
-   "minutes_ago": 1.7,
+   "minutes_ago": 1.8,
    "state": "finished"
   },
   {
    "agent": "Cal",
    "card": "categories-038",
-   "minutes_ago": 0.1,
+   "minutes_ago": 0.2,
    "state": "finished"
   },
   {
@@ -39,23 +39,27 @@
   {
    "agent": "Fin",
    "card": "build-cli",
-   "minutes_ago": 6.1,
+   "minutes_ago": 6.2,
    "state": "finished"
   }
  ],
- "faults": [],
+ "faults": [
+  "fault line: the card store-041 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
+ ],
  "needs_unclaimed": {
   "count": 0,
   "oldest_minutes": null
  },
- "open_unheld": [],
+ "open_unheld": [
+  "store-041"
+ ],
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "721fe7e11a353e8aa3d6ee3d9944d0ce8245f714",
-  "subject": "budget: rule 39 is held"
+  "commit": "27b9bc61e25283443d64ba10b853e97e5930a195",
+  "subject": "card: Hold rule 41"
  },
  "working": [],
- "written": 1797102221.4,
- "written_at": "2026-12-12 19:03:41 UTC"
+ "written": 1797102224.8,
+ "written_at": "2026-12-12 19:03:44 UTC"
 }
