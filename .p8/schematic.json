@@ -1537,6 +1537,14 @@
       "surface": [
         "budget"
       ]
+    },
+    {
+      "id": "report-144",
+      "module": "report",
+      "title": "Hold rule 144",
+      "surface": [
+        "report"
+      ]
     }
   ]
 }
