@@ -5,7 +5,7 @@
    "card": "store-137",
    "claimed": 1797102841.223,
    "last_sign_minutes_ago": 0.2,
-   "minutes_in_hand": 0.2,
+   "minutes_in_hand": 0.3,
    "minutes_left": null,
    "module": "store",
    "note": null,
@@ -32,7 +32,7 @@
   {
    "agent": "Cal",
    "card": "categories-138",
-   "minutes_ago": 0.0,
+   "minutes_ago": 0.1,
    "state": "finished"
   },
   {
@@ -63,6 +63,6 @@
  "working": [
   "Bea"
  ],
- "written": 1797102855.7,
- "written_at": "2026-12-12 19:14:15 UTC"
+ "written": 1797102856.3,
+ "written_at": "2026-12-12 19:14:16 UTC"
 }
