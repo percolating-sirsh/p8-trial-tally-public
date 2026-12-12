@@ -38,7 +38,7 @@
    "agent": "Eve",
    "card": "report-300",
    "claimed": 1797103866.665,
-   "last_sign_minutes_ago": 0.0,
+   "last_sign_minutes_ago": 0.1,
    "minutes_in_hand": 0.2,
    "minutes_left": null,
    "module": "report",
@@ -79,14 +79,14 @@
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "3dcc9aad422eef6e87cbafe9e82cc4b2b081d402",
-  "subject": "categories: rule 298 is held"
+  "commit": "6f6a62fdf6fd5bf46a2f129ef745daf9b655384a",
+  "subject": "budget: rule 299 is held"
  },
  "working": [
   "Cal",
   "Dee",
   "Eve"
  ],
- "written": 1797103877.4,
- "written_at": "2026-12-12 19:31:17 UTC"
+ "written": 1797103878.3,
+ "written_at": "2026-12-12 19:31:18 UTC"
 }
