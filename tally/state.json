@@ -1,23 +1,6 @@
 {
  "agents": [
   {
-   "agent": "Dee",
-   "card": "budget-275",
-   "claimed": 1797103707.071,
-   "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.2,
-   "minutes_left": null,
-   "module": "budget",
-   "note": null,
-   "of": null,
-   "reason": null,
-   "state": "working",
-   "step": null,
-   "surface": [
-    "budget"
-   ]
-  },
-  {
    "agent": "Eve",
    "card": "report-276",
    "claimed": 1797103707.068,
@@ -57,6 +40,12 @@
    "card": "categories-274",
    "minutes_ago": 0.0,
    "state": "finished"
+  },
+  {
+   "agent": "Dee",
+   "card": "budget-275",
+   "minutes_ago": 0.0,
+   "state": "finished"
   }
  ],
  "faults": [],
@@ -72,9 +61,8 @@
   "subject": "report: rule 276 is held"
  },
  "working": [
-  "Dee",
   "Eve"
  ],
- "written": 1797103720.2,
+ "written": 1797103720.7,
  "written_at": "2026-12-12 19:28:40 UTC"
 }
