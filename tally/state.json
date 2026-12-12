@@ -5,7 +5,7 @@
    "card": "contract-097",
    "claimed": 1797102581.756,
    "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.0,
+   "minutes_in_hand": 0.1,
    "minutes_left": null,
    "module": "contracts",
    "note": null,
@@ -38,7 +38,7 @@
   {
    "agent": "Dee",
    "card": "budget-095",
-   "minutes_ago": 0.1,
+   "minutes_ago": 0.2,
    "state": "finished"
   },
   {
@@ -57,12 +57,12 @@
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "7539058fd2e7ce1a3327f222ba5f422207889c63",
-  "subject": "card: Say more in the store contract"
+  "commit": "d0b7de3ddcb3d392de17b3ecef5c9958e7c8111f",
+  "subject": "contracts: the store contract is at revision 24"
  },
  "working": [
   "Ada"
  ],
- "written": 1797102583.3,
- "written_at": "2026-12-12 19:09:43 UTC"
+ "written": 1797102585.1,
+ "written_at": "2026-12-12 19:09:45 UTC"
 }
