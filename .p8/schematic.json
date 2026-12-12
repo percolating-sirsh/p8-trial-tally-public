@@ -2057,6 +2057,14 @@
       "surface": [
         "store"
       ]
+    },
+    {
+      "id": "categories-206",
+      "module": "categories",
+      "title": "Hold rule 206",
+      "surface": [
+        "categories"
+      ]
     }
   ]
 }
