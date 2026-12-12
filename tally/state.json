@@ -43,19 +43,23 @@
    "state": "finished"
   }
  ],
- "faults": [],
+ "faults": [
+  "fault line: the card contract-025 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
+ ],
  "needs_unclaimed": {
   "count": 0,
   "oldest_minutes": null
  },
- "open_unheld": [],
+ "open_unheld": [
+  "contract-025"
+ ],
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "4ee9f648ae1aaf0492a37b8f27d0abf0d60ea2cb",
-  "subject": "categories: rule 22 is held"
+  "commit": "acd2560965cb1635e34129e3d86a93283fa07f3a",
+  "subject": "card: Say more in the store contract"
  },
  "working": [],
- "written": 1797102099.3,
- "written_at": "2026-12-12 19:01:39 UTC"
+ "written": 1797102100.8,
+ "written_at": "2026-12-12 19:01:40 UTC"
 }

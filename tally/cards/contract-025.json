@@ -1,0 +1,10 @@
+{
+ "id": "contract-025",
+ "module": "contracts",
+ "owner": null,
+ "status": "open",
+ "surface": [
+  "contracts"
+ ],
+ "title": "Say more in the store contract"
+}
