@@ -1401,6 +1401,14 @@
       "surface": [
         "categories"
       ]
+    },
+    {
+      "id": "budget-127",
+      "module": "budget",
+      "title": "Hold rule 127",
+      "surface": [
+        "budget"
+      ]
     }
   ]
 }
