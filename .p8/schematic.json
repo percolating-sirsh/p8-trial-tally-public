@@ -1145,6 +1145,14 @@
       "surface": [
         "report"
       ]
+    },
+    {
+      "id": "contract-097",
+      "module": "contracts",
+      "title": "Say more in the store contract",
+      "surface": [
+        "contracts"
+      ]
     }
   ]
 }
