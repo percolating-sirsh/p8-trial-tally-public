@@ -38,7 +38,7 @@
    "agent": "Eve",
    "card": "report-208",
    "claimed": 1797103278.125,
-   "last_sign_minutes_ago": 0.0,
+   "last_sign_minutes_ago": 0.1,
    "minutes_in_hand": 0.1,
    "minutes_left": null,
    "module": "report",
@@ -55,7 +55,7 @@
    "agent": "Bea",
    "card": "store-205",
    "claimed": 1797103278.128,
-   "last_sign_minutes_ago": 0.1,
+   "last_sign_minutes_ago": 0.0,
    "minutes_in_hand": 0.1,
    "minutes_left": null,
    "module": "store",
@@ -99,6 +99,6 @@
   "Dee",
   "Eve"
  ],
- "written": 1797103283.4,
- "written_at": "2026-12-12 19:21:23 UTC"
+ "written": 1797103284.1,
+ "written_at": "2026-12-12 19:21:24 UTC"
 }
