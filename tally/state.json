@@ -18,6 +18,23 @@
    ]
   },
   {
+   "agent": "Cal",
+   "card": "categories-038",
+   "claimed": 1797102200.16,
+   "last_sign_minutes_ago": 0.0,
+   "minutes_in_hand": 0.0,
+   "minutes_left": null,
+   "module": "categories",
+   "note": null,
+   "of": null,
+   "reason": null,
+   "state": "working",
+   "step": null,
+   "surface": [
+    "categories"
+   ]
+  },
+  {
    "agent": "Eve",
    "card": "report-040",
    "claimed": 1797102200.16,
@@ -54,7 +71,7 @@
   {
    "agent": "Ada",
    "card": "contract-025",
-   "minutes_ago": 1.5,
+   "minutes_ago": 1.6,
    "state": "finished"
   },
   {
@@ -64,28 +81,18 @@
    "state": "finished"
   },
   {
-   "agent": "Cal",
-   "card": "categories-034",
-   "minutes_ago": 0.3,
-   "state": "finished"
-  },
-  {
    "agent": "Fin",
    "card": "build-cli",
    "minutes_ago": 5.8,
    "state": "finished"
   }
  ],
- "faults": [
-  "fault line: the card categories-038 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
- ],
+ "faults": [],
  "needs_unclaimed": {
   "count": 0,
   "oldest_minutes": null
  },
- "open_unheld": [
-  "categories-038"
- ],
+ "open_unheld": [],
  "project": "tally",
  "trunk": {
   "build": null,
@@ -94,9 +101,10 @@
  },
  "working": [
   "Bea",
+  "Cal",
   "Dee",
   "Eve"
  ],
- "written": 1797102202.1,
+ "written": 1797102202.8,
  "written_at": "2026-12-12 19:03:22 UTC"
 }
