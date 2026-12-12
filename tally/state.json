@@ -3,13 +3,13 @@
   {
    "agent": "Ada",
    "card": "contract-265",
-   "minutes_ago": 1.2,
+   "minutes_ago": 1.3,
    "state": "finished"
   },
   {
    "agent": "Bea",
    "card": "store-273",
-   "minutes_ago": 0.1,
+   "minutes_ago": 0.2,
    "state": "finished"
   },
   {
@@ -27,7 +27,7 @@
   {
    "agent": "Dee",
    "card": "budget-275",
-   "minutes_ago": 0.0,
+   "minutes_ago": 0.1,
    "state": "finished"
   },
   {
@@ -37,19 +37,23 @@
    "state": "finished"
   }
  ],
- "faults": [],
+ "faults": [
+  "fault line: the card store-277 is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
+ ],
  "needs_unclaimed": {
   "count": 0,
   "oldest_minutes": null
  },
- "open_unheld": [],
+ "open_unheld": [
+  "store-277"
+ ],
  "project": "tally",
  "trunk": {
   "build": null,
-  "commit": "a760e02e776cad91dc2a93caf695bafe7d1ef591",
-  "subject": "report: rule 276 is held"
+  "commit": "4c050aeebe9512c3b13f1fe9a7d4e594a13fa799",
+  "subject": "card: Hold rule 277"
  },
  "working": [],
- "written": 1797103723.4,
- "written_at": "2026-12-12 19:28:43 UTC"
+ "written": 1797103724.4,
+ "written_at": "2026-12-12 19:28:44 UTC"
 }
